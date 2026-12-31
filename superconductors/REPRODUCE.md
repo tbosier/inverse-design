@@ -14,7 +14,10 @@ python -m unittest discover -s superconductors -t . -v
 python -m superconductors.verify
 python -m superconductors.zero_results
 python -m superconductors.check_cage
+python -m superconductors.scandium_results
 ```
+
+The last command replays the ambient follow-up. See the [ScYbH₁₈ and SrAuH₃ protocol](results/ambient_followup/README.md#reproduction) to regenerate the input data, compare with external sources and rerun the calculations.
 
 The checks reconstruct energies and structures from compressed logs, repeat the finite phase optimization and basic feasible mixture enumeration, and evaluate the electronic descriptor from compact numerical arrays. They verify two zone-centre calculations and eight force projections. These consistency checks cannot establish experimental validity. Full wavefunctions, restart directories and external pseudopotentials are omitted.
 

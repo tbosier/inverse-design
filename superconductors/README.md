@@ -6,6 +6,8 @@
 
 Save the report as HTML and open it in a browser. It works offline. Choose a pressure cap, examine the evidence behind each estimate, rotate the two proposed structures, or save their coordinates as CIF files.
 
+**Ambient follow-up.** We checked why the formula model favored ScYbH₁₈, tested two structures against simpler hydrides and examined a published SrAuH₃ prediction. The [follow-up report](results/ambient_followup/README.md) includes a separate temperature versus hull energy comparison and 1,398 additional formulas.
+
 ## Three findings
 
 1. **The lowest-pressure claim needs a closer look.** Li et al. estimate 355 K for LuBeH₈ at 100 GPa. Our preliminary calculation found an unstable vibration near that pressure. Doubling the electronic grid turned the same movement into a restoring one. Neither result settles stability. [Original paper](https://iopscience.iop.org/article/10.1088/0256-307X/40/9/097402) · [Our force calculations](results/odd-distortions.json)

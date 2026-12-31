@@ -1,0 +1,60 @@
+{
+  "source": "https://pure.mpg.de/rest/items/item_3699443_1/component/file_3699444/content#page=5",
+  "sha256": "85c721cc575f6c827044d53f34776077d7ace0801881c0c4cdfa60abb204d163",
+  "doi": "10.1016/j.commt.2026.100052",
+  "table": 1,
+  "pressure": "ambient",
+  "rows": 64,
+  "original_ambient_matches": 7,
+  "generated_matches": 0,
+  "additional_matches": 1,
+  "additional_rows": [
+    {
+      "formula": "CaAuH6",
+      "space_group": 166,
+      "hull_meV_atom": 205,
+      "omega_log_K": 380,
+      "lambda": 1.6,
+      "K": 53.7,
+      "SI_id": 384
+    }
+  ],
+  "frontier": [
+    {
+      "formula": "Mg2RhH6",
+      "space_group": 225,
+      "hull_meV_atom": 50,
+      "omega_log_K": 771,
+      "lambda": 0.96,
+      "K": 53.8,
+      "SI_id": 188
+    },
+    {
+      "formula": "Mg2IrH6",
+      "space_group": 225,
+      "hull_meV_atom": 85,
+      "omega_log_K": 634,
+      "lambda": 1.16,
+      "K": 59.4,
+      "SI_id": 185
+    },
+    {
+      "formula": "KInH3",
+      "space_group": 221,
+      "hull_meV_atom": 115,
+      "omega_log_K": 487,
+      "lambda": 1.7,
+      "K": 72.9,
+      "SI_id": 587
+    },
+    {
+      "formula": "PtH4",
+      "space_group": 229,
+      "hull_meV_atom": 147,
+      "omega_log_K": 733,
+      "lambda": 1.74,
+      "K": 112.2,
+      "SI_id": 559
+    }
+  ]
+}

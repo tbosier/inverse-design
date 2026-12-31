@@ -1,0 +1,67 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   verbosity        = 'low'
+   nstep            = 45
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'sy'
+   etot_conv_thr    = 0.0001
+   forc_conv_thr    = 0.001
+   disk_io          = 'low'
+   pseudo_dir       = '../pp'
+/
+&SYSTEM
+   ecutwfc          = 54
+   ecutrho          = 432
+   occupations      = 'smearing'
+   degauss          = 0.012
+   smearing         = 'mv'
+   ntyp             = 2
+   nat              = 12
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 140
+   conv_thr         = 6e-07
+   mixing_beta      = 0.35
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+   cell_dynamics    = 'bfgs'
+   press            = 0.0
+   cell_factor      = 1.6
+   press_conv_thr   = 2.0
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Sr 87.62 Sr.pbe-spn-rrkjus_psl.1.0.0.UPF
+H 1.008 H.pbe-rrkjus_psl.1.0.0.UPF
+
+K_POINTS automatic
+3 5 3  0 0 0
+
+CELL_PARAMETERS angstrom
+6.37100000000000 0.00000000000000 0.00000000000000
+0.00000000000000 3.87200000000000 0.00000000000000
+0.00000000000000 0.00000000000000 7.30200000000000
+
+ATOMIC_POSITIONS angstrom
+Sr 1.5532498000 0.9680000000 0.8090616000  
+Sr 1.6322502000 2.9040000000 4.4600616000  
+Sr 4.8177502000 2.9040000000 6.4929384000  
+Sr 4.7387498000 0.9680000000 2.8419384000  
+H 2.2744470000 0.9680000000 3.1259862000  
+H 0.9110530000 2.9040000000 6.7769862000  
+H 4.0965530000 2.9040000000 4.1760138000  
+H 5.4599470000 0.9680000000 0.5250138000  
+H 6.1754103000 0.9680000000 4.9836150000  
+H 3.3810897000 2.9040000000 1.3326150000  
+H 0.1955897000 2.9040000000 2.3183850000  
+H 2.9899103000 0.9680000000 5.9693850000  
+

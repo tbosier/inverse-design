@@ -40,14 +40,14 @@ def aggregate(rows):
     return result
 
 
-def pareto(records, key="K"):
-    """Keep mutual ties. A lower pressure and higher temperature are preferred."""
+def pareto(records, key="K", cost="GPa"):
+    """Maximize the score and minimize the cost, preserving mutual ties."""
     best = -math.inf
     winners = []
-    ordered = sorted(records, key=lambda t: (t["GPa"], -t[key], t["formula"]))
+    ordered = sorted(records, key=lambda t: (t[cost], -t[key], t["formula"]))
     for r in ordered:
         if r[key] > best or (
-            winners and r["GPa"] == winners[-1]["GPa"] and r[key] == best
+            winners and r[cost] == winners[-1][cost] and r[key] == best
         ):
             winners.append(r)
             best = r[key]

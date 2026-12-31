@@ -18,6 +18,8 @@ The new study combines a discrete design search, Quantum ESPRESSO calculations, 
 
 We scored 4,642 generated hydride formulas across 13 pressures and ran a simulated 16-qubit optimizer over the scores. It recovered the exact winner in 31 of 32 trials. All 20 raw matches at or above 300 K fell below the target after withholding their closest chemical families. A separate nuclear Schrödinger solver tested a hydrogen vibration in LuBeH₈. Its stiffness near 50 GPa still changes sign with electronic sampling. The simulator has yet to identify a credible room-temperature superconductor.
 
+**What happened to ScYbH₁₈?** The 189 K prediction at zero pressure drew 95.5% of its weight from data at 50 GPa or higher. Two proposed crystals both cost over 0.5 eV per atom more than a mixture of simpler hydrides and hydrogen. [Inspect the follow-up calculations and the expanded ambient search](superconductors/results/ambient_followup/README.md).
+
 ## Original benchmark results from seed 20261231
 
 | Test | Measurement |

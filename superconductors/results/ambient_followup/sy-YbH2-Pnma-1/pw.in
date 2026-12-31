@@ -1,0 +1,59 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'sy'
+   disk_io          = 'low'
+   pseudo_dir       = '../pp'
+/
+&SYSTEM
+   ecutwfc          = 64
+   ecutrho          = 512
+   occupations      = 'smearing'
+   degauss          = 0.012
+   smearing         = 'mv'
+   ntyp             = 2
+   nat              = 12
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 140
+   conv_thr         = 1e-07
+   mixing_beta      = 0.35
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Yb 173.054 Yb.pbe-spn-rrkjus_psl.1.0.0.UPF
+H 1.008 H.pbe-rrkjus_psl.1.0.0.UPF
+
+K_POINTS automatic
+4 7 4  0 0 0
+
+CELL_PARAMETERS angstrom
+5.80426309200000 0.00000000000000 0.00000000000000
+0.00000000000000 3.52348715700000 0.00000000000000
+0.00000000000000 0.00000000000000 6.68219272500000
+
+ATOMIC_POSITIONS angstrom
+Yb 1.3775013877 0.8808717892 0.7550758117  
+Yb 1.5246301585 2.6426153675 4.0961721742  
+Yb 4.4267617047 2.6426153675 5.9271169132  
+Yb 4.2796329339 0.8808717892 2.5860205507  
+H 2.0574673120 0.8808717892 2.8618569205  
+H 0.8446642342 2.6426153675 6.2029532830  
+H 3.7467957804 2.6426153675 3.8203358045  
+H 4.9595988582 0.8808717892 0.4792394420  
+H 5.6549309449 0.8808717892 4.5365950699  
+H 3.0514636937 2.6426153675 1.1954987074  
+H 0.1493321475 2.6426153675 2.1455976551  
+H 2.7527993987 0.8808717892 5.4866940176  
+

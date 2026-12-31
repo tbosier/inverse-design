@@ -31,7 +31,7 @@ LiMgH₁₈ depends heavily on related entries. Its closest neighbor is Li₂MgH
 | Hold out each reduced formula across pressures | 40.2 K | 126.5 K | 1/24 |
 | Hold out each of 262 element combinations | 44.4 K | 155.1 K | 0/24 |
 
-**The predictor misses most of the high-temperature tail.** Its ranking cannot establish superconductivity or exclude a viable material. None of the generated formulas received a crystal structure search, pressure-specific phase diagram, phonon calculation or explicit electron–phonon coupling calculation. Use the results to test the optimizer and identify uncertain extrapolations.
+**The predictor misses most of the high-temperature tail.** Its ranking cannot establish superconductivity or exclude a viable material. The original screen used formulas alone. In a [follow-up on ScYbH₁₈](../superconductors/results/ambient_followup/README.md), both tested crystals were energetically unfavorable. Their phonons, electron–phonon coupling and transition temperatures remain unknown.
 
 [All generated scores (gzip CSV)](search_results/generated.csv.gz) · [Raw matches](search_results/raw_hits.csv) · [Validation rows](search_results/heldout.csv) · [Tabulated pairs](search_results/tabulated.csv)
 

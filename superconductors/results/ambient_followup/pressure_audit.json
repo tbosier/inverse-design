@@ -1,0 +1,153 @@
+{
+  "HTSC_2025": {
+    "source": "https://raw.githubusercontent.com/xqh19970407/HTSC-2025/main/HTSC-2025.json",
+    "sha256": "fba2681d115fcd131e0e09086bf0a271d6ecb5ef9e46f238be98d3faac0f92a3",
+    "rows": 140,
+    "distinct_reduced_formulas": 140,
+    "original_ambient_overlap": 22,
+    "generated_ambient_overlap": 0,
+    "additional_formulas": 1398,
+    "additional_overlap": 22,
+    "top_five_additional_matches": [
+      {
+        "formula": "SrAuH3",
+        "source_id": "MXH3-SrH3Au",
+        "tabulated_K": 131.9
+      },
+      {
+        "formula": "SrZnH3",
+        "source_id": "MXH3-SrZnH3",
+        "tabulated_K": 107.3
+      },
+      {
+        "formula": "Mg3OsH8",
+        "source_id": "M3XH8-Mg3H8Os",
+        "tabulated_K": 73.0
+      },
+      {
+        "formula": "SrTcH3",
+        "source_id": "MXH3-SrTcH3",
+        "tabulated_K": 68.6
+      },
+      {
+        "formula": "Ca3FeH8",
+        "source_id": "M3XH8-Ca3FeH8",
+        "tabulated_K": 61.9
+      }
+    ],
+    "contains_ScYbH18": false,
+    "highest_tabulated_K": 160,
+    "SrAuH3_K": 131.9
+  },
+  "ScYbH18_at_0_GPa": {
+    "training_rows": 942,
+    "largest_weight_formula": "ScYbH12",
+    "largest_weight_GPa": 70.0,
+    "largest_weight": 0.7572215115862343,
+    "Sc_Yb_H_weight": 0.8659832920830575,
+    "at_least_50_GPa_weight": 0.9547401874466146,
+    "zero_GPa_weight": 0.0027331974584401844,
+    "predicted_K": 189.22528243866122,
+    "without_Sc_Yb_H_K": 103.63429371092599
+  },
+  "slices": [
+    {
+      "GPa": 0,
+      "generated": 4642,
+      "matching_elements_and_pressure": 246,
+      "also_pass_distance": 192,
+      "best_after_both_filters": {
+        "formula": "SiTh2H24",
+        "raw_K": 110.21492207656033,
+        "nearest": "ThSiH7",
+        "nearest_GPa": 0.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 1,
+      "generated": 4642,
+      "matching_elements_and_pressure": 31,
+      "also_pass_distance": 27,
+      "best_after_both_filters": {
+        "formula": "B2CsH24",
+        "raw_K": 101.75813579810168,
+        "nearest": "CsB2H8",
+        "nearest_GPa": 15.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 10,
+      "generated": 4642,
+      "matching_elements_and_pressure": 150,
+      "also_pass_distance": 139,
+      "best_after_both_filters": {
+        "formula": "Ac2BeH24",
+        "raw_K": 169.38152828327185,
+        "nearest": "AcBeH8",
+        "nearest_GPa": 10.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 25,
+      "generated": 4642,
+      "matching_elements_and_pressure": 59,
+      "also_pass_distance": 56,
+      "best_after_both_filters": {
+        "formula": "Ac2BH18",
+        "raw_K": 121.74415998211185,
+        "nearest": "AcBH8",
+        "nearest_GPa": 50.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 50,
+      "generated": 4642,
+      "matching_elements_and_pressure": 332,
+      "also_pass_distance": 325,
+      "best_after_both_filters": {
+        "formula": "Lu2NH24",
+        "raw_K": 211.61984560413904,
+        "nearest": "ScLu3H24",
+        "nearest_GPa": 100.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 75,
+      "generated": 4642,
+      "matching_elements_and_pressure": 27,
+      "also_pass_distance": 27,
+      "best_after_both_filters": {
+        "formula": "BLaH18",
+        "raw_K": 118.07159858288028,
+        "nearest": "LaBH8",
+        "nearest_GPa": 75.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": false
+    },
+    {
+      "GPa": 100,
+      "generated": 4642,
+      "matching_elements_and_pressure": 601,
+      "also_pass_distance": 593,
+      "best_after_both_filters": {
+        "formula": "BeLuH6",
+        "raw_K": 292.60945305094236,
+        "nearest": "LuBeH8",
+        "nearest_GPa": 100.0
+      },
+      "supported_at_least_300K": 0,
+      "ScYbH18_has_family_at_pressure": true
+    }
+  ]
+}

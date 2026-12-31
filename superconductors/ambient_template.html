@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydrides under zero applied pressure</title>
+<style>
+  :root{color-scheme:light dark;--bg:light-dark(#f6f6f1,#101b1d);--text:light-dark(#12292b,#f0f6ef);
+    --muted:light-dark(#485e60,#bbcccc);--ink:light-dark(#006857,#70e0c8);
+    --accent:light-dark(#934c13,#feb578);--grid:color-mix(in srgb,var(--text) 14%,transparent)}
+  *{box-sizing:border-box}
+  body{margin:0 auto;max-width:1000px;padding:clamp(18px,5vw,52px);font:16px/1.55 system-ui,sans-serif;
+    background:var(--bg);color:var(--text);font-variant-numeric:tabular-nums}
+  h1,h2,p{margin:0}
+  h1{font:normal clamp(2rem,5vw,3.6rem)/1.08 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+  h2{font-size:1.25rem;letter-spacing:-.025em}
+  p{color:var(--muted);max-width:76ch;margin-top:8px}
+  header>span{font-size:.77rem;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+  section,footer{border-top:1px solid var(--grid);padding-top:22px;margin-top:28px}
+  a{color:var(--ink);text-underline-offset:3px}
+  small,footer{display:block;font-size:.875rem;color:var(--muted)}
+  .controls,.identity{display:flex;gap:12px 20px;flex-wrap:wrap;align-items:baseline;justify-content:space-between}
+  .controls{margin:18px 0 20px;justify-content:start}
+  label{display:grid;gap:4px;font-size:.83rem;color:var(--muted);max-width:100%}
+  select{color:var(--text);background:var(--bg);font:500 1rem system-ui,sans-serif;min-width:0;max-width:100%;
+    border:1px solid var(--muted);border-radius:7px;padding:9px 10px;min-height:44px}
+  strong{color:var(--text)}.identity strong{font-size:1.05rem}.identity b{color:var(--ink);font-size:1.14rem}
+  .entry{margin-top:18px}
+  .track{background:var(--grid);height:13px;margin:7px 0;border-radius:3px;overflow:hidden}
+  .bar{background:var(--ink);height:100%}
+  .secondary .bar{background:var(--accent)}.secondary b{color:var(--accent)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .n{font-size:1.2rem;color:var(--text);font-weight:600}
+  table{border-collapse:collapse;width:100%;font-size:.94rem;margin-top:12px}
+  th,td{text-align:right;padding:8px 3px;border-bottom:1px solid var(--grid)}
+  th{font-weight:500;color:var(--muted)}:is(td,th):first-child{text-align:left}
+  @media(max-width:620px){.grid{grid-template-columns:1fr}th,td{font-size:.83rem}.identity{row-gap:0}}
+</style>
+<header>
+  <span>Inverse design &nbsp; / &nbsp; Hydride screening</span>
+  <h1>Can these crystals hold together?</h1>
+  <p>At a target of 0 GPa, all three structures have a lower-energy alternative. The energy penalty is largest for cubic ScYbH₁₈. Neither composition has a verified transition temperature here.</p>
+</header>
+<main>
+  <section>
+    <h2>Energy above competing mixtures</h2>
+    <p>Each bar starts at zero, the energy of a balanced mixture with the same atoms. Shorter bars indicate less energy available from decomposition.</p>
+    <div class="controls">
+      <label>Comparison phases<select id="phases">
+        <option value="best">All tested phases</option>
+        <option value="fluorite">Cubic dihydrides</option>
+        <option value="orthorhombic">Orthorhombic YbH₂ and SrH₂</option>
+      </select></label>
+      <label>Electronic calculation<select id="stage">
+        <option value="2">76 Ry · finer grid</option>
+        <option value="1">64 Ry · coarser grid</option>
+      </select></label>
+    </div>
+    <div id="bars" aria-live="polite"></div>
+    <p><small>The residual pressure is the calculated internal stress on the fixed cell. More competing phases can raise these gaps. Relaxing into a different crystal structure can lower them.</small></p>
+  </section>
+  <section class="grid">
+    <div>
+      <h2>ScYbH₁₈ and the pressure extrapolation</h2>
+      <p>At 0 GPa the formula model gives <strong id="guess"></strong>. Holding out all Sc–Yb–H data moves the estimate to <strong id="masked"></strong>.</p>
+      <p><span class="n" id="weight"></span> of the model weight comes from data at 50 GPa or above. The closest entry is ScYbH₁₂ at 70 GPa.</p>
+    </div>
+    <div>
+      <h2>SrAuH₃ and the starting volume</h2>
+      <p>The <a href="https://github.com/xqh19970407/HTSC-2025">reference dataset</a> lists <strong id="published"></strong>. Our calculation gives <strong id="pressure"></strong> at the supplied dimensions.</p>
+      <p>The cell expanded <span class="n" id="change"></span> under zero applied pressure. The transition temperature of the larger crystal remains unknown.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Published ambient-pressure comparisons</h2>
+    <p>Among the 64 predictions in <a href="https://pure.mpg.de/rest/items/item_3699443_1/component/file_3699444/content#page=5">Pires et al., Table 1</a>, these four offer the best trade-offs between higher transition temperature and lower energy above the hull. That study used its own set of competing phases.</p>
+    <table>
+      <thead><tr><th>Formula</th><th>T<sub>c</sub> (K)</th><th>Hull gap<br>(meV/atom)</th><th>λ</th><th>ω<sub>log</sub><br>(K)</th></tr></thead>
+      <tbody id="publishedRows"></tbody>
+    </table>
+  </section>
+</main>
+<footer>Static PBE calculations with a limited phase set. No phonons, electron–phonon coupling or superconducting temperatures were calculated for the three trial cells. <a href="https://github.com/tbosier/inverse-design/tree/main/superconductors/results/ambient_followup">Review the protocol and logs</a>.</footer>
+<script id="payload" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), data=JSON.parse(el("payload").textContent);
+const stages=data.analysis.stages, audit=data.pressure_audit.ScYbH18_at_0_GPa;
+const chem=s=>s.replace(/[0-9]/g,d=>"₀₁₂₃₄₅₆₇₈₉"[+d]);
+const put=(id,value)=>el(id).textContent=value;
+const tags=["hex","cubic","SrAuH3"];
+const maximum=Math.ceil(Math.max(...["1","2"].flatMap(k=>tags.map(t=>stages[k].comparison[t].excess_meV_atom)))/100)*100;
+const captions={hex:"ScYbH₁₈ · Hexagonal",cubic:"ScYbH₁₈ · Cubic",SrAuH3:"SrAuH₃ · Cubic"};
+function products(weights){
+  return Object.entries(weights).map(([name,n])=>{
+    const copies=name.endsWith("-Pnma")?4:name==="SrAu2"?2:1;
+    const count=n*copies;
+    const label=name.endsWith("-Pnma")?" (Pnma)":name==="YbH2"||name==="SrH2"?" (cubic)":"";
+    return (count===1?"":count===.5?"½ ":Number(count.toFixed(3))+" ")+chem(name.split("-")[0])+label;
+  }).join(" + ");
+}
+function update(){
+  const level=stages[el("stage").value], channel=el("phases").value;
+  const start=level.cells["SrAuH3-input"];
+  put("pressure",start.stress_pressure_GPa.toFixed(2)+" GPa");
+  put("change",((level.cells.SrAuH3.volume_A3/start.volume_A3-1)*100).toFixed(1)+"%");
+  el("bars").replaceChildren();
+  for(const tag of tags){
+    const result=level.comparison[tag], state=level.cells[tag];
+    const best=channel==="best", sr=tag==="SrAuH3";
+    const value=best?result.excess_meV_atom:result.selected_reactions_meV_atom[channel];
+    const form=channel==="orthorhombic"?" (Pnma)":" (cubic)";
+    const mix=best?products(result.weights):sr?"SrH₂"+form+" + Au + ½ H₂":"ScH₂ + YbH₂"+form+" + 7 H₂";
+    const row=document.createElement("div");
+    row.className="entry"+(sr?" secondary":"");
+    row.innerHTML='<div class="identity"><strong></strong><b></b></div><div class="track"><div class="bar"></div></div><div class="identity"><small></small><small><span></span> · <a>Save CIF</a></small></div>';
+    row.querySelector("strong").textContent=captions[tag];
+    row.querySelector("b").textContent=value.toFixed(1)+" meV/atom";
+    row.querySelector(".bar").style.width=(100*value/maximum)+"%";
+    row.querySelector("small").textContent=mix;
+    row.querySelector("span").textContent="Residual pressure "+state.stress_pressure_GPa.toFixed(2)+" GPa";
+    const link=row.querySelector("a");
+    link.setAttribute("aria-label","Save CIF for "+captions[tag]);
+    link.download=data.analysis.formulas[tag]+"-"+tag+".cif";
+    link.href="data:chemical/x-cif;charset=utf-8,"+encodeURIComponent(data.structures[tag]);
+    el("bars").append(row);
+  }
+}
+put("guess",audit.predicted_K.toFixed(1)+" K");
+put("masked",audit.without_Sc_Yb_H_K.toFixed(1)+" K");
+put("weight",(100*audit.at_least_50_GPa_weight).toFixed(1)+"%");
+put("published",data.pressure_audit.HTSC_2025.SrAuH3_K+" K");
+for(const r of data.published_frontier.frontier){
+  const row=el("publishedRows").insertRow();
+  for(const value of [chem(r.formula),r.K,r.hull_meV_atom,r.lambda.toFixed(2),r.omega_log_K]){
+    row.insertCell().textContent=value;
+  }
+}
+el("phases").addEventListener("change",update);
+el("stage").addEventListener("change",update);
+update();
+</script>
+</html>
