@@ -1,0 +1,38 @@
+{
+  "seed": 20261231,
+  "quick": false,
+  "backend": "JAX NVIDIA GeForce RTX 5090",
+  "python": "3.12.14",
+  "platform": "Linux",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "jax": "0.11.2",
+  "train_size": 2048,
+  "test_size": 512,
+  "per_setting": 256,
+  "endpoints": 12,
+  "calibration": [
+    2.9488248977872966,
+    3.589042753792933,
+    4.884648060950221,
+    5.757950196717192,
+    6.955514045951146,
+    7.751867072383967
+  ],
+  "challenges": [
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    2.0318896239564017,
+    5.6684551611931635,
+    7.75335935878685
+  ],
+  "isolation": [
+    "Landlock (file denial verified)",
+    "Landlock (file denial verified)"
+  ]
+}
