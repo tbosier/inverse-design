@@ -1,0 +1,839 @@
+{
+  "material": "LuBeH8",
+  "model": "Frozen Gamma doublet in a fixed cubic cell",
+  "scan_sha256": "b644f69202131c844b9ceca178b3a045bfb5c0f34ecd48c63712ab2eac738401",
+  "internal_sha256": "f5df042c9fb6af20c671f4e983e5ef36e88a5604804f481b4343c02e9d72fc4d",
+  "electronic_calculations": 120,
+  "device": "NVIDIA GeForce RTX 5090",
+  "precision": "float64",
+  "versions": {
+    "python": "3.12.14",
+    "torch": "2.14.1+cu130",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4"
+  },
+  "oscillator_checks": [
+    {
+      "dimensions": 1,
+      "max_energy_error_meV": 1.4008239013207913e-09
+    },
+    {
+      "dimensions": 2,
+      "max_energy_error_meV": 1.4249434965307728e-09
+    }
+  ],
+  "cases": [
+    {
+      "target_GPa": 50,
+      "k": 4,
+      "one_dimension": {
+        "origin_GPa": 51.84512165407543,
+        "max_atomic_force_eV_A": 2.137575027287101e-05,
+        "stiffness_at_002_eV_A2": -2.8049192827732337,
+        "minimum_q_A": 0.43823007646213613,
+        "minimum_meV": -27.9246193216881,
+        "E0_meV": -7.240150508960494,
+        "gap_meV": 19.843264998882734,
+        "max_FD_difference_meV": 0.00016176685424529325,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": -7.240159263975655,
+            "gap_meV": 19.843246510229044,
+            "rms_q_A": 0.3096328968135015,
+            "center_over_peak": 0.9550715819680573,
+            "peak_abs_q_A": 0.18586425781249993
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": -24.176872751885515,
+            "gap_meV": 0.0002578344129866572,
+            "rms_q_A": 0.41104293024750194,
+            "center_over_peak": 6.220325158564241e-06,
+            "peak_abs_q_A": 0.41608886718750004
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": -27.472319157998527,
+            "gap_meV": null,
+            "rms_q_A": 0.4361720836419319,
+            "center_over_peak": 2.993060440282705e-51,
+            "peak_abs_q_A": 0.43630371093749987
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": -27.86779828557837,
+            "gap_meV": null,
+            "rms_q_A": 0.43799197734206313,
+            "center_over_peak": 1.2029989020780814e-87,
+            "peak_abs_q_A": 0.43798828125
+          }
+        ]
+      },
+      "angle_checks": [],
+      "two_dimensions": {
+        "H": {
+          "mass_u": 1.008,
+          "E0_meV": -2.5338477194975404,
+          "gap_meV": 26.721705803542427,
+          "first_eight_levels_meV": [
+            -2.5338477194975404,
+            24.18785808404489,
+            24.187971003872512,
+            61.76888731056894,
+            61.76932506265009,
+            79.89509346009145,
+            103.39101326069543,
+            111.04794042939723
+          ],
+          "ground": {
+            "rms_q_A": 0.3856451376585324,
+            "rms_per_H_A": 0.13634614598498393,
+            "center_over_peak": 0.9988873822475147,
+            "outside_scanned_radius": 2.759936926666707e-08
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.4350216944835077,
+            "rms_per_H_A": 0.15380339506627538,
+            "center_over_peak": 0.8083041708489315,
+            "outside_scanned_radius": 1.37306323606583e-07
+          },
+          "thermal_TV_48_vs_96": 3.204640726270846e-09,
+          "grid_difference_meV": 0.000128733006549836,
+          "box_difference_meV": 6.321207501533421e-05,
+          "energy_only_spline_delta_E0_meV": -0.09496283210968506,
+          "FD_127_difference_meV": [
+            -0.0062284271780161,
+            -0.024029803284697504
+          ],
+          "FD_extrapolated_difference_meV": [
+            0.00014197895969146612,
+            0.0004203398819568882
+          ],
+          "density": "density-50-k4-H.npz"
+        },
+        "D": {
+          "mass_u": 2.014,
+          "E0_meV": -11.279183122562308,
+          "gap_meV": 13.676167606412355,
+          "first_eight_levels_meV": [
+            -11.279183122562308,
+            2.396984483850044,
+            2.3970878565962868,
+            23.453726032390698,
+            23.453865898809994,
+            37.71936114923988,
+            46.82936186504774,
+            53.02930998472262
+          ],
+          "ground": {
+            "rms_q_A": 0.3757208491432533,
+            "rms_per_H_A": 0.13283738013118113,
+            "center_over_peak": 0.9178273124913718,
+            "outside_scanned_radius": 1.0527006878758591e-10
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.4381508667303525,
+            "rms_per_H_A": 0.15490972452389773,
+            "center_over_peak": 0.5827906629376652,
+            "outside_scanned_radius": 3.119833333704056e-09
+          },
+          "thermal_TV_48_vs_96": 5.394407296167719e-06,
+          "grid_difference_meV": 0.00012983053241039447,
+          "box_difference_meV": 8.154021388911276e-05,
+          "energy_only_spline_delta_E0_meV": -0.13171305945009792,
+          "density": "density-50-k4-D.npz"
+        }
+      },
+      "static_minimum_meV": -34.06800454772101
+    },
+    {
+      "target_GPa": 50,
+      "k": 8,
+      "one_dimension": {
+        "origin_GPa": 50.36656861821895,
+        "max_atomic_force_eV_A": 0.1529403759054773,
+        "stiffness_at_002_eV_A2": -0.12161317952882333,
+        "minimum_q_A": 0.07851641049000242,
+        "minimum_meV": -0.18825613044483988,
+        "E0_meV": 19.66600876933635,
+        "gap_meV": 49.10732508799331,
+        "max_FD_difference_meV": 0.00024410972088162453,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": 19.66600315744123,
+            "gap_meV": 49.107293399632546,
+            "rms_q_A": 0.2050386147770766,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": 1.167221877285004,
+            "gap_meV": 27.244571425838394,
+            "rms_q_A": 0.0970421683666208,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": -0.041111154254433076,
+            "gap_meV": 7.517084307213945,
+            "rms_q_A": 0.06235412695053622,
+            "center_over_peak": 0.9232718951261093,
+            "peak_abs_q_A": 0.045483398437500044
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": -0.16007965374133484,
+            "gap_meV": 3.4856883740497224e-05,
+            "rms_q_A": 0.07714665877340378,
+            "center_over_peak": 1.8191459365991255e-06,
+            "peak_abs_q_A": 0.07692871093750009
+          }
+        ]
+      },
+      "angle_checks": [
+        {
+          "q_A": 0.16,
+          "error_meV": 1.3642420526593924e-09
+        },
+        {
+          "q_A": 0.36,
+          "error_meV": 0.020204452084726654
+        },
+        {
+          "q_A": 0.5,
+          "error_meV": 0.16211181900871452
+        }
+      ],
+      "internal_check": {
+        "origin_GPa": 49.90098107882131,
+        "max_atomic_force_eV_A": 0.0001652167364840655,
+        "shift_per_H_A": 0.011498859971639894,
+        "stiffness_at_002_eV_A2": -0.2599899516692296,
+        "delta_at_002_meV": -0.05292614150675945
+      },
+      "two_dimensions": {
+        "H": {
+          "mass_u": 1.008,
+          "E0_meV": 43.22081839802726,
+          "gap_meV": 53.56286108076253,
+          "first_eight_levels_meV": [
+            43.22081839802726,
+            96.7836794787898,
+            96.783681596854,
+            156.06696044877506,
+            156.06700082527092,
+            162.691907036497,
+            218.68824169972794,
+            219.69048837706842
+          ],
+          "ground": {
+            "rms_q_A": 0.27783145368046386,
+            "rms_per_H_A": 0.09822825246218608,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 2.8308468761656677e-10
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.30521158855731034,
+            "rms_per_H_A": 0.1079085919827963,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 2.7414217322187394e-09
+          },
+          "thermal_TV_48_vs_96": 1.6037084236314945e-10,
+          "grid_difference_meV": 4.8575454353327885e-06,
+          "box_difference_meV": 1.4315561791544695e-06,
+          "energy_only_spline_delta_E0_meV": -0.002798869387525549,
+          "neural": {
+            "parameters": 152,
+            "grid_amplitudes": 16129,
+            "energy_meV": 43.22163502797793,
+            "energy_difference_meV": 0.0008166299506687236,
+            "fidelity": 0.9999968306738419,
+            "rms_q_A": 0.2778228978555963,
+            "residual_meV": 0.49013317195634826,
+            "training_grid": 47,
+            "seed": 137,
+            "loss_evaluations": 240
+          },
+          "gaussian_error_meV": 0.17772180566237583,
+          "even_sine_controls": [
+            {
+              "coefficients": 16,
+              "fidelity": 0.9999394720240757,
+              "energy_difference_meV": 0.022912483580925236
+            },
+            {
+              "coefficients": 36,
+              "fidelity": 0.9999998991973252,
+              "energy_difference_meV": 8.004701863156827e-05
+            },
+            {
+              "coefficients": 64,
+              "fidelity": 0.9999999969057363,
+              "energy_difference_meV": 4.192758321086565e-06
+            },
+            {
+              "coefficients": 100,
+              "fidelity": 0.9999999997837146,
+              "energy_difference_meV": 4.330593106338654e-07
+            },
+            {
+              "coefficients": 144,
+              "fidelity": 0.9999999999911906,
+              "energy_difference_meV": 2.7283363068786315e-08
+            }
+          ],
+          "checkpoint": "state-50-k8-H.npz",
+          "FD_127_difference_meV": [
+            -0.013703183503563365,
+            -0.05052655557058472
+          ],
+          "FD_extrapolated_difference_meV": [
+            9.755548757706123e-06,
+            6.279411811360713e-05
+          ],
+          "density": "density-50-k8-H.npz"
+        },
+        "D": {
+          "mass_u": 2.014,
+          "E0_meV": 27.93360925863995,
+          "gap_meV": 35.06279603408409,
+          "first_eight_levels_meV": [
+            27.93360925863995,
+            62.99640529272404,
+            62.996405393381764,
+            102.0717587113437,
+            102.07176388706503,
+            106.76887933218667,
+            143.56504932577525,
+            144.2968900295456
+          ],
+          "ground": {
+            "rms_q_A": 0.24288152734794557,
+            "rms_per_H_A": 0.0858715875063391,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 7.723451288924615e-14
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.29186159922970834,
+            "rms_per_H_A": 0.1031886579916386,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 3.3332729843163126e-11
+          },
+          "thermal_TV_48_vs_96": 3.87045708507942e-07,
+          "grid_difference_meV": 1.966820081800158e-06,
+          "box_difference_meV": 2.271775045858959e-06,
+          "energy_only_spline_delta_E0_meV": -0.0020876508362438484,
+          "neural": {
+            "parameters": 152,
+            "grid_amplitudes": 16129,
+            "energy_meV": 27.933757243537624,
+            "energy_difference_meV": 0.0001479848976727871,
+            "fidelity": 0.9999991192428509,
+            "rms_q_A": 0.24288125695186094,
+            "residual_meV": 0.16665842870253936,
+            "training_grid": 47,
+            "seed": 137,
+            "loss_evaluations": 228
+          },
+          "gaussian_error_meV": 0.15320323986203407,
+          "even_sine_controls": [
+            {
+              "coefficients": 16,
+              "fidelity": 0.9999230782810037,
+              "energy_difference_meV": 0.021824562098527595
+            },
+            {
+              "coefficients": 36,
+              "fidelity": 0.9999974521052579,
+              "energy_difference_meV": 0.0010419345572824923
+            },
+            {
+              "coefficients": 64,
+              "fidelity": 0.9999999876007877,
+              "energy_difference_meV": 8.606096415370024e-06
+            },
+            {
+              "coefficients": 100,
+              "fidelity": 0.9999999990329729,
+              "energy_difference_meV": 9.736025319284636e-07
+            },
+            {
+              "coefficients": 144,
+              "fidelity": 0.9999999999553699,
+              "energy_difference_meV": 6.473150140906547e-08
+            }
+          ],
+          "checkpoint": "state-50-k8-D.npz",
+          "density": "density-50-k8-D.npz"
+        }
+      },
+      "static_minimum_meV": -0.18825613044483988
+    },
+    {
+      "target_GPa": 50,
+      "k": 12,
+      "one_dimension": {
+        "origin_GPa": 50.30110686307457,
+        "max_atomic_force_eV_A": 0.17052326648930574,
+        "stiffness_at_002_eV_A2": 0.2067681162306113,
+        "minimum_q_A": 0.0,
+        "minimum_meV": 0.0,
+        "E0_meV": 22.642740471539202,
+        "gap_meV": 52.563879556124306,
+        "max_FD_difference_meV": 0.0002594749803075391,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": 22.642734071927116,
+            "gap_meV": 52.56384537289978,
+            "rms_q_A": 0.19833183754974662,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": 2.1185507069962424,
+            "gap_meV": 37.05476530786411,
+            "rms_q_A": 0.08357439984046874,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": 0.2338396325967363,
+            "gap_meV": 30.760031946977232,
+            "rms_q_A": 0.03245012046083236,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": 0.02848942757271551,
+            "gap_meV": 29.263944690143127,
+            "rms_q_A": 0.011762160271308685,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          }
+        ]
+      },
+      "angle_checks": [],
+      "internal_check": {
+        "origin_GPa": 49.804921469586965,
+        "max_atomic_force_eV_A": 0.0001883737992796758,
+        "shift_per_H_A": 0.01265494967250185,
+        "stiffness_at_002_eV_A2": 0.06702865941472327,
+        "delta_at_002_meV": 0.013061464414931834
+      }
+    },
+    {
+      "target_GPa": 100,
+      "k": 4,
+      "one_dimension": {
+        "origin_GPa": 105.87210567287309,
+        "max_atomic_force_eV_A": 4.4087484937796455e-05,
+        "stiffness_at_002_eV_A2": -3.856166232328199,
+        "minimum_q_A": 0.1240995829747408,
+        "minimum_meV": -7.765351481204853,
+        "E0_meV": 9.549046244003565,
+        "gap_meV": 42.003829523920004,
+        "max_FD_difference_meV": 0.0003080555723011802,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": 9.549038374287205,
+            "gap_meV": 42.00380100739008,
+            "rms_q_A": 0.22031414053954662,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": -5.257173974939984,
+            "gap_meV": 6.8268167510748405,
+            "rms_q_A": 0.16445065088777822,
+            "center_over_peak": 0.4117829324511688,
+            "peak_abs_q_A": 0.13813476562500004
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": -7.332903298315815,
+            "gap_meV": 5.034162975370293e-06,
+            "rms_q_A": 0.1359060213829802,
+            "center_over_peak": 8.131370392455764e-08,
+            "peak_abs_q_A": 0.1302734375000001
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": -7.707751684635151,
+            "gap_meV": null,
+            "rms_q_A": 0.1253446648948814,
+            "center_over_peak": 5.329746645418666e-60,
+            "peak_abs_q_A": 0.12465820312500009
+          }
+        ]
+      },
+      "angle_checks": [],
+      "two_dimensions": {
+        "H": {
+          "mass_u": 1.008,
+          "E0_meV": 27.537631912298583,
+          "gap_meV": 48.618545157419085,
+          "first_eight_levels_meV": [
+            27.537631912298583,
+            76.15617706971767,
+            76.15618887727841,
+            135.24420361276407,
+            135.24422939401245,
+            149.18840076225302,
+            201.6199024225457,
+            203.09438498942356
+          ],
+          "ground": {
+            "rms_q_A": 0.29025737987124867,
+            "rms_per_H_A": 0.10262148079819981,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 2.655080632710026e-12
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.31605350710820396,
+            "rms_per_H_A": 0.11174178904700086,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 1.0988073105344742e-11
+          },
+          "thermal_TV_48_vs_96": 1.596519436547973e-12,
+          "grid_difference_meV": 4.638493904599028e-05,
+          "box_difference_meV": 5.8563674742995175e-05,
+          "energy_only_spline_delta_E0_meV": 0.015173900301305998,
+          "FD_127_difference_meV": [
+            -0.012244723590289913,
+            -0.051810980945588
+          ],
+          "FD_extrapolated_difference_meV": [
+            0.00011718188766898785,
+            3.745248844388982e-05
+          ],
+          "density": "density-100-k4-H.npz"
+        },
+        "D": {
+          "mass_u": 2.014,
+          "E0_meV": 13.619736387466308,
+          "gap_meV": 29.209643848347024,
+          "first_eight_levels_meV": [
+            13.619736387466308,
+            42.82938023581333,
+            42.82938568495436,
+            78.79781361741892,
+            78.79782806181,
+            87.98294890138644,
+            119.21937129501808,
+            120.93241650330127
+          ],
+          "ground": {
+            "rms_q_A": 0.2646588666213392,
+            "rms_per_H_A": 0.09357103964454748,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 1.0779788371283976e-14
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.3112576352713686,
+            "rms_per_H_A": 0.11004619229823692,
+            "center_over_peak": 0.9963074758763415,
+            "outside_scanned_radius": 2.765865155126197e-14
+          },
+          "thermal_TV_48_vs_96": 3.695478053231363e-08,
+          "grid_difference_meV": 3.6819228057052844e-05,
+          "box_difference_meV": 7.664094959537737e-05,
+          "energy_only_spline_delta_E0_meV": 0.012479144375328668,
+          "density": "density-100-k4-D.npz"
+        }
+      },
+      "static_minimum_meV": -7.831321099574472
+    },
+    {
+      "target_GPa": 100,
+      "k": 8,
+      "one_dimension": {
+        "origin_GPa": 103.33366062394867,
+        "max_atomic_force_eV_A": 0.17250275003019974,
+        "stiffness_at_002_eV_A2": 0.6408731739821221,
+        "minimum_q_A": 0.0,
+        "minimum_meV": 0.0,
+        "E0_meV": 35.55001814544032,
+        "gap_meV": 78.20822474283837,
+        "max_FD_difference_meV": 0.00048503927957410653,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": 35.55000405482664,
+            "gap_meV": 78.20815683334214,
+            "rms_q_A": 0.16274482948712762,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": 3.663500442482365,
+            "gap_meV": 62.97733816333566,
+            "rms_q_A": 0.06412816394788655,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": 0.40987520841504005,
+            "gap_meV": 53.98381459842075,
+            "rms_q_A": 0.024494754507848836,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": 0.049657733827035665,
+            "gap_meV": 51.16504876808396,
+            "rms_q_A": 0.008894452064245467,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          }
+        ]
+      },
+      "angle_checks": [
+        {
+          "q_A": 0.16,
+          "error_meV": 9.094947017729282e-10
+        },
+        {
+          "q_A": 0.36,
+          "error_meV": 0.027687583497026935
+        },
+        {
+          "q_A": 0.5,
+          "error_meV": 0.259460546203627
+        }
+      ],
+      "internal_check": {
+        "origin_GPa": 102.90176014506352,
+        "max_atomic_force_eV_A": 3.295428167067614e-05,
+        "shift_per_H_A": 0.00964919148270163,
+        "stiffness_at_002_eV_A2": 0.5768012832028777,
+        "delta_at_002_meV": 0.11374358382454375
+      },
+      "two_dimensions": {
+        "H": {
+          "mass_u": 1.008,
+          "E0_meV": 73.87635282289166,
+          "gap_meV": 81.59888460732874,
+          "first_eight_levels_meV": [
+            73.87635282289166,
+            155.4752374302204,
+            155.47523763532456,
+            241.64364773550503,
+            241.64365203742673,
+            246.5925594983516,
+            330.5955743317575,
+            331.7058911118524
+          ],
+          "ground": {
+            "rms_q_A": 0.22534422468915064,
+            "rms_per_H_A": 0.07967121468946171,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 2.079349349128299e-14
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.233865925877986,
+            "rms_per_H_A": 0.08268409103839719,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 7.895164441218096e-14
+          },
+          "thermal_TV_48_vs_96": 1.5076976517268874e-14,
+          "grid_difference_meV": 3.816670327005944e-06,
+          "box_difference_meV": 1.4785070806544454e-06,
+          "energy_only_spline_delta_E0_meV": -0.0022058767969873605,
+          "neural": {
+            "parameters": 152,
+            "grid_amplitudes": 16129,
+            "energy_meV": 73.8765594601861,
+            "energy_difference_meV": 0.00020663729444203582,
+            "fidelity": 0.9999994455245891,
+            "rms_q_A": 0.2253439791122756,
+            "residual_meV": 0.29394716887635197,
+            "training_grid": 47,
+            "seed": 137,
+            "loss_evaluations": 226
+          },
+          "gaussian_error_meV": 0.06824909255125078,
+          "even_sine_controls": [
+            {
+              "coefficients": 16,
+              "fidelity": 0.9995598095835051,
+              "energy_difference_meV": 0.1960779234452953
+            },
+            {
+              "coefficients": 36,
+              "fidelity": 0.9999984318905056,
+              "energy_difference_meV": 0.0012602807120676296
+            },
+            {
+              "coefficients": 64,
+              "fidelity": 0.9999999772068594,
+              "energy_difference_meV": 3.095168030209372e-05
+            },
+            {
+              "coefficients": 100,
+              "fidelity": 0.9999999991738555,
+              "energy_difference_meV": 1.7375090810567428e-06
+            },
+            {
+              "coefficients": 144,
+              "fidelity": 0.9999999999018181,
+              "energy_difference_meV": 2.774097479507631e-07
+            }
+          ],
+          "checkpoint": "state-100-k8-H.npz",
+          "FD_127_difference_meV": [
+            -0.03175476882488759,
+            -0.10691386250671897
+          ],
+          "FD_extrapolated_difference_meV": [
+            3.943681423090872e-05,
+            0.00022711516098339324
+          ],
+          "density": "density-100-k8-H.npz"
+        },
+        "D": {
+          "mass_u": 2.014,
+          "E0_meV": 50.37632821201093,
+          "gap_meV": 55.5311184456154,
+          "first_eight_levels_meV": [
+            50.37632821201093,
+            105.90744665762634,
+            105.90744695922497,
+            164.48875162353394,
+            164.4887519773388,
+            167.78649628227717,
+            224.9825495727561,
+            225.54790865106747
+          ],
+          "ground": {
+            "rms_q_A": 0.1932535667172206,
+            "rms_per_H_A": 0.06832545375711678,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 5.018033497610327e-17
+          },
+          "thermal_300K": {
+            "rms_q_A": 0.2135593557974349,
+            "rms_per_H_A": 0.07550463433509842,
+            "center_over_peak": 1.0,
+            "outside_scanned_radius": 1.5904914713784273e-16
+          },
+          "thermal_TV_48_vs_96": 6.018320098493358e-10,
+          "grid_difference_meV": 4.67145257199153e-06,
+          "box_difference_meV": 1.8190966372122475e-06,
+          "energy_only_spline_delta_E0_meV": 0.0008336605284292586,
+          "neural": {
+            "parameters": 152,
+            "grid_amplitudes": 16129,
+            "energy_meV": 50.376368123185124,
+            "energy_difference_meV": 3.9911174191942234e-05,
+            "fidelity": 0.9999998510316404,
+            "rms_q_A": 0.19325385138844456,
+            "residual_meV": 0.11820085201818538,
+            "training_grid": 47,
+            "seed": 137,
+            "loss_evaluations": 243
+          },
+          "gaussian_error_meV": 0.04845765822343584,
+          "even_sine_controls": [
+            {
+              "coefficients": 16,
+              "fidelity": 0.9946370118536823,
+              "energy_difference_meV": 1.1991149799292917
+            },
+            {
+              "coefficients": 36,
+              "fidelity": 0.9999969264828379,
+              "energy_difference_meV": 0.0015588517859391193
+            },
+            {
+              "coefficients": 64,
+              "fidelity": 0.9999997298512477,
+              "energy_difference_meV": 0.00019093261637709302
+            },
+            {
+              "coefficients": 100,
+              "fidelity": 0.9999999935726152,
+              "energy_difference_meV": 6.823289822044387e-06
+            },
+            {
+              "coefficients": 144,
+              "fidelity": 0.9999999994193731,
+              "energy_difference_meV": 8.464667300422946e-07
+            }
+          ],
+          "checkpoint": "state-100-k8-D.npz",
+          "density": "density-100-k8-D.npz"
+        }
+      },
+      "static_minimum_meV": 0.0
+    },
+    {
+      "target_GPa": 100,
+      "k": 12,
+      "one_dimension": {
+        "origin_GPa": 103.25348836203027,
+        "max_atomic_force_eV_A": 0.19305152596438907,
+        "stiffness_at_002_eV_A2": 1.097218274078755,
+        "minimum_q_A": 0.0,
+        "minimum_meV": 0.0,
+        "E0_meV": 38.04166651890306,
+        "gap_meV": 81.05026725378825,
+        "max_FD_difference_meV": 0.0005077045042711781,
+        "coherent": [
+          {
+            "cells": 1,
+            "E0_meV_per_cell": 38.041651308472275,
+            "gap_meV": 81.05019630245788,
+            "rms_q_A": 0.1598918478993705,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 8,
+            "E0_meV_per_cell": 4.341201232339905,
+            "gap_meV": 71.1333433970008,
+            "rms_q_A": 0.060358850545390474,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 64,
+            "E0_meV_per_cell": 0.5279364424954754,
+            "gap_meV": 67.92885714572648,
+            "rms_q_A": 0.021838067645737938,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          },
+          {
+            "cells": 512,
+            "E0_meV_per_cell": 0.06565067773359619,
+            "gap_meV": 67.28989553363294,
+            "rms_q_A": 0.007755303918767222,
+            "center_over_peak": 1.0,
+            "peak_abs_q_A": 0.0
+          }
+        ]
+      },
+      "angle_checks": [],
+      "internal_check": {
+        "origin_GPa": 102.77260189558766,
+        "max_atomic_force_eV_A": 2.5829031579719135e-05,
+        "shift_per_H_A": 0.010566696380973552,
+        "stiffness_at_002_eV_A2": 0.9933199953311922,
+        "delta_at_002_meV": 0.19809887544397498
+      }
+    }
+  ]
+}

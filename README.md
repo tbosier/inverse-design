@@ -12,6 +12,12 @@ The study looked for superconductivity **above 300 K at the lowest sustainable p
 
 The new study combines a discrete design search, Quantum ESPRESSO calculations, a HiGHS comparison against competing phases, and a pressure–temperature frontier. The [study](superconductors/README.md) separates published estimates from new computations and lists exactly what remains untested. Save the HTML report and open it locally to explore the structures, pressure caps and spectra.
 
+## Quantum simulation on the RTX 5090
+
+[Explore the batch search](https://raw.githubusercontent.com/tbosier/inverse-design/main/quantum/search_results/report.html) · [Inspect hydrogen vibrations](https://raw.githubusercontent.com/tbosier/inverse-design/main/quantum/results/report.html) · [Review the calculations and run them](quantum/README.md)
+
+We scored 4,642 generated hydride formulas across 13 pressures and ran a simulated 16-qubit optimizer over the scores. It recovered the exact winner in 31 of 32 trials. All 20 raw matches at or above 300 K fell below the target after withholding their closest chemical families. A separate nuclear Schrödinger solver tested a hydrogen vibration in LuBeH₈. Its stiffness near 50 GPa still changes sign with electronic sampling. The simulator has yet to identify a credible room-temperature superconductor.
+
 ## Original benchmark results from seed 20261231
 
 | Test | Measurement |

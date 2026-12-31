@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydrogen in LuBeH₈ · Quantum motion</title>
+<style>
+:root{--ink:#122437;--slate:#536579;--rule:#cbd6de;--paper:#f1f4f6;--mint:#087366;--orange:#b3431c;--night:#101f33}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.5 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{margin:0 auto;padding:32px clamp(14px,4vw,60px) 48px;max-width:1320px}
+header,.title,.legend,.scales,.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--rule);padding-bottom:13px}
+.tag,legend,.eyebrow{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.095em;text-transform:uppercase;color:var(--mint)}
+.tag{color:var(--slate);font-size:11px;letter-spacing:.05em}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(32px,5vw,60px);line-height:1.07;letter-spacing:-.052em;font-weight:650;margin:26px 0 13px}
+h2{font-size:21px;letter-spacing:-.035em;font-weight:650;line-height:1.2}
+.intro{font-size:clamp(16px,1.8vw,19px);max-width:820px;color:#394c60}
+.controls{display:flex;gap:18px 30px;margin:25px 0;flex-wrap:wrap}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0 0 7px;color:var(--slate)}
+.toggle{display:flex;background:#dfe6eb;border-radius:9px;padding:3px;gap:2px}
+label{position:relative;flex:1;cursor:pointer;text-align:center}
+label input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0}
+label span{display:block;font-weight:600;font-size:14px;padding:7px 15px;white-space:nowrap;min-width:66px;border-radius:6px}
+label input:checked+span{color:white;background:var(--ink)}
+label input:focus-visible+span,button:focus-visible{outline:3px solid #ed932b;outline-offset:3px}
+.indicators{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-radius:14px;background:#fff;overflow:hidden}
+.stat{padding:18px 22px;border-right:1px solid var(--rule)}
+.stat:last-child{border:0}
+.stat span{display:block;font-size:14px;color:var(--slate);font-weight:500}
+.stat b{display:block;font-size:clamp(21px,2.6vw,32px);letter-spacing:-.04em;line-height:1.4;font-weight:600}
+.panels{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin:18px 0}
+article,section{background:white;padding:clamp(16px,2vw,26px);border-radius:14px;border:1px solid var(--rule);min-width:0}
+section{margin:18px 0}
+.dark{background:var(--night);border-color:var(--night);color:white}
+.dark p,.dark figcaption,.scales{color:#c5d7e6}
+article p,section p,figcaption{font-size:14px;color:var(--slate);margin-top:9px}
+button{font:600 13px system-ui,sans-serif;background:#fff;color:var(--ink);cursor:pointer;padding:7px 11px;border:1px solid #9bafbf;border-radius:7px}
+button:hover{background:#eef7f5}
+#curve{display:block;width:100%;margin-top:15px}
+.legend,.scales{font-size:13px;justify-content:flex-start;gap:8px 18px}
+.legend span{display:flex;align-items:center;gap:6px}
+.swatch{width:14px;height:3px;background:var(--mint)}
+.dash{width:15px;border-top:2px dashed var(--orange)}
+.dot{background:var(--ink);display:inline-block;width:7px;height:7px;border-radius:50%}
+#map{width:100%;max-width:350px;aspect-ratio:1;display:block;margin:4px auto;cursor:crosshair}
+.scales{justify-content:center;gap:9px;font:12px ui-monospace,monospace}
+.gradient{height:7px;width:130px;border-radius:2px;background:linear-gradient(to right,#101f33,#244476,#107e91,#52d0b3,#fff1a5)}
+#readout{font:12px/1.5 ui-monospace,monospace;color:#d9eee9;min-height:19px;text-align:center;margin-top:9px}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:14px;margin-top:15px}
+td,th{border-bottom:1px solid #dae2e7;padding:10px 7px}
+th{color:var(--slate);font-weight:550}
+td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:none}
+tr.active{background:#e9f6f3}
+.scroll{overflow-x:auto}
+.pos{color:var(--mint)}
+.neg{color:var(--orange)}
+.summary{border-left:3px solid var(--mint);padding:3px 0 3px 14px;margin:19px 0 0;font-size:15px;color:var(--ink)}
+footer{font-size:13px;color:var(--slate);margin-top:20px}
+@media(max-width:860px){.panels{grid-template-columns:1fr}.indicators{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--rule)}.stat{padding:13px 15px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:13px}label span{padding:8px 5px;min-width:auto}#map{max-width:330px}}
+@media(max-width:480px){.stat span{font-size:12px}.stat b{font-size:20px}.controls{gap:13px 8px}label span{font-size:12px}legend,.eyebrow{font-size:11px}.tag{font-size:10px}main{padding-top:19px}.legend{font-size:12px}td,th{padding:8px 6px;font-size:12px}h2{font-size:19px}#readout{font-size:11px}header{gap:5px}}
+@media(max-width:350px){.controls{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="eyebrow">Inverse design &nbsp;/&nbsp; <span style="text-transform:none">LuBeH₈</span></span><span id="device" class="tag"></span></header>
+<h1>Where does hydrogen settle?</h1>
+<p class="intro">Two collective vibrations let the eight hydrogen atoms shift inside the crystal. Explore the energy of that distortion and the quantum probability of finding it. These calculations leave the superconducting transition temperature unknown.</p>
+<form class="controls">
+<fieldset><legend>Pressure target</legend><div class="toggle">
+<label><input type="radio" name="p" value="50" checked><span>50 GPa</span></label>
+<label><input type="radio" name="p" value="100"><span>100 GPa</span></label></div></fieldset>
+<fieldset><legend>Electronic grid</legend><div class="toggle">
+<label><input type="radio" name="k" value="4"><span>4³</span></label>
+<label><input type="radio" name="k" value="8" checked><span>8³</span></label></div></fieldset>
+<fieldset><legend>Isotope</legend><div class="toggle">
+<label><input type="radio" name="iso" value="H" checked><span>Hydrogen</span></label>
+<label><input type="radio" name="iso" value="D"><span>Deuterium</span></label></div></fieldset>
+<fieldset><legend>Density</legend><div class="toggle">
+<label><input type="radio" name="t" value="ground" checked><span>Ground</span></label>
+<label><input type="radio" name="t" value="thermal"><span>300 K</span></label></div></fieldset>
+</form>
+<div class="indicators" aria-live="polite">
+<div class="stat"><span>Calculated pressure</span><b id="pressure"></b></div>
+<div class="stat"><span>Static minimum</span><b id="well"></b></div>
+<div class="stat"><span>First vibration gap</span><b id="gap"></b></div>
+<div class="stat"><span>RMS motion per atom¹</span><b id="rms"></b></div>
+</div>
+<div class="panels">
+<article>
+<div class="title"><h2>Energy along one direction</h2><button type="button" id="zoom" aria-pressed="false">Zoom near zero</button></div>
+<p>Energy relative to the undistorted cell, in meV. The two horizontal lines show the lowest two energies of the two-dimensional model when in range.</p>
+<figure>
+<svg id="curve" role="img" aria-label="Frozen energy against collective displacement"></svg>
+<div class="legend"><span><i class="swatch"></i>Fitted potential</span><span><i class="dot"></i>DFT samples</span><span><i class="dash"></i>Quantum levels</span></div>
+<figcaption>Only positive shifts were sampled. The negative side follows by symmetry. The static minimum above includes both directions.</figcaption>
+</figure>
+<p id="finding" class="summary"></p>
+</article>
+<article class="dark">
+<h2>Probability of each distortion</h2>
+<p>Both axes are collective displacements in Å. The cross marks the cubic geometry. Bright areas have the highest probability density.</p>
+<canvas id="map" width="700" height="700" role="img" aria-label="Relative probability density in the two hydrogen coordinates"></canvas>
+<div class="scales">0<span class="gradient"></span>Peak</div>
+<div id="readout"></div>
+</article>
+</div>
+<section>
+<h2>Does the distortion lower the energy?</h2>
+<p id="comparison"></p>
+<div class="scroll"><table><thead><tr><th>Electronic<br>grid</th><th>Pressure<br>GPa</th><th>Original stiffness<br>eV/Å²</th><th>After adjustment<br>eV/Å²</th><th>1D gap for H<br>meV</th></tr></thead>
+<tbody id="table"></tbody></table></div>
+<p>Positive stiffness means the force pushes back at 0.02 Å. Negative means it encourages the shift. The adjustment lets hydrogen move radially while holding the cubic cell fixed. The 12³ calculation tests one direction only. All 1D gaps use the original coordinates.</p>
+</section>
+<section>
+<h2>How accurate is the neural wavefunction?</h2>
+<p id="network"></p>
+<p id="control"></p>
+<p id="check"></p>
+</section>
+<section>
+<h2>What if multiple cells move together?</h2>
+<p>In this separate one-dimensional hydrogen test, every cell must undergo the exact same shift. Both the mass and the potential scale with the number of cells. The assumed number of cells affects the predicted density, especially near a shallow minimum.</p>
+<div class="scroll"><table><thead><tr><th>Cells</th><th>Peak displacement magnitude (Å)</th><th>Centre density relative to peak</th></tr></thead><tbody id="coherent"></tbody></table></div>
+</section>
+<footer>
+¹ Root mean square displacement per hydrogen isotope from these two modes alone. The pressure shown is the calculated stress at the undistorted geometry. The model assumes one primitive cell of inertia, uniform motion at the zone centre, a fixed cell and no other vibrations. Changing the assumed number of cells moving together can change the preferred geometry. A 300 K population is only a thermal average. Bulk stability and superconductivity require separate tests.
+</footer>
+</main>
+<script id="data" type="application/json">__EXPERIMENT__</script>
+<script>
+"use strict";
+const data = JSON.parse(document.getElementById('data').textContent);
+const el = id => document.getElementById(id);
+const put = (id,value) => {el(id).textContent=value};
+const fmt = (x,d=2) => Number(Number(x).toFixed(d)).toFixed(d).replace('-','−');
+const form=document.querySelector('form');
+let zoom=false, current;
+put('device',data.device+' / float64');
+function curve(c,row) {
+ const svg=el("curve"), small=svg.clientWidth<430;
+ const W=small?360:570,H=small?310:328,L=52,R=W-16,B=H-45,T=15;
+ const xmax=zoom ? .14 : .6, count=Math.round(xmax/.002);
+ const ys=c.curve.slice(0,count+1),lines=[row.E0_meV,row.E0_meV+row.gap_meV];
+ const top=Math.max(...ys,zoom?0:lines[1]), bottom=Math.min(...ys,0,zoom?0:lines[0]);
+ const span=top-bottom, lo=bottom-.12*span, hi=top+.1*span;
+ const X=q=>L+(R-L)*(q+xmax)/(2*xmax),Y=v=>B-(B-T)*(v-lo)/(hi-lo);
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ let html='';
+ function line(x,y,u,v,color,dash=''){
+  html+='<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+color+'" stroke-dasharray="'+dash+'"/>';
+ }
+ function text(x,y,str,align='middle',color='#536579'){
+  html+='<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="13" text-anchor="'+align+'">'+str+'</text>';
+ }
+ for(let i=0;i<=4;i++){
+   let value=bottom+i*span/4;
+   line(L,Y(value),R,Y(value),'#dee5eb');
+   text(L-7,Y(value)+4,fmt(value,span<3?2:span<20?1:0),'end');
+ }
+ for(let i=-2;i<=2;i++){
+   const q=i*xmax/2;
+   text(X(q),B+15,fmt(q,zoom?2:1));
+ }
+ line(X(0),T,X(0),B,'#bdcad5','4 4');
+ line(L,Y(0),R,Y(0),'#98aab8');
+ text((L+R)/2,H-3,'Collective shift  q₁  (Å)');
+ for(let i=0;i<2;i++){
+  if(lines[i]>hi||lines[i]<lo)continue;
+  line(L,Y(lines[i]),R,Y(lines[i]),'#b3431c','6 4');
+  text(R-4,Y(lines[i])-5,i?'E₁':'E₀','end','#b3431c');
+ }
+ let d='';
+ for(let i=-count;i<=count;i++)d+=(d?'L':'M')+X(i*.002)+' '+Y(ys[Math.abs(i)]);
+ html+='<path d="'+d+'" stroke="#087366" stroke-width="2.8" fill="none"/>';
+ for(const [x,y] of c.samples){
+  if(x>xmax)continue;
+  html+='<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="4" stroke="white" fill="#122437"><title>'+fmt(x,2)+' Å / '+fmt(y,4)+' meV</title></circle>';
+ }
+ svg.innerHTML=html;
+}
+function density(row,kind){
+ const encoded=atob(row[kind+'_map']),n=Math.round(Math.sqrt(encoded.length));
+ const canvas=el('map'),ctx=canvas.getContext('2d'),w=canvas.width;
+ const off=document.createElement('canvas');
+ off.height=off.width=n;
+ const draw=off.getContext('2d'), raster=draw.createImageData(n,n);
+ const colors=[[16,31,51],[36,68,118],[16,126,145],[82,208,179],[255,241,165]];
+ for(let i=0;i<encoded.length;i++){
+  const f=encoded.charCodeAt(i)*4/255,a=Math.min(3,Math.floor(f));
+  for(let j=0;j<3;j++)raster.data[4*i+j]=(1-f+a)*colors[a][j]+(f-a)*colors[a+1][j];
+  raster.data[4*i+3]=255;
+ }
+ draw.putImageData(raster,0,0);
+ ctx.clearRect(0,0,w,w);
+ const half=0.8,rowHalf=half/row.step,lo=72,hi=w-44,mid=(lo+hi)/2;
+ ctx.drawImage(off,n/2-rowHalf,n/2-rowHalf,rowHalf*2,rowHalf*2,lo,lo,hi-lo,hi-lo);
+ ctx.strokeStyle='#7591ac';ctx.lineWidth=1.3;ctx.strokeRect(lo,lo,hi-lo,hi-lo);
+ ctx.fillStyle='#c5d7e6';ctx.font='23px system-ui';ctx.textAlign='center';
+ for (const q of [-.6,-.3,0,.3,.6]){
+  const off=q*(hi-lo)/2/half;
+  ctx.fillText(fmt(q,1),mid+off,hi+28);
+  ctx.fillText(fmt(q,1),lo-34,mid-off+6);
+ }
+ ctx.fillText('q₂',lo,lo-20);ctx.fillText('q₁',hi+21,hi+26);
+ ctx.strokeStyle='white';ctx.lineWidth=4;ctx.beginPath();
+ ctx.moveTo(mid-12,mid);ctx.lineTo(mid+12,mid);ctx.moveTo(mid,mid-12);ctx.lineTo(mid,mid+12);ctx.stroke();
+ ctx.strokeStyle='#101f33';ctx.lineWidth=2;ctx.stroke();
+ const center=()=>put("readout","At centre  "+fmt(100*row[kind==='ground'?'ground':'thermal_300K'].center_over_peak,2)+"% of peak");
+ center();
+ canvas.onpointerleave=center;
+ canvas.onpointermove=ev=>{
+  const rect=canvas.getBoundingClientRect();
+  const x=(ev.clientX-rect.left)*w/rect.width,y=(ev.clientY-rect.top)*w/rect.height;
+  if(x<lo||x>hi||y<lo||y>hi){center();return}
+  const q1=(x-mid)*2*half/(hi-lo),q2=(mid-y)*2*half/(hi-lo);
+  const ix=Math.round((n-1)/2+q1/row.step),iy=Math.round((n-1)/2-q2/row.step);
+  put('readout','('+fmt(q1,2)+', '+fmt(q2,2)+') Å  ≈ '+fmt(100*encoded.charCodeAt(iy*n+ix)/255,1)+'% of peak');
+ };
+}
+function cell(x){
+ if(x===undefined)return '<td>—</td>';
+ return '<td class="'+(x<0?'neg':'pos')+'">'+(x<0?'':'+')+fmt(x,3)+'</td>';
+}
+function refresh(){
+ const state=Object.fromEntries(new FormData(form));
+ const cases=data.cases.filter(c=>c.target_GPa===Number(state.p));
+ const c=cases.find(c=>c.k===Number(state.k)),r=c.two_dimensions[state.iso];
+ const dist=state.t==='ground'?r.ground:r.thermal_300K;
+ put('pressure',fmt(c.one_dimension.origin_GPa)+' GPa');
+ put('well',fmt(c.static_minimum_meV,3)+' meV');
+ put('gap',fmt(r.gap_meV)+' meV');
+ put('rms',fmt(dist.rms_per_H_A,4)+' Å');
+ put('finding',(c.static_minimum_meV<-.0001?'The fitted surface has an off-centre minimum. ':'The lowest static energy occurs at the centre. ')+(dist.center_over_peak>.999999?'The probability density peaks at the centre.':'The density at the centre reaches '+fmt(dist.center_over_peak*100,2)+'% of its peak.'));
+ current=[c,r];curve(c,r);density(r,state.t);
+ put('comparison','The table compares how finely the electronic calculation sampled the crystal at the '+state.p+' GPa target. Changing this grid alters the potential entering the quantum calculation.');
+ el('table').innerHTML=cases.map(x=>'<tr class="'+(x===c?'active':'')+'"><td>'+x.k+'³</td><td>'+fmt(x.one_dimension.origin_GPa)+'</td>'+cell(x.one_dimension.stiffness_at_002_eV_A2)+cell(x.internal_check?.stiffness_at_002_eV_A2)+'<td>'+fmt(x.one_dimension.gap_meV)+'</td></tr>').join('');
+ el('coherent').innerHTML=c.one_dimension.coherent.map(s=>'<tr><td>'+s.cells+'</td><td>'+fmt(s.peak_abs_q_A,4)+'</td><td>'+fmt(100*s.center_over_peak,2)+'%</td></tr>').join('');
+ const fit=r.neural;
+ const baseline=r.even_sine_controls?.find(x=>x.coefficients===64);
+ put('control', baseline ? 'A simpler expansion in 64 symmetry-adapted sine functions missed by '+fmt(Math.abs(baseline.energy_difference_meV),7)+' meV. The small size of this problem makes the direct solver competitive.' : '');
+ if(fit){
+  put('network','A '+fit.parameters+'-parameter neural network minimized the energy on a '+fit.training_grid+' × '+fit.training_grid+' grid. On a finer grid of '+fit.grid_amplitudes.toLocaleString('en-US')+' amplitudes, its ground-state energy differed from direct diagonalization by '+fmt(Math.abs(fit.energy_difference_meV),6)+' meV. The squared overlap was '+fmt(100*fit.fidelity,6)+'%. A single optimized Gaussian missed by '+fmt(r.gaussian_error_meV,4)+' meV.');
+ }else{
+  put('network',c.k===4?'Choose the 8³ electronic grid to see the trained wavefunction. Both grids use direct diagonalization for the maps.':'This run skipped neural training.');
+ }
+ put('check','Enlarging the quantum basis and refining the grid changed the first three energies by at most '+fmt(r.grid_difference_meV,6)+' meV. This measures numerical agreement within the model. The choice of electronic grid and the vibrations omitted from the model introduce separate uncertainties.');
+}
+form.addEventListener('change',refresh);
+el('zoom').addEventListener('click',()=>{
+ zoom=!zoom;put('zoom',zoom?'Show full cut':'Zoom near zero');el('zoom').setAttribute('aria-pressed',zoom);curve(...current);
+});
+window.addEventListener('resize',()=>curve(...current));
+refresh();
+</script>
+</body>
+</html>

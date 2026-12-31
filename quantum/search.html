@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hydride search · Pressure and temperature</title>
+<style>
+__STYLE__
+label{display:grid;gap:6px;text-align:left;font-size:13px;color:var(--slate);font-weight:600}
+select,input[type=number]{position:static;opacity:1;cursor:pointer;width:100%;height:44px;padding:6px 9px;border:1px solid #9bafbf;background:white;border-radius:7px;font:500 15px system-ui;color:var(--ink)}
+label input:focus-visible,select:focus-visible{outline:3px solid #da7a42}
+#plot{display:block;width:100%;height:300px}
+#results th{min-width:86px}
+#results th:first-child{min-width:117px}
+.formula{font-weight:650}
+h2+p{max-width:900px}
+#info{max-width:850px}
+@media(max-width:560px){#plot{height:260px}select,input[type=number]{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="eyebrow">Inverse design &nbsp;/&nbsp; Hydride search</span><span id="device" class="tag"></span></header>
+<h1>How low can the pressure go?</h1>
+<p class="intro" id="intro"></p>
+<form class="controls" id="controls">
+<label>Candidate pool<select id="pool"><option value="raw">Generated formulas</option><option value="stress">With penalty</option><option value="known">Literature table</option></select></label>
+<label>Maximum pressure (GPa)<select id="p"><option value="0.0001">Ambient</option><option>1</option><option>10</option><option>50</option><option>100</option><option>150</option><option>200</option><option>250</option><option selected>300</option><option value="10000">All pressures</option></select></label>
+<label id="floor">Minimum score (K)<input type="number" id="t" min="0" step="1" value="300"></label>
+<label>Rank by<select id="rank"><option value="low">Lowest pressure</option><option value="hot">Highest score</option></select></label>
+</form>
+<div class="indicators" aria-live="polite">
+<div class="stat"><span>Pairs in pool</span><b id="count"></b></div>
+<div class="stat"><span>Pass both limits</span><b id="pass"></b></div>
+<div class="stat"><span>Leading formula</span><b id="winner"></b></div>
+<div class="stat"><span>Pressure of leader</span><b id="pressure"></b></div>
+</div>
+<section>
+<h2>Pressure and estimated transition temperature</h2>
+<p id="info"></p>
+<canvas id="plot" width="1200" height="300" role="img" aria-label="Pressure in GPa and estimates in K. Teal points pass the filters. Orange marks the leading pair."></canvas>
+<div class="legend"><span><i class="dot" style="background:#8593a3"></i>Other pairs</span><span><i class="dot" style="background:#087366"></i>Inside both limits</span><span><i class="dot" style="background:#b3431c"></i>Leading pair</span></div>
+</section>
+<section>
+<h2>Best matches</h2>
+<p id="comment"></p>
+<div class="scroll"><table id="results"><thead id="head"></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section>
+<h2>Did the quantum search work?</h2>
+<p class="summary" id="quantum"></p>
+<p id="timing"></p>
+<p id="validation"></p>
+</section>
+<footer>Each point is a composition and pressure. Equal formulas may have different crystal structures. Formula estimates omit phase stability, phonons, electronic structure and electron–phonon coupling. The exact lookup above uses the saved data. Adjusting filters does not rerun a quantum simulation. Tabulated values were adapted from Wrona, Niegodajew and Durajski, <a href="https://zenodo.org/records/14800413">High-temperature ternary superhydrides</a>, CC BY 4.0.</footer>
+</main>
+<script id="data" type="application/json">__EXPERIMENT__</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),put=(id,val)=>{el(id).textContent=val};
+const data=JSON.parse(el('data').textContent);
+const num=n=>n.toLocaleString('en-US');
+const form=f=>f.replace(/[0-9]/g,c=>'₀₁₂₃₄₅₆₇₈₉'[Number(c)]);
+const run=data.searches.find(r=>r.pool==='hypotheses'&&r.cap_GPa===null);
+const stress=data.searches.find(r=>r.pool==='stress');
+const v=data.validation;
+el('t').value=data.threshold_K;
+put('device',data.device+' / '+run.index_qubits+' index qubits');
+put('intro','The GPU scored '+num(data.generated_formulas)+' generated formulas at 13 pressures. Of '+num(data.generated_pairs)+' pairs, '+num(data.in_support)+' passed the distance filter. None of these formulas has a verified transition temperature in this search.');
+put('quantum','For the original '+data.threshold_K+' K target, the simulated quantum search matched the minimum-pressure result in '+run.optimum_hits+' of '+run.trials+' trials. The exact lookup found '+run.eligible+' raw matches and '+stress.eligible+' matches after the empirical uncertainty penalty.');
+put('timing','The simulation took '+(1000*run.simulation_seconds).toFixed(1)+' ms for all trials. A single NumPy lookup took '+(1000*run.numpy_seconds).toFixed(2)+' ms. Both used previously calculated scores. These are single timings on this machine.');
+put('validation','With entire chemical families withheld, the predictor caught '+v.detected+' of '+v.at_least_300K+' high-temperature entries. Their mean absolute error was '+v.high_tail_MAE_K.toFixed(0)+' K. The model cannot establish room-temperature superconductivity.');
+let latest;
+function plot(rows,hits,cap,floor,key){
+ const a=el('plot'),ctx=a.getContext('2d'),W=a.clientWidth,H=a.clientHeight;
+ a.width=W*2;a.height=H*2;ctx.scale(2,2);
+ const lo=Math.min(-20,Math.floor(rows.reduce((m,r)=>Math.min(m,r[key]),0)/50)*50);
+ const high=500, end=Math.max(300,rows.reduce((m,r)=>Math.max(m,r[1]),0));
+ const x=q=>48+q/end*(W-65),y=z=>H-45-(H-68)*(z-lo)/(high-lo);
+ ctx.font='12px system-ui';ctx.fillStyle='#536579';ctx.textAlign='left';ctx.fillText('K',14,13);
+ for(let k=0;k<=high;k+=100){
+  ctx.fillText(String(k),9,y(k)+4);ctx.strokeStyle='#dce3e9';ctx.beginPath();ctx.moveTo(48,y(k));ctx.lineTo(W-17,y(k));ctx.stroke();
+ }
+ ctx.textAlign='center';
+ const step=W<420?100:50;
+ for(let i=0;i<=end;i+=step)ctx.fillText(String(i),x(i),H-25);
+ ctx.fillText('Pressure (GPa)',W/2,H-4);
+ ctx.strokeStyle='#b3431c';ctx.setLineDash([4,5]);ctx.beginPath();
+ if(floor<=high){ctx.moveTo(48,y(floor));ctx.lineTo(W-17,y(floor))}
+ if(cap<=end){ctx.moveTo(x(cap),y(lo));ctx.lineTo(x(cap),y(high))}
+ ctx.stroke();ctx.setLineDash([]);
+ for(const [list,color] of [[rows,'#8593a342'],[hits,'#087366be']]){
+  ctx.fillStyle=color;for(const r of list)ctx.fillRect(x(r[1])-1.5,y(r[key])-1.5,3,3);
+ }
+ if(hits.length){
+  const r=hits[0];ctx.fillStyle='#b3431c';ctx.beginPath();ctx.arc(x(r[1]),y(r[key]),5,0,2*Math.PI);ctx.fill();ctx.strokeStyle='white';ctx.stroke();
+ }
+}
+function refresh(){
+ const known=el('pool').value==='known',stress=el('pool').value==='stress',key=stress?3:2;
+ const rows=known?data.known:data.proposals,cap=Number(el('p').value),floor=Math.max(0,Number(el('t').value));
+ const hits=rows.filter(r=>r[1]<=cap&&r[key]>=floor);
+ const low=el('rank').value==='low';
+ hits.sort((a,b)=>low?a[1]-b[1]||b[key]-a[key]:b[key]-a[key]||a[1]-b[1]);
+ put('count',num(rows.length));put('pass',num(hits.length));put('winner',hits.length?form(hits[0][0]):'None');
+ put('pressure',hits.length?hits[0][1]+' GPa':'—');
+ put('info',known?'Each point is the median of distinct tabulated values for one formula at one pressure. The source table includes theoretical predictions.':stress?'The score subtracts '+v.penalty_K.toFixed(1)+' K from the raw estimate. A negative score means the penalty exceeded the estimate. This is a sensitivity test.':'These are unverified estimates from a formula model. The orange dashed lines show your limits. Lower the minimum to explore lower-pressure options.');
+ put('comment',!hits.length?'No pair meets both limits.':known?'Showing up to ten matches. These entries have different levels of physical evidence.':'Showing up to ten matches. The final column repeats the prediction after removing all data from the closest chemical family.');
+ const header=known?['Formula','GPa','Table median (K)']:['Formula','GPa','Raw (K)','Penalized (K)','Nearest entry','Family removed (K)'];
+ el('head').innerHTML='<tr>'+header.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ el('rows').replaceChildren();
+ for(const r of hits.slice(0,10)){
+  const tr=document.createElement('tr');
+  const values=[form(r[0]),r[1],r[2].toFixed(1)];
+  if(!known)values.push(r[3].toFixed(1),form(r[5])+' at '+r[6]+' GPa',r[4].toFixed(1));
+  values.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v;if(i===key)td.className='formula';tr.append(td)});
+  el('rows').append(tr);
+ }
+ latest=[rows,hits,cap,floor,key];plot(...latest);
+}
+el('controls').addEventListener('input',refresh);
+el('controls').onsubmit=ev=>ev.preventDefault();
+window.onresize=()=>plot(...latest);
+refresh();
+</script>
+</body>
+</html>

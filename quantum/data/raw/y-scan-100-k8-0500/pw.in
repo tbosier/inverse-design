@@ -1,0 +1,59 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'cage'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   nbnd             = 27
+   ecutwfc          = 90
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 10
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 120
+   conv_thr         = 1e-09
+   mixing_beta      = 0.38
+   diago_david_ndim = 4
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Lu 174.9668 Lu.upf
+Be 9.0121831 Be.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+8 8 8  0 0 0
+
+CELL_PARAMETERS angstrom
+0.00000000000000 2.57325805700000 2.57325805700000
+2.57325805700000 0.00000000000000 2.57325805700000
+2.57325805700000 2.57325805700000 0.00000000000000
+
+ATOMIC_POSITIONS angstrom
+Lu 0.0000000000 0.0000000000 0.0000000000
+Be 2.5732580575 2.5732580575 2.5732580575
+H 1.8538711733 1.8538711733 1.6373648224
+H 3.2926449416 3.2926449416 1.6373648224
+H 3.2926449416 1.8538711733 3.5091512925
+H 1.8538711733 3.2926449416 3.5091512925
+H 1.7095336061 1.7095336061 3.2204761579
+H 3.4369825088 3.4369825088 3.2204761579
+H 1.7095336061 3.4369825088 1.9260399570
+H 3.4369825088 1.7095336061 1.9260399570
