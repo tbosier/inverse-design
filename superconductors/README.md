@@ -8,6 +8,8 @@ Save the report as HTML and open it in a browser. It works offline. Choose a pre
 
 **Ambient follow-up.** We checked why the formula model favored ScYbH₁₈, tested two structures against simpler hydrides and examined a published SrAuH₃ prediction. The [follow-up report](results/ambient_followup/README.md) includes a separate temperature versus hull energy comparison and 1,398 additional formulas.
 
+**[Five levels of screening at 0 GPa](results/gates/README.md)** combine both proposal sets. The first eight DFT checks show why a low catalog hull energy, a metallic band structure or a positive zone-center vibration test alone cannot establish a candidate. The [review](results/gates/review.csv) records where each phase stopped.
+
 ## Three findings
 
 1. **The lowest-pressure claim needs a closer look.** Li et al. estimate 355 K for LuBeH₈ at 100 GPa. Our preliminary calculation found an unstable vibration near that pressure. Doubling the electronic grid turned the same movement into a restoring one. Neither result settles stability. [Original paper](https://iopscience.iop.org/article/10.1088/0256-307X/40/9/097402) · [Our force calculations](results/odd-distortions.json)

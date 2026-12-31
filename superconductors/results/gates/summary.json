@@ -1,0 +1,56 @@
+{
+  "awaiting_structure": 5637,
+  "budget": 8,
+  "by_source": {
+    "HTSC": 22,
+    "MP": 71,
+    "Pires": 1,
+    "QE": 3,
+    "prototype": 342
+  },
+  "eligible_by_source": {
+    "MP": 3,
+    "prototype": 82
+  },
+  "excluded_from_queue": [],
+  "formulas": 6040,
+  "indexed_formulas": 403,
+  "level1": {
+    "control": 4,
+    "gap_hint": 24,
+    "hull": 13,
+    "screen": 398
+  },
+  "level2": {
+    "deferred": 41,
+    "eligible": 85,
+    "large_cell": 17,
+    "recheck_modes": 269,
+    "relax": 27
+  },
+  "max_force_eV_A": 0.2,
+  "max_probe_atoms": 20,
+  "max_stress_GPa": 3.0,
+  "policy": {
+    "gap_eV": 0.05,
+    "hull_meV": 50,
+    "minimum_cm1": 25
+  },
+  "queue": {
+    "audit": 1,
+    "catalog": 3,
+    "explore": 4
+  },
+  "records": 439,
+  "selected": [
+    "mp-1017629",
+    "trial-LiTiH3",
+    "trial-BeAlH3",
+    "mp-1205964",
+    "mp-1207196",
+    "mp-1185517",
+    "trial-MgVH3",
+    "trial-LiFeH3"
+  ],
+  "target_GPa": 0
+}

@@ -6,3 +6,4 @@
 *.cif -text
 *.in -text -whitespace
 modes -text
+patterns.1.xml -text -whitespace

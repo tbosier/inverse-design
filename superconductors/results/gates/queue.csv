@@ -1,0 +1,9 @@
+slot,route,id,target_GPa,atoms,formula,source,force_eV_A,peak_stress_GPa,pressure_GPa,level1,level2,previously_checked,hull_meV,phase,restricted_gap_meV,softest_cm1,gap_hint_eV,a_A,bracketed
+1,audit,mp-1017629,0,5,MgNiH3,MP,1.4e-05,1.02347,-1.02341,screen,recheck_modes,,4.985063,Pm-3m,,-101.53,0.0,,
+2,explore,trial-LiTiH3,0,5,LiTiH3,prototype,0.0,0.12665,-0.12665,screen,eligible,,,Pm-3m,,266.31,,3.55918,True
+3,explore,trial-BeAlH3,0,5,BeAlH3,prototype,1.9e-05,0.25094,-0.25082,screen,eligible,,,Pm-3m,,253.72,,3.39668,True
+4,catalog,mp-1205964,0,9,Ca2FeH6,MP,0.010532,0.72959,0.72959,screen,eligible,,0.0,Fm-3m,,159.2,,,
+5,catalog,mp-1207196,0,9,Ca2OsH6,MP,0.068125,0.10846,-0.10845,screen,eligible,,0.0,Fm-3m,,103.18,,,
+6,catalog,mp-1185517,0,11,Al2MgH8,MP,0.192003,0.62194,-0.13043,screen,eligible,,40.234102,P-1,,48.5,,,
+7,explore,trial-MgVH3,0,5,MgVH3,prototype,6e-06,0.06482,0.06471,screen,eligible,,,Pm-3m,,239.71,,3.437305,True
+8,explore,trial-LiFeH3,0,5,LiFeH3,prototype,1e-06,0.35113,-0.35112,screen,eligible,,,Pm-3m,,190.35,,3.244336,True

@@ -1,0 +1,242 @@
+{
+  "formula": "MgNiH3",
+  "material_id": "mp-1017629",
+  "target_GPa": 0,
+  "cells": {
+    "relax": {
+      "volume_A3": 37.30036136324703,
+      "energy_eV_cell": -6230.456433072884,
+      "stress_pressure_GPa": 0.08899856598280434,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 6,
+      "pw_wall_s": 10.97,
+      "bands": {
+        "electrons": 31,
+        "irreducible_k": 20,
+        "fermi_eV": 10.9862,
+        "valence_max_eV": 14.2679,
+        "conduction_min_eV": 8.4342,
+        "sampled_gap_eV": 0.0
+      }
+    },
+    "dense": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.465992568093,
+      "stress_pressure_GPa": 0.11032880080512934,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 10,
+      "pw_wall_s": 7.38,
+      "bands": {
+        "electrons": 31,
+        "irreducible_k": 56,
+        "fermi_eV": 10.897,
+        "valence_max_eV": 14.2721,
+        "conduction_min_eV": 8.4388,
+        "sampled_gap_eV": 0.0
+      }
+    },
+    "spin": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.465944267886,
+      "stress_pressure_GPa": 0.10915196026320798,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 10,
+      "pw_wall_s": 17.31,
+      "absolute_magnetization_muB": 0.0,
+      "spin_minus_dense_meV_atom": 0.009660041359893512
+    },
+    "X": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.456433072884,
+      "stress_pressure_GPa": 0.08899856598280434,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 6,
+      "pw_wall_s": 8.01
+    },
+    "M": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.456433072884,
+      "stress_pressure_GPa": 0.08899856598280434,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 6,
+      "pw_wall_s": 8.03
+    },
+    "R": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.456433072884,
+      "stress_pressure_GPa": 0.08899856598280434,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 6,
+      "pw_wall_s": 8.56
+    },
+    "M8": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.432623792286,
+      "stress_pressure_GPa": 0.3637908325214465,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 8,
+      "pw_wall_s": 11.65
+    },
+    "R8": {
+      "volume_A3": 37.300357846680384,
+      "energy_eV_cell": -6230.432623792286,
+      "stress_pressure_GPa": 0.3637908325214465,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "grid": 8,
+      "pw_wall_s": 11.81
+    }
+  },
+  "probes": {
+    "Gamma": {
+      "q_2pi_a": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "selected_irrep": null,
+      "frequencies_cm1": [
+        -1.3e-05,
+        1e-05,
+        1.8e-05,
+        174.958945,
+        174.958945,
+        174.958945,
+        617.829927,
+        617.829927,
+        617.829927,
+        632.738716,
+        632.738716,
+        632.738716,
+        1392.228881,
+        1392.228881,
+        1392.228881
+      ],
+      "minimum_nontranslation_cm1": 174.958945,
+      "negative_nontranslation": 0,
+      "ph_wall_s": 140.52
+    },
+    "X": {
+      "q_2pi_a": [
+        0.5,
+        0,
+        0
+      ],
+      "selected_irrep": null,
+      "frequencies_cm1": [
+        106.311123,
+        106.311123,
+        163.259385,
+        163.259385,
+        227.873636,
+        263.399472,
+        468.009771,
+        551.884494,
+        607.469791,
+        607.469791,
+        615.31274,
+        615.31274,
+        1406.556461,
+        1406.556461,
+        1459.069669
+      ],
+      "minimum_nontranslation_cm1": 106.311123,
+      "negative_nontranslation": 0,
+      "ph_wall_s": 203.95
+    },
+    "M": {
+      "q_2pi_a": [
+        0.5,
+        0.5,
+        0
+      ],
+      "selected_irrep": null,
+      "frequencies_cm1": [
+        -240.308279,
+        111.788537,
+        159.588081,
+        197.285662,
+        197.285662,
+        251.007376,
+        251.007376,
+        572.086874,
+        572.086874,
+        643.556855,
+        643.556855,
+        776.108199,
+        1428.751191,
+        1438.009346,
+        1625.573957
+      ],
+      "minimum_nontranslation_cm1": -240.308279,
+      "negative_nontranslation": 1,
+      "ph_wall_s": 205.57
+    },
+    "R": {
+      "q_2pi_a": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "selected_irrep": null,
+      "frequencies_cm1": [
+        -140.913379,
+        -140.913379,
+        -140.913379,
+        206.765998,
+        206.765998,
+        206.765998,
+        225.635805,
+        225.635805,
+        225.635805,
+        802.102261,
+        802.102261,
+        802.102261,
+        1371.715046,
+        1371.715046,
+        1749.841072
+      ],
+      "minimum_nontranslation_cm1": -140.913379,
+      "negative_nontranslation": 3,
+      "ph_wall_s": 128.3
+    },
+    "M8": {
+      "q_2pi_a": [
+        0.5,
+        0.5,
+        0
+      ],
+      "selected_irrep": 3,
+      "frequencies_cm1": [
+        -171.131235
+      ],
+      "minimum_nontranslation_cm1": -171.131235,
+      "negative_nontranslation": 1,
+      "ph_wall_s": 163.16
+    },
+    "R8": {
+      "q_2pi_a": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "selected_irrep": 6,
+      "frequencies_cm1": [
+        -177.862779,
+        -177.862779,
+        -177.862779
+      ],
+      "minimum_nontranslation_cm1": -177.862779,
+      "negative_nontranslation": 3,
+      "ph_wall_s": 150.78
+    }
+  },
+  "full_dispersion": false
+}

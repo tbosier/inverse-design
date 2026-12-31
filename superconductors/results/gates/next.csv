@@ -1,0 +1,9 @@
+slot,route,id,target_GPa,atoms,formula,source,force_eV_A,peak_stress_GPa,pressure_GPa,level1,level2,previously_checked,hull_meV,phase,restricted_gap_meV,softest_cm1,gap_hint_eV,a_A,bracketed
+1,audit,mp-1022726,0,18,Ba2CuH6,MP,0.481475,0.44403,-0.19117,screen,relax,,23.187902,Cmce,,,0.0,,
+2,explore,trial-CaCrH3,0,5,CaCrH3,prototype,1e-06,0.04313,-0.04312,screen,eligible,,,Pm-3m,,179.09,,3.625195,True
+3,explore,trial-NaFeH3,0,5,NaFeH3,prototype,1e-06,0.10172,-0.10172,screen,eligible,,,Pm-3m,,175.11,,3.483008,True
+4,explore,trial-CaCoH3,0,5,CaCoH3,prototype,0.0,0.07715,-0.07715,screen,eligible,,,Pm-3m,,174.12,,3.493164,True
+5,explore,trial-LiCuH3,0,5,LiCuH3,prototype,3e-06,0.25439,0.25437,screen,eligible,,,Pm-3m,,172.55,,3.325586,True
+6,explore,trial-NaNiH3,0,5,NaNiH3,prototype,0.0,0.04556,-0.0455,screen,eligible,,,Pm-3m,,167.19,,3.427148,True
+7,explore,trial-MgCoH3,0,5,MgCoH3,prototype,0.0,0.09887,0.09885,screen,eligible,,,Pm-3m,,164.37,,3.284961,True
+8,explore,trial-CaTiH3,0,5,CaTiH3,prototype,1e-06,0.05172,-0.05171,screen,eligible,,,Pm-3m,,161.95,,3.914648,True

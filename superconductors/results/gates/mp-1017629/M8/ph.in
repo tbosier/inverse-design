@@ -1,0 +1,7 @@
+Zone boundary response
+&INPUTPH
+  tr2_ph = 1.0d-12, prefix = 'pilot', outdir = './scratch',
+  fildyn = 'boundary.dyn', ldisp = .false., epsil = .false.,
+  start_irr = 3, last_irr = 3, ldiag = .true.,
+/
+0.5 0.5 0

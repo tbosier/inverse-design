@@ -1,0 +1,53 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'pilot'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   ecutwfc          = 90
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.015
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 5
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 160
+   conv_thr         = 1e-09
+   mixing_beta      = 0.35
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Be 9.0121831 Be.upf
+Al 26.9815385 Al.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+6 6 6  0 0 0
+
+CELL_PARAMETERS angstrom
+3.39668000000000 0.00000000000000 0.00000000000000
+0.00000000000000 3.39668000000000 0.00000000000000
+0.00000000000000 0.00000000000000 3.39668000000000
+
+ATOMIC_POSITIONS angstrom
+Be 0.0000000000 0.0000000000 0.0000000000  
+Al 1.6983400000 1.6983400000 1.6983400000  
+H 1.6983400000 1.6983400000 0.0000000000  
+H 1.6983400000 0.0000000000 1.6983400000  
+H 0.0000000000 1.6983400000 1.6983400000  
+

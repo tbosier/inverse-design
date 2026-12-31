@@ -1,0 +1,9 @@
+id,formula,source,target_GPa,initial_model_GPa,initial_fixed_DFT_GPa,initial_pressure_error_abs_GPa,geometry,sampled_gap_eV,pressure_GPa,force_eV_A,absolute_magnetization_muB,spin_minus_dense_meV_atom,restricted_excess_meV_atom,min_probed_cm1,level3,level4,level5,screen_K
+mp-1017629,MgNiH3,MP,0,-1.02341,,,refined,0.0,0.11032880080512934,0.0,0.0,0.009660041359893512,,-240.308279,pass,recheck_imaginary_modes,blocked,
+trial-LiTiH3,LiTiH3,prototype,0,-0.12665,2.8601638320721734,2.9868138320721735,refined,0.0,-0.2519909810389155,0.0,0.0,0.004462666947802063,321.08007084852943,,pass,lower_energy_mixture,blocked,
+trial-BeAlH3,BeAlH3,prototype,0,-0.25082,6.813171212386088,7.063991212386088,fixed,0.0,6.813171212386088,0.0,,,,,relax_or_refine,pending,blocked,
+mp-1205964,Ca2FeH6,MP,0,0.72959,0.676389101469313,0.05320089853068699,fixed,1.3845999999999998,0.676389101469313,0.07025333699960803,,,,,recheck_gap,pending,blocked,
+mp-1207196,Ca2OsH6,MP,0,-0.10845,-0.2924448746674629,0.1839948746674629,fixed,2.657099999999999,-0.2924448746674629,0.021565641985917698,,,,,recheck_gap,pending,blocked,
+mp-1185517,Al2MgH8,MP,0,-0.13043,0.38404229684701024,0.5144722968470102,fixed,3.6980999999999997,0.38404229684701024,0.09498244757306934,,,,,recheck_gap,pending,blocked,
+trial-MgVH3,MgVH3,prototype,0,0.06471,3.3019203504959114,3.2372103504959115,fixed,0.0,3.3019203504959114,0.0,,,,,relax_or_refine,pending,blocked,
+trial-LiFeH3,LiFeH3,prototype,0,-0.35112,-2.8987053598200987,2.547585359820099,fixed,0.0,-2.8987053598200987,0.0,,,,,relax_or_refine,pending,blocked,

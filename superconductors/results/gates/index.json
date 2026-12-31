@@ -1,0 +1,2760 @@
+{
+  "M3XH8-Ca3FeH8": {
+    "atoms": 12,
+    "formula": "Ca3FeH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Ca3H8W": {
+    "atoms": 12,
+    "formula": "Ca3WH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Ca3MnH8": {
+    "atoms": 12,
+    "formula": "Ca3MnH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Ca3NbH8": {
+    "atoms": 12,
+    "formula": "Ca3NbH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Ca3YH8": {
+    "atoms": 12,
+    "formula": "Ca3YH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Mg3H8Os": {
+    "atoms": 12,
+    "formula": "Mg3OsH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Mg3H8Ru": {
+    "atoms": 12,
+    "formula": "Mg3RuH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Mg3ReH8": {
+    "atoms": 12,
+    "formula": "Mg3ReH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Mg3TcH8": {
+    "atoms": 12,
+    "formula": "Mg3TcH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Mg3TiH8": {
+    "atoms": 12,
+    "formula": "Mg3TiH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Sr3H8Os": {
+    "atoms": 12,
+    "formula": "Sr3OsH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Sr3H8Ru": {
+    "atoms": 12,
+    "formula": "Sr3RuH8",
+    "source": "HTSC"
+  },
+  "M3XH8-Sr3TcH8": {
+    "atoms": 12,
+    "formula": "Sr3TcH8",
+    "source": "HTSC"
+  },
+  "MXH3-KHgH3": {
+    "atoms": 5,
+    "formula": "KHgH3",
+    "source": "HTSC"
+  },
+  "MXH3-KScH3": {
+    "atoms": 5,
+    "formula": "KScH3",
+    "source": "HTSC"
+  },
+  "MXH3-RbCdH3": {
+    "atoms": 5,
+    "formula": "RbCdH3",
+    "source": "HTSC"
+  },
+  "MXH3-SrH3Au": {
+    "atoms": 5,
+    "formula": "SrAuH3",
+    "previously_checked": true,
+    "source": "HTSC"
+  },
+  "MXH3-SrScH3": {
+    "atoms": 5,
+    "formula": "SrScH3",
+    "source": "HTSC"
+  },
+  "MXH3-SrTcH3": {
+    "atoms": 5,
+    "formula": "SrTcH3",
+    "source": "HTSC"
+  },
+  "MXH3-SrZnH3": {
+    "atoms": 5,
+    "formula": "SrZnH3",
+    "source": "HTSC"
+  },
+  "Pires-384": {
+    "formula": "CaAuH6",
+    "hull_meV": 205,
+    "phase": "166",
+    "source": "Pires"
+  },
+  "X2YH6-Ca2CuH6": {
+    "atoms": 9,
+    "formula": "Ca2CuH6",
+    "source": "HTSC"
+  },
+  "X2YH6-K2CuH6": {
+    "atoms": 9,
+    "formula": "K2CuH6",
+    "source": "HTSC"
+  },
+  "local-SrAuH3": {
+    "atoms": 5,
+    "formula": "SrAuH3",
+    "previously_checked": true,
+    "restricted_gap_meV": 104.62777776592702,
+    "source": "QE"
+  },
+  "local-cubic": {
+    "atoms": 20,
+    "formula": "ScYbH18",
+    "previously_checked": true,
+    "restricted_gap_meV": 766.2423769231737,
+    "source": "QE"
+  },
+  "local-hex": {
+    "atoms": 20,
+    "formula": "ScYbH18",
+    "previously_checked": true,
+    "restricted_gap_meV": 552.208155439348,
+    "source": "QE"
+  },
+  "mp-1017629": {
+    "atoms": 5,
+    "formula": "MgNiH3",
+    "gap_hint_eV": 0.0,
+    "hull_meV": 4.985063,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1022726": {
+    "atoms": 18,
+    "formula": "Ba2CuH6",
+    "gap_hint_eV": 0.0,
+    "hull_meV": 23.187902,
+    "phase": "Cmce",
+    "source": "MP"
+  },
+  "mp-1022729": {
+    "atoms": 9,
+    "formula": "Na2IrH6",
+    "gap_hint_eV": 0.0,
+    "hull_meV": 150.812634,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1068011": {
+    "atoms": 5,
+    "formula": "SrAlH3",
+    "gap_hint_eV": 0.07439999999999998,
+    "hull_meV": 699.01291,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1078552": {
+    "atoms": 9,
+    "formula": "Li2PtH6",
+    "gap_hint_eV": 2.8715,
+    "hull_meV": 11.956558,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1078677": {
+    "atoms": 9,
+    "formula": "Sr2OsH6",
+    "gap_hint_eV": 2.5747,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1078746": {
+    "atoms": 9,
+    "formula": "Sr2FeH6",
+    "gap_hint_eV": 1.3108000000000002,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1079283": {
+    "atoms": 8,
+    "formula": "AlLaH6",
+    "gap_hint_eV": 2.4765,
+    "hull_meV": 0.0,
+    "phase": "R-3m",
+    "source": "MP"
+  },
+  "mp-1079896": {
+    "atoms": 9,
+    "formula": "Ca2RuH6",
+    "gap_hint_eV": 2.5664,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1101846": {
+    "atoms": 12,
+    "formula": "Mg3TiH8",
+    "gap_hint_eV": null,
+    "hull_meV": 91.563824,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1103290": {
+    "atoms": 11,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 47.623754,
+    "phase": "P-3m1",
+    "source": "MP"
+  },
+  "mp-1105968": {
+    "atoms": 16,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 46.934101,
+    "phase": "Cmc2_1",
+    "source": "MP"
+  },
+  "mp-1106386": {
+    "atoms": 16,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 52.977956,
+    "phase": "P2_1",
+    "source": "MP"
+  },
+  "mp-1147650": {
+    "atoms": 10,
+    "formula": "KCuH3",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "I4/mcm",
+    "source": "MP"
+  },
+  "mp-1147709": {
+    "atoms": 18,
+    "formula": "Sr2CuH6",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Cmce",
+    "source": "MP"
+  },
+  "mp-1181812": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 10.932958,
+    "phase": "P4_2/m",
+    "source": "MP"
+  },
+  "mp-1182609": {
+    "atoms": 88,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 19.663811,
+    "phase": "Pbca",
+    "source": "MP"
+  },
+  "mp-1185517": {
+    "atoms": 11,
+    "formula": "Al2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 40.234102,
+    "phase": "P-1",
+    "source": "MP"
+  },
+  "mp-1185521": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 9.048877,
+    "phase": "I-4m2",
+    "source": "MP"
+  },
+  "mp-1188579": {
+    "atoms": 16,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 38.972769,
+    "phase": "Cmc2_1",
+    "source": "MP"
+  },
+  "mp-1190290": {
+    "atoms": 20,
+    "formula": "BNH8",
+    "gap_hint_eV": null,
+    "hull_meV": 74.549259,
+    "phase": "Pma2",
+    "source": "MP"
+  },
+  "mp-1190619": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Fddd",
+    "source": "MP"
+  },
+  "mp-1190680": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 3.902296,
+    "phase": "I-4m2",
+    "source": "MP"
+  },
+  "mp-1190942": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 4.109326,
+    "phase": "F222",
+    "source": "MP"
+  },
+  "mp-1191012": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 10.957416,
+    "phase": "P-4",
+    "source": "MP"
+  },
+  "mp-1191021": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 3.661979,
+    "phase": "Fdd2",
+    "source": "MP"
+  },
+  "mp-1191340": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 18.718222,
+    "phase": "I-42d",
+    "source": "MP"
+  },
+  "mp-1191424": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 808.031085,
+    "phase": "C2/c",
+    "source": "MP"
+  },
+  "mp-1192119": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 45.52532,
+    "phase": "P4_2nm",
+    "source": "MP"
+  },
+  "mp-1192265": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 29.276975,
+    "phase": "P-4n2",
+    "source": "MP"
+  },
+  "mp-1196763": {
+    "atoms": 44,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 25.92017,
+    "phase": "I4_1/acd",
+    "source": "MP"
+  },
+  "mp-1197839": {
+    "atoms": 88,
+    "formula": "B2NH8",
+    "gap_hint_eV": null,
+    "hull_meV": 84.422852,
+    "phase": "P2_12_12_1",
+    "source": "MP"
+  },
+  "mp-1198500": {
+    "atoms": 32,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 63.341573,
+    "phase": "P2_1",
+    "source": "MP"
+  },
+  "mp-1198688": {
+    "atoms": 88,
+    "formula": "Al2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 23.796863,
+    "phase": "Pbca",
+    "source": "MP"
+  },
+  "mp-1200811": {
+    "atoms": 132,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Ia-3d",
+    "source": "MP"
+  },
+  "mp-1202088": {
+    "atoms": 44,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 27.116367,
+    "phase": "I4_1/amd",
+    "source": "MP"
+  },
+  "mp-1202830": {
+    "atoms": 44,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 127.2367,
+    "phase": "Fd-3m",
+    "source": "MP"
+  },
+  "mp-1202941": {
+    "atoms": 44,
+    "formula": "B2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 26.002459,
+    "phase": "Fddd",
+    "source": "MP"
+  },
+  "mp-1203483": {
+    "atoms": 32,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 55.485029,
+    "phase": "Pnma",
+    "source": "MP"
+  },
+  "mp-1205964": {
+    "atoms": 9,
+    "formula": "Ca2FeH6",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1207078": {
+    "atoms": 5,
+    "formula": "CaNiH3",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1207079": {
+    "atoms": 5,
+    "formula": "SrPdH3",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1207169": {
+    "atoms": 5,
+    "formula": "CaPdH3",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Pm-3m",
+    "source": "MP"
+  },
+  "mp-1207196": {
+    "atoms": 9,
+    "formula": "Ca2OsH6",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-1208839": {
+    "atoms": 18,
+    "formula": "Sr2PtH6",
+    "gap_hint_eV": null,
+    "hull_meV": 0.0,
+    "phase": "Cmce",
+    "source": "MP"
+  },
+  "mp-1214090": {
+    "atoms": 33,
+    "formula": "Al2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 33.86787,
+    "phase": "P-62m",
+    "source": "MP"
+  },
+  "mp-1214099": {
+    "atoms": 22,
+    "formula": "Al2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 30.816459,
+    "phase": "P2_1/c",
+    "source": "MP"
+  },
+  "mp-1214193": {
+    "atoms": 99,
+    "formula": "Al2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 27.819761,
+    "phase": "P-3",
+    "source": "MP"
+  },
+  "mp-1228633": {
+    "atoms": 8,
+    "formula": "BNH6",
+    "gap_hint_eV": null,
+    "hull_meV": 336.326341,
+    "phase": "Imm2",
+    "source": "MP"
+  },
+  "mp-1237277": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": null,
+    "hull_meV": 4.271229,
+    "phase": "C2/c",
+    "source": "MP"
+  },
+  "mp-1393463": {
+    "atoms": 11,
+    "formula": "Al2MgH8",
+    "gap_hint_eV": null,
+    "hull_meV": 47.749588,
+    "phase": "P1",
+    "source": "MP"
+  },
+  "mp-23709": {
+    "atoms": 11,
+    "formula": "Al2MgH8",
+    "gap_hint_eV": 4.3817,
+    "hull_meV": 34.275726,
+    "phase": "P-3m1",
+    "source": "MP"
+  },
+  "mp-23804": {
+    "atoms": 9,
+    "formula": "Mg2FeH6",
+    "gap_hint_eV": 1.914,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-24292": {
+    "atoms": 9,
+    "formula": "Sr2RuH6",
+    "gap_hint_eV": 2.2384000000000004,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-27344": {
+    "atoms": 88,
+    "formula": "B2BeH8",
+    "gap_hint_eV": 6.1859,
+    "hull_meV": 0.0,
+    "phase": "I4_1cd",
+    "source": "MP"
+  },
+  "mp-28695": {
+    "atoms": 20,
+    "formula": "KSiH3",
+    "gap_hint_eV": 2.7343,
+    "hull_meV": 0.0,
+    "phase": "Pnma",
+    "source": "MP"
+  },
+  "mp-35082": {
+    "atoms": 16,
+    "formula": "BNH6",
+    "gap_hint_eV": 6.0656,
+    "hull_meV": 39.784114,
+    "phase": "Pmn2_1",
+    "source": "MP"
+  },
+  "mp-570194": {
+    "atoms": 88,
+    "formula": "B2CaH8",
+    "gap_hint_eV": 5.601,
+    "hull_meV": 12.101668,
+    "phase": "Pbca",
+    "source": "MP"
+  },
+  "mp-571156": {
+    "atoms": 22,
+    "formula": "B2MgH8",
+    "gap_hint_eV": 6.0799,
+    "hull_meV": 23.967206,
+    "phase": "Pmc2_1",
+    "source": "MP"
+  },
+  "mp-643002": {
+    "atoms": 9,
+    "formula": "Mg2OsH6",
+    "gap_hint_eV": 3.3481,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-643101": {
+    "atoms": 9,
+    "formula": "Rb2PtH6",
+    "gap_hint_eV": 4.0644,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-643243": {
+    "atoms": 9,
+    "formula": "Cs2PtH6",
+    "gap_hint_eV": 3.9085,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-643253": {
+    "atoms": 18,
+    "formula": "Ba2PtH6",
+    "gap_hint_eV": 1.7507,
+    "hull_meV": 0.0,
+    "phase": "Cmce",
+    "source": "MP"
+  },
+  "mp-643279": {
+    "atoms": 9,
+    "formula": "K2PtH6",
+    "gap_hint_eV": 3.9984,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-675418": {
+    "atoms": 24,
+    "formula": "BNH6",
+    "gap_hint_eV": 5.9101,
+    "hull_meV": 51.11521,
+    "phase": "P1",
+    "source": "MP"
+  },
+  "mp-690785": {
+    "atoms": 9,
+    "formula": "Na2PtH6",
+    "gap_hint_eV": 3.6147,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-697030": {
+    "atoms": 9,
+    "formula": "Mg2RuH6",
+    "gap_hint_eV": 3.0681000000000003,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-697038": {
+    "atoms": 9,
+    "formula": "Ba2RuH6",
+    "gap_hint_eV": 1.8699,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-697044": {
+    "atoms": 9,
+    "formula": "Ba2OsH6",
+    "gap_hint_eV": 1.9655,
+    "hull_meV": 0.0,
+    "phase": "Fm-3m",
+    "source": "MP"
+  },
+  "mp-966591": {
+    "atoms": 88,
+    "formula": "B2CaH8",
+    "gap_hint_eV": 5.4941,
+    "hull_meV": 7.79171,
+    "phase": "Pbca",
+    "source": "MP"
+  },
+  "mp-984766": {
+    "atoms": 22,
+    "formula": "B2CaH8",
+    "gap_hint_eV": 5.0920000000000005,
+    "hull_meV": 12.473293,
+    "phase": "P4_2",
+    "source": "MP"
+  },
+  "trial-BaAgH3": {
+    "atoms": 5,
+    "formula": "BaAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaAlH3": {
+    "atoms": 5,
+    "formula": "BaAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaAuH3": {
+    "atoms": 5,
+    "formula": "BaAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaCdH3": {
+    "atoms": 5,
+    "formula": "BaCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaCoH3": {
+    "atoms": 5,
+    "formula": "BaCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaCrH3": {
+    "atoms": 5,
+    "formula": "BaCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaCuH3": {
+    "atoms": 5,
+    "formula": "BaCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaFeH3": {
+    "atoms": 5,
+    "formula": "BaFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaGaH3": {
+    "atoms": 5,
+    "formula": "BaGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaGeH3": {
+    "atoms": 5,
+    "formula": "BaGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaHfH3": {
+    "atoms": 5,
+    "formula": "BaHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaHgH3": {
+    "atoms": 5,
+    "formula": "BaHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaInH3": {
+    "atoms": 5,
+    "formula": "BaInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaIrH3": {
+    "atoms": 5,
+    "formula": "BaIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaMnH3": {
+    "atoms": 5,
+    "formula": "BaMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaMoH3": {
+    "atoms": 5,
+    "formula": "BaMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaNbH3": {
+    "atoms": 5,
+    "formula": "BaNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaNiH3": {
+    "atoms": 5,
+    "formula": "BaNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaOsH3": {
+    "atoms": 5,
+    "formula": "BaOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaPbH3": {
+    "atoms": 5,
+    "formula": "BaPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaPdH3": {
+    "atoms": 5,
+    "formula": "BaPdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaPtH3": {
+    "atoms": 5,
+    "formula": "BaPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaReH3": {
+    "atoms": 5,
+    "formula": "BaReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaRhH3": {
+    "atoms": 5,
+    "formula": "BaRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaRuH3": {
+    "atoms": 5,
+    "formula": "BaRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaScH3": {
+    "atoms": 5,
+    "formula": "BaScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaSiH3": {
+    "atoms": 5,
+    "formula": "BaSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaSnH3": {
+    "atoms": 5,
+    "formula": "BaSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaTaH3": {
+    "atoms": 5,
+    "formula": "BaTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaTcH3": {
+    "atoms": 5,
+    "formula": "BaTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaTiH3": {
+    "atoms": 5,
+    "formula": "BaTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaTlH3": {
+    "atoms": 5,
+    "formula": "BaTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaVH3": {
+    "atoms": 5,
+    "formula": "BaVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaWH3": {
+    "atoms": 5,
+    "formula": "BaWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaYH3": {
+    "atoms": 5,
+    "formula": "BaYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaZnH3": {
+    "atoms": 5,
+    "formula": "BaZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BaZrH3": {
+    "atoms": 5,
+    "formula": "BaZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeAgH3": {
+    "atoms": 5,
+    "formula": "BeAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeAlH3": {
+    "atoms": 5,
+    "formula": "BeAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeAuH3": {
+    "atoms": 5,
+    "formula": "BeAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeCdH3": {
+    "atoms": 5,
+    "formula": "BeCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeCoH3": {
+    "atoms": 5,
+    "formula": "BeCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeCrH3": {
+    "atoms": 5,
+    "formula": "BeCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeCuH3": {
+    "atoms": 5,
+    "formula": "BeCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeFeH3": {
+    "atoms": 5,
+    "formula": "BeFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeGaH3": {
+    "atoms": 5,
+    "formula": "BeGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeGeH3": {
+    "atoms": 5,
+    "formula": "BeGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeHfH3": {
+    "atoms": 5,
+    "formula": "BeHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeHgH3": {
+    "atoms": 5,
+    "formula": "BeHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeInH3": {
+    "atoms": 5,
+    "formula": "BeInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeIrH3": {
+    "atoms": 5,
+    "formula": "BeIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeMnH3": {
+    "atoms": 5,
+    "formula": "BeMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeMoH3": {
+    "atoms": 5,
+    "formula": "BeMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeNbH3": {
+    "atoms": 5,
+    "formula": "BeNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeNiH3": {
+    "atoms": 5,
+    "formula": "BeNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeOsH3": {
+    "atoms": 5,
+    "formula": "BeOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BePbH3": {
+    "atoms": 5,
+    "formula": "BePbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BePdH3": {
+    "atoms": 5,
+    "formula": "BePdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BePtH3": {
+    "atoms": 5,
+    "formula": "BePtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeReH3": {
+    "atoms": 5,
+    "formula": "BeReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeRhH3": {
+    "atoms": 5,
+    "formula": "BeRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeRuH3": {
+    "atoms": 5,
+    "formula": "BeRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeScH3": {
+    "atoms": 5,
+    "formula": "BeScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeSiH3": {
+    "atoms": 5,
+    "formula": "BeSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeSnH3": {
+    "atoms": 5,
+    "formula": "BeSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeTaH3": {
+    "atoms": 5,
+    "formula": "BeTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeTcH3": {
+    "atoms": 5,
+    "formula": "BeTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeTiH3": {
+    "atoms": 5,
+    "formula": "BeTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeTlH3": {
+    "atoms": 5,
+    "formula": "BeTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeVH3": {
+    "atoms": 5,
+    "formula": "BeVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeWH3": {
+    "atoms": 5,
+    "formula": "BeWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeYH3": {
+    "atoms": 5,
+    "formula": "BeYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeZnH3": {
+    "atoms": 5,
+    "formula": "BeZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-BeZrH3": {
+    "atoms": 5,
+    "formula": "BeZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaAgH3": {
+    "atoms": 5,
+    "formula": "CaAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaAlH3": {
+    "atoms": 5,
+    "formula": "CaAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaAuH3": {
+    "atoms": 5,
+    "formula": "CaAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaCdH3": {
+    "atoms": 5,
+    "formula": "CaCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaCoH3": {
+    "atoms": 5,
+    "formula": "CaCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaCrH3": {
+    "atoms": 5,
+    "formula": "CaCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaCuH3": {
+    "atoms": 5,
+    "formula": "CaCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaFeH3": {
+    "atoms": 5,
+    "formula": "CaFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaGaH3": {
+    "atoms": 5,
+    "formula": "CaGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaGeH3": {
+    "atoms": 5,
+    "formula": "CaGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaHfH3": {
+    "atoms": 5,
+    "formula": "CaHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaHgH3": {
+    "atoms": 5,
+    "formula": "CaHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaInH3": {
+    "atoms": 5,
+    "formula": "CaInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaIrH3": {
+    "atoms": 5,
+    "formula": "CaIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaMnH3": {
+    "atoms": 5,
+    "formula": "CaMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaMoH3": {
+    "atoms": 5,
+    "formula": "CaMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaNbH3": {
+    "atoms": 5,
+    "formula": "CaNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaOsH3": {
+    "atoms": 5,
+    "formula": "CaOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaPbH3": {
+    "atoms": 5,
+    "formula": "CaPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaPtH3": {
+    "atoms": 5,
+    "formula": "CaPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaReH3": {
+    "atoms": 5,
+    "formula": "CaReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaRhH3": {
+    "atoms": 5,
+    "formula": "CaRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaRuH3": {
+    "atoms": 5,
+    "formula": "CaRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaScH3": {
+    "atoms": 5,
+    "formula": "CaScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaSiH3": {
+    "atoms": 5,
+    "formula": "CaSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaSnH3": {
+    "atoms": 5,
+    "formula": "CaSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaTaH3": {
+    "atoms": 5,
+    "formula": "CaTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaTcH3": {
+    "atoms": 5,
+    "formula": "CaTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaTiH3": {
+    "atoms": 5,
+    "formula": "CaTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaTlH3": {
+    "atoms": 5,
+    "formula": "CaTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaVH3": {
+    "atoms": 5,
+    "formula": "CaVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaWH3": {
+    "atoms": 5,
+    "formula": "CaWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaYH3": {
+    "atoms": 5,
+    "formula": "CaYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaZnH3": {
+    "atoms": 5,
+    "formula": "CaZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CaZrH3": {
+    "atoms": 5,
+    "formula": "CaZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsAgH3": {
+    "atoms": 5,
+    "formula": "CsAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsAlH3": {
+    "atoms": 5,
+    "formula": "CsAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsAuH3": {
+    "atoms": 5,
+    "formula": "CsAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsCdH3": {
+    "atoms": 5,
+    "formula": "CsCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsCoH3": {
+    "atoms": 5,
+    "formula": "CsCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsCrH3": {
+    "atoms": 5,
+    "formula": "CsCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsCuH3": {
+    "atoms": 5,
+    "formula": "CsCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsFeH3": {
+    "atoms": 5,
+    "formula": "CsFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsGaH3": {
+    "atoms": 5,
+    "formula": "CsGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsGeH3": {
+    "atoms": 5,
+    "formula": "CsGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsHfH3": {
+    "atoms": 5,
+    "formula": "CsHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsHgH3": {
+    "atoms": 5,
+    "formula": "CsHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsIrH3": {
+    "atoms": 5,
+    "formula": "CsIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsMnH3": {
+    "atoms": 5,
+    "formula": "CsMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsMoH3": {
+    "atoms": 5,
+    "formula": "CsMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsNbH3": {
+    "atoms": 5,
+    "formula": "CsNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsNiH3": {
+    "atoms": 5,
+    "formula": "CsNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsOsH3": {
+    "atoms": 5,
+    "formula": "CsOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsPbH3": {
+    "atoms": 5,
+    "formula": "CsPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsPdH3": {
+    "atoms": 5,
+    "formula": "CsPdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsPtH3": {
+    "atoms": 5,
+    "formula": "CsPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsReH3": {
+    "atoms": 5,
+    "formula": "CsReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsRhH3": {
+    "atoms": 5,
+    "formula": "CsRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsRuH3": {
+    "atoms": 5,
+    "formula": "CsRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsScH3": {
+    "atoms": 5,
+    "formula": "CsScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsSiH3": {
+    "atoms": 5,
+    "formula": "CsSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsSnH3": {
+    "atoms": 5,
+    "formula": "CsSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsTaH3": {
+    "atoms": 5,
+    "formula": "CsTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsTcH3": {
+    "atoms": 5,
+    "formula": "CsTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsTiH3": {
+    "atoms": 5,
+    "formula": "CsTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsVH3": {
+    "atoms": 5,
+    "formula": "CsVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsWH3": {
+    "atoms": 5,
+    "formula": "CsWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsYH3": {
+    "atoms": 5,
+    "formula": "CsYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsZnH3": {
+    "atoms": 5,
+    "formula": "CsZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-CsZrH3": {
+    "atoms": 5,
+    "formula": "CsZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KAgH3": {
+    "atoms": 5,
+    "formula": "KAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KAuH3": {
+    "atoms": 5,
+    "formula": "KAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KCoH3": {
+    "atoms": 5,
+    "formula": "KCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KCrH3": {
+    "atoms": 5,
+    "formula": "KCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KFeH3": {
+    "atoms": 5,
+    "formula": "KFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KGeH3": {
+    "atoms": 5,
+    "formula": "KGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KHfH3": {
+    "atoms": 5,
+    "formula": "KHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KIrH3": {
+    "atoms": 5,
+    "formula": "KIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KMnH3": {
+    "atoms": 5,
+    "formula": "KMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KMoH3": {
+    "atoms": 5,
+    "formula": "KMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KNbH3": {
+    "atoms": 5,
+    "formula": "KNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KNiH3": {
+    "atoms": 5,
+    "formula": "KNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KOsH3": {
+    "atoms": 5,
+    "formula": "KOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KPbH3": {
+    "atoms": 5,
+    "formula": "KPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KReH3": {
+    "atoms": 5,
+    "formula": "KReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KRhH3": {
+    "atoms": 5,
+    "formula": "KRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KRuH3": {
+    "atoms": 5,
+    "formula": "KRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KSnH3": {
+    "atoms": 5,
+    "formula": "KSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KTaH3": {
+    "atoms": 5,
+    "formula": "KTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KTcH3": {
+    "atoms": 5,
+    "formula": "KTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KTiH3": {
+    "atoms": 5,
+    "formula": "KTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KTlH3": {
+    "atoms": 5,
+    "formula": "KTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KVH3": {
+    "atoms": 5,
+    "formula": "KVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KWH3": {
+    "atoms": 5,
+    "formula": "KWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KYH3": {
+    "atoms": 5,
+    "formula": "KYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KZnH3": {
+    "atoms": 5,
+    "formula": "KZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-KZrH3": {
+    "atoms": 5,
+    "formula": "KZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiAgH3": {
+    "atoms": 5,
+    "formula": "LiAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiAlH3": {
+    "atoms": 5,
+    "formula": "LiAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiAuH3": {
+    "atoms": 5,
+    "formula": "LiAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiCdH3": {
+    "atoms": 5,
+    "formula": "LiCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiCoH3": {
+    "atoms": 5,
+    "formula": "LiCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiCrH3": {
+    "atoms": 5,
+    "formula": "LiCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiCuH3": {
+    "atoms": 5,
+    "formula": "LiCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiFeH3": {
+    "atoms": 5,
+    "formula": "LiFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiGaH3": {
+    "atoms": 5,
+    "formula": "LiGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiGeH3": {
+    "atoms": 5,
+    "formula": "LiGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiHfH3": {
+    "atoms": 5,
+    "formula": "LiHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiHgH3": {
+    "atoms": 5,
+    "formula": "LiHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiInH3": {
+    "atoms": 5,
+    "formula": "LiInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiIrH3": {
+    "atoms": 5,
+    "formula": "LiIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiMnH3": {
+    "atoms": 5,
+    "formula": "LiMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiMoH3": {
+    "atoms": 5,
+    "formula": "LiMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiNbH3": {
+    "atoms": 5,
+    "formula": "LiNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiNiH3": {
+    "atoms": 5,
+    "formula": "LiNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiOsH3": {
+    "atoms": 5,
+    "formula": "LiOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiPbH3": {
+    "atoms": 5,
+    "formula": "LiPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiPdH3": {
+    "atoms": 5,
+    "formula": "LiPdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiPtH3": {
+    "atoms": 5,
+    "formula": "LiPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiReH3": {
+    "atoms": 5,
+    "formula": "LiReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiRhH3": {
+    "atoms": 5,
+    "formula": "LiRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiRuH3": {
+    "atoms": 5,
+    "formula": "LiRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiScH3": {
+    "atoms": 5,
+    "formula": "LiScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiSiH3": {
+    "atoms": 5,
+    "formula": "LiSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiSnH3": {
+    "atoms": 5,
+    "formula": "LiSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiTaH3": {
+    "atoms": 5,
+    "formula": "LiTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiTcH3": {
+    "atoms": 5,
+    "formula": "LiTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiTiH3": {
+    "atoms": 5,
+    "formula": "LiTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiTlH3": {
+    "atoms": 5,
+    "formula": "LiTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiVH3": {
+    "atoms": 5,
+    "formula": "LiVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiWH3": {
+    "atoms": 5,
+    "formula": "LiWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiYH3": {
+    "atoms": 5,
+    "formula": "LiYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiZnH3": {
+    "atoms": 5,
+    "formula": "LiZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-LiZrH3": {
+    "atoms": 5,
+    "formula": "LiZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgAgH3": {
+    "atoms": 5,
+    "formula": "MgAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgAlH3": {
+    "atoms": 5,
+    "formula": "MgAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgAuH3": {
+    "atoms": 5,
+    "formula": "MgAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgCdH3": {
+    "atoms": 5,
+    "formula": "MgCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgCoH3": {
+    "atoms": 5,
+    "formula": "MgCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgCrH3": {
+    "atoms": 5,
+    "formula": "MgCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgCuH3": {
+    "atoms": 5,
+    "formula": "MgCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgFeH3": {
+    "atoms": 5,
+    "formula": "MgFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgGaH3": {
+    "atoms": 5,
+    "formula": "MgGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgGeH3": {
+    "atoms": 5,
+    "formula": "MgGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgHfH3": {
+    "atoms": 5,
+    "formula": "MgHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgHgH3": {
+    "atoms": 5,
+    "formula": "MgHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgInH3": {
+    "atoms": 5,
+    "formula": "MgInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgIrH3": {
+    "atoms": 5,
+    "formula": "MgIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgMnH3": {
+    "atoms": 5,
+    "formula": "MgMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgMoH3": {
+    "atoms": 5,
+    "formula": "MgMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgNbH3": {
+    "atoms": 5,
+    "formula": "MgNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgOsH3": {
+    "atoms": 5,
+    "formula": "MgOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgPbH3": {
+    "atoms": 5,
+    "formula": "MgPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgPdH3": {
+    "atoms": 5,
+    "formula": "MgPdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgPtH3": {
+    "atoms": 5,
+    "formula": "MgPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgReH3": {
+    "atoms": 5,
+    "formula": "MgReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgRhH3": {
+    "atoms": 5,
+    "formula": "MgRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgRuH3": {
+    "atoms": 5,
+    "formula": "MgRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgScH3": {
+    "atoms": 5,
+    "formula": "MgScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgSiH3": {
+    "atoms": 5,
+    "formula": "MgSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgSnH3": {
+    "atoms": 5,
+    "formula": "MgSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgTaH3": {
+    "atoms": 5,
+    "formula": "MgTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgTcH3": {
+    "atoms": 5,
+    "formula": "MgTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgTiH3": {
+    "atoms": 5,
+    "formula": "MgTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgTlH3": {
+    "atoms": 5,
+    "formula": "MgTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgVH3": {
+    "atoms": 5,
+    "formula": "MgVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgWH3": {
+    "atoms": 5,
+    "formula": "MgWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgZnH3": {
+    "atoms": 5,
+    "formula": "MgZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-MgZrH3": {
+    "atoms": 5,
+    "formula": "MgZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaAgH3": {
+    "atoms": 5,
+    "formula": "NaAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaAlH3": {
+    "atoms": 5,
+    "formula": "NaAlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaAuH3": {
+    "atoms": 5,
+    "formula": "NaAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaCdH3": {
+    "atoms": 5,
+    "formula": "NaCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaCoH3": {
+    "atoms": 5,
+    "formula": "NaCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaCrH3": {
+    "atoms": 5,
+    "formula": "NaCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaCuH3": {
+    "atoms": 5,
+    "formula": "NaCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaFeH3": {
+    "atoms": 5,
+    "formula": "NaFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaGaH3": {
+    "atoms": 5,
+    "formula": "NaGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaGeH3": {
+    "atoms": 5,
+    "formula": "NaGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaHfH3": {
+    "atoms": 5,
+    "formula": "NaHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaHgH3": {
+    "atoms": 5,
+    "formula": "NaHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaInH3": {
+    "atoms": 5,
+    "formula": "NaInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaIrH3": {
+    "atoms": 5,
+    "formula": "NaIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaMnH3": {
+    "atoms": 5,
+    "formula": "NaMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaMoH3": {
+    "atoms": 5,
+    "formula": "NaMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaNbH3": {
+    "atoms": 5,
+    "formula": "NaNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaNiH3": {
+    "atoms": 5,
+    "formula": "NaNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaOsH3": {
+    "atoms": 5,
+    "formula": "NaOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaPbH3": {
+    "atoms": 5,
+    "formula": "NaPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaPtH3": {
+    "atoms": 5,
+    "formula": "NaPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaReH3": {
+    "atoms": 5,
+    "formula": "NaReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaRhH3": {
+    "atoms": 5,
+    "formula": "NaRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaRuH3": {
+    "atoms": 5,
+    "formula": "NaRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaScH3": {
+    "atoms": 5,
+    "formula": "NaScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaSiH3": {
+    "atoms": 5,
+    "formula": "NaSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaSnH3": {
+    "atoms": 5,
+    "formula": "NaSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaTaH3": {
+    "atoms": 5,
+    "formula": "NaTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaTcH3": {
+    "atoms": 5,
+    "formula": "NaTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaTiH3": {
+    "atoms": 5,
+    "formula": "NaTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaTlH3": {
+    "atoms": 5,
+    "formula": "NaTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaVH3": {
+    "atoms": 5,
+    "formula": "NaVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaWH3": {
+    "atoms": 5,
+    "formula": "NaWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaYH3": {
+    "atoms": 5,
+    "formula": "NaYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaZnH3": {
+    "atoms": 5,
+    "formula": "NaZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-NaZrH3": {
+    "atoms": 5,
+    "formula": "NaZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbAgH3": {
+    "atoms": 5,
+    "formula": "RbAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbAuH3": {
+    "atoms": 5,
+    "formula": "RbAuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbCoH3": {
+    "atoms": 5,
+    "formula": "RbCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbCrH3": {
+    "atoms": 5,
+    "formula": "RbCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbCuH3": {
+    "atoms": 5,
+    "formula": "RbCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbFeH3": {
+    "atoms": 5,
+    "formula": "RbFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbGeH3": {
+    "atoms": 5,
+    "formula": "RbGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbHfH3": {
+    "atoms": 5,
+    "formula": "RbHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbHgH3": {
+    "atoms": 5,
+    "formula": "RbHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbIrH3": {
+    "atoms": 5,
+    "formula": "RbIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbMnH3": {
+    "atoms": 5,
+    "formula": "RbMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbMoH3": {
+    "atoms": 5,
+    "formula": "RbMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbNbH3": {
+    "atoms": 5,
+    "formula": "RbNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbNiH3": {
+    "atoms": 5,
+    "formula": "RbNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbOsH3": {
+    "atoms": 5,
+    "formula": "RbOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbPbH3": {
+    "atoms": 5,
+    "formula": "RbPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbPdH3": {
+    "atoms": 5,
+    "formula": "RbPdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbPtH3": {
+    "atoms": 5,
+    "formula": "RbPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbReH3": {
+    "atoms": 5,
+    "formula": "RbReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbRhH3": {
+    "atoms": 5,
+    "formula": "RbRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbRuH3": {
+    "atoms": 5,
+    "formula": "RbRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbScH3": {
+    "atoms": 5,
+    "formula": "RbScH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbSiH3": {
+    "atoms": 5,
+    "formula": "RbSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbSnH3": {
+    "atoms": 5,
+    "formula": "RbSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbTaH3": {
+    "atoms": 5,
+    "formula": "RbTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbTcH3": {
+    "atoms": 5,
+    "formula": "RbTcH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbTiH3": {
+    "atoms": 5,
+    "formula": "RbTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbVH3": {
+    "atoms": 5,
+    "formula": "RbVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbWH3": {
+    "atoms": 5,
+    "formula": "RbWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbYH3": {
+    "atoms": 5,
+    "formula": "RbYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbZnH3": {
+    "atoms": 5,
+    "formula": "RbZnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-RbZrH3": {
+    "atoms": 5,
+    "formula": "RbZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrAgH3": {
+    "atoms": 5,
+    "formula": "SrAgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrCdH3": {
+    "atoms": 5,
+    "formula": "SrCdH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrCoH3": {
+    "atoms": 5,
+    "formula": "SrCoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrCrH3": {
+    "atoms": 5,
+    "formula": "SrCrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrCuH3": {
+    "atoms": 5,
+    "formula": "SrCuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrFeH3": {
+    "atoms": 5,
+    "formula": "SrFeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrGaH3": {
+    "atoms": 5,
+    "formula": "SrGaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrGeH3": {
+    "atoms": 5,
+    "formula": "SrGeH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrHfH3": {
+    "atoms": 5,
+    "formula": "SrHfH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrHgH3": {
+    "atoms": 5,
+    "formula": "SrHgH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrInH3": {
+    "atoms": 5,
+    "formula": "SrInH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrIrH3": {
+    "atoms": 5,
+    "formula": "SrIrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrMnH3": {
+    "atoms": 5,
+    "formula": "SrMnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrMoH3": {
+    "atoms": 5,
+    "formula": "SrMoH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrNbH3": {
+    "atoms": 5,
+    "formula": "SrNbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrNiH3": {
+    "atoms": 5,
+    "formula": "SrNiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrOsH3": {
+    "atoms": 5,
+    "formula": "SrOsH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrPbH3": {
+    "atoms": 5,
+    "formula": "SrPbH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrPtH3": {
+    "atoms": 5,
+    "formula": "SrPtH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrReH3": {
+    "atoms": 5,
+    "formula": "SrReH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrRhH3": {
+    "atoms": 5,
+    "formula": "SrRhH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrRuH3": {
+    "atoms": 5,
+    "formula": "SrRuH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrSiH3": {
+    "atoms": 5,
+    "formula": "SrSiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrSnH3": {
+    "atoms": 5,
+    "formula": "SrSnH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrTaH3": {
+    "atoms": 5,
+    "formula": "SrTaH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrTiH3": {
+    "atoms": 5,
+    "formula": "SrTiH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrTlH3": {
+    "atoms": 5,
+    "formula": "SrTlH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrVH3": {
+    "atoms": 5,
+    "formula": "SrVH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrWH3": {
+    "atoms": 5,
+    "formula": "SrWH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrYH3": {
+    "atoms": 5,
+    "formula": "SrYH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  },
+  "trial-SrZrH3": {
+    "atoms": 5,
+    "formula": "SrZrH3",
+    "phase": "Pm-3m",
+    "source": "prototype"
+  }
+}

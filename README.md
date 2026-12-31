@@ -12,6 +12,8 @@ The study looked for superconductivity **above 300 K at the lowest sustainable p
 
 The new study combines a discrete design search, Quantum ESPRESSO calculations, a HiGHS comparison against competing phases, and a pressure–temperature frontier. The [study](superconductors/README.md) separates published estimates from new computations and lists exactly what remains untested. Save the HTML report and open it locally to explore the structures, pressure caps and spectra.
 
+The [five-level ambient search](superconductors/results/gates/README.md) routes 6,040 formulas through cached data, GPU estimates and a budget of eight DFT candidates. Follow the first batch through competing-phase and vibration checks, inspect the raw calculations or generate a new queue.
+
 ## Quantum simulation on the RTX 5090
 
 [Explore the batch search](https://raw.githubusercontent.com/tbosier/inverse-design/main/quantum/search_results/report.html) · [Inspect hydrogen vibrations](https://raw.githubusercontent.com/tbosier/inverse-design/main/quantum/results/report.html) · [Review the calculations and run them](quantum/README.md)

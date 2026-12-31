@@ -1,0 +1,53 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'pilot'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   ecutwfc          = 90
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.015
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 5
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 160
+   conv_thr         = 1e-09
+   mixing_beta      = 0.35
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Li 6.94 Li.upf
+Ti 47.867 Ti.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+8 8 8  0 0 0
+
+CELL_PARAMETERS angstrom
+3.60828672000000 0.00000000000000 0.00000000000000
+0.00000000000000 3.60828672000000 0.00000000000000
+0.00000000000000 0.00000000000000 3.60828672000000
+
+ATOMIC_POSITIONS angstrom
+Li 0.0000000000 0.0000000000 0.0000000000  
+Ti 1.8041433601 1.8041433601 1.8041433601  
+H 1.8041433601 1.8041433601 0.0000000000  
+H 1.8041433601 0.0000000000 1.8041433601  
+H 0.0000000000 1.8041433601 1.8041433601  
+

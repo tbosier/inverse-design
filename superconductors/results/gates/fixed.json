@@ -1,0 +1,135 @@
+{
+  "trial-LiTiH3": {
+    "formula": "LiTiH3",
+    "grid": 6,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 18,
+      "irreducible_k": 20,
+      "fermi_eV": 6.2837,
+      "valence_max_eV": 7.5392,
+      "conduction_min_eV": 4.8332,
+      "sampled_gap_eV": 0.0
+    },
+    "pw_wall_s": 20.13,
+    "volume_A3": 45.08683686080532,
+    "energy_eV_cell": -1859.4621771686507,
+    "stress_pressure_GPa": 2.8601638320721734,
+    "max_atomic_force_eV_A": 0.0,
+    "space_group": "Pm-3m (221)"
+  },
+  "trial-BeAlH3": {
+    "formula": "BeAlH3",
+    "grid": 6,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 10,
+      "irreducible_k": 20,
+      "fermi_eV": 5.9898,
+      "valence_max_eV": 7.7563,
+      "conduction_min_eV": 4.702,
+      "sampled_gap_eV": 0.0
+    },
+    "pw_wall_s": 29.24,
+    "volume_A3": 39.18897545276152,
+    "energy_eV_cell": -486.85885522815335,
+    "stress_pressure_GPa": 6.813171212386088,
+    "max_atomic_force_eV_A": 0.0,
+    "space_group": "Pm-3m (221)"
+  },
+  "mp-1205964": {
+    "formula": "Ca2FeH6",
+    "grid": 4,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 42,
+      "irreducible_k": 8,
+      "fermi_eV": 7.876,
+      "valence_max_eV": 7.0127,
+      "conduction_min_eV": 8.3973,
+      "sampled_gap_eV": 1.3845999999999998
+    },
+    "pw_wall_s": 66.68,
+    "volume_A3": 85.9301235064478,
+    "energy_eV_cell": -5617.457537837221,
+    "stress_pressure_GPa": 0.676389101469313,
+    "max_atomic_force_eV_A": 0.07025333699960803,
+    "space_group": "Fm-3m (225)"
+  },
+  "mp-1207196": {
+    "formula": "Ca2OsH6",
+    "grid": 4,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 42,
+      "irreducible_k": 8,
+      "fermi_eV": 8.1187,
+      "valence_max_eV": 6.9499,
+      "conduction_min_eV": 9.607,
+      "sampled_gap_eV": 2.657099999999999
+    },
+    "pw_wall_s": 82.94,
+    "volume_A3": 95.2898098259916,
+    "energy_eV_cell": -4960.955084835145,
+    "stress_pressure_GPa": -0.2924448746674629,
+    "max_atomic_force_eV_A": 0.021565641985917698,
+    "space_group": "Fm-3m (225)"
+  },
+  "mp-1185517": {
+    "formula": "Al2MgH8",
+    "grid": 4,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 24,
+      "irreducible_k": 36,
+      "fermi_eV": 2.2075,
+      "valence_max_eV": 0.1143,
+      "conduction_min_eV": 3.8124,
+      "sampled_gap_eV": 3.6980999999999997
+    },
+    "pw_wall_s": 176.86,
+    "volume_A3": 123.20432497576024,
+    "energy_eV_cell": -1869.521402639388,
+    "stress_pressure_GPa": 0.38404229684701024,
+    "max_atomic_force_eV_A": 0.09498244757306934,
+    "space_group": "P1 (1)"
+  },
+  "trial-MgVH3": {
+    "formula": "MgVH3",
+    "grid": 6,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 26,
+      "irreducible_k": 20,
+      "fermi_eV": 9.7836,
+      "valence_max_eV": 10.5817,
+      "conduction_min_eV": 7.5666,
+      "sampled_gap_eV": 0.0
+    },
+    "pw_wall_s": 21.17,
+    "volume_A3": 40.61198262635259,
+    "energy_eV_cell": -3672.3653981708635,
+    "stress_pressure_GPa": 3.3019203504959114,
+    "max_atomic_force_eV_A": 0.0,
+    "space_group": "Pm-3m (221)"
+  },
+  "trial-LiFeH3": {
+    "formula": "LiFeH3",
+    "grid": 6,
+    "fixed_cell": true,
+    "bands": {
+      "electrons": 22,
+      "irreducible_k": 20,
+      "fermi_eV": 7.092,
+      "valence_max_eV": 7.1711,
+      "conduction_min_eV": 6.9131,
+      "sampled_gap_eV": 0.0
+    },
+    "pw_wall_s": 18.74,
+    "volume_A3": 34.14895082094095,
+    "energy_eV_cell": -3654.448527643189,
+    "stress_pressure_GPa": -2.8987053598200987,
+    "max_atomic_force_eV_A": 0.0,
+    "space_group": "Pm-3m (221)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "cells": 438,
+  "prototypes": 342,
+  "bracketed": 342,
+  "gamma_checks": 376,
+  "displaced": 12330,
+  "volume_seconds": 29.276692580999224,
+  "force_seconds": 3.4824022139946464,
+  "gamma_seconds": 131.67838706100883
+}

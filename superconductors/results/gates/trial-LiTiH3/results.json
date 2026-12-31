@@ -1,0 +1,98 @@
+{
+  "material_id": "trial-LiTiH3",
+  "formula": "LiTiH3",
+  "target_GPa": 0,
+  "cells": {
+    "relax": {
+      "volume_A3": 46.978929875713085,
+      "energy_eV_cell": -1859.478591483569,
+      "stress_pressure_GPa": -0.0002942101354803449,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "pw_wall_s": 135.47,
+      "bands": {
+        "electrons": 18,
+        "irreducible_k": 20,
+        "fermi_eV": 5.9321,
+        "valence_max_eV": 7.115,
+        "conduction_min_eV": 4.5667,
+        "sampled_gap_eV": 0.0
+      }
+    },
+    "LiH": {
+      "volume_A3": 16.607550689157378,
+      "energy_eV_cell": -212.737026787225,
+      "stress_pressure_GPa": -1.1032880080512935,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Fm-3m (225)",
+      "pw_wall_s": 4.47,
+      "bands": {
+        "electrons": 4,
+        "irreducible_k": 29,
+        "fermi_eV": 2.1414,
+        "valence_max_eV": 0.4793,
+        "conduction_min_eV": 3.4896,
+        "sampled_gap_eV": 3.0103
+      }
+    },
+    "TiH2": {
+      "volume_A3": 22.030303606036075,
+      "energy_eV_cell": -1648.3644970730975,
+      "stress_pressure_GPa": -2.595374710139863,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Fm-3m (225)",
+      "pw_wall_s": 10.87,
+      "bands": {
+        "electrons": 14,
+        "irreducible_k": 29,
+        "fermi_eV": 11.785,
+        "valence_max_eV": 11.8491,
+        "conduction_min_eV": 11.5081,
+        "sampled_gap_eV": 0.0
+      }
+    },
+    "LiTiH3": {
+      "volume_A3": 46.97893581243331,
+      "energy_eV_cell": -1859.4961235060798,
+      "stress_pressure_GPa": -0.2519909810389155,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "pw_wall_s": 37.23,
+      "bands": {
+        "electrons": 18,
+        "irreducible_k": 35,
+        "fermi_eV": 5.7695,
+        "valence_max_eV": 7.0873,
+        "conduction_min_eV": 4.5541,
+        "sampled_gap_eV": 0.0
+      }
+    },
+    "spin": {
+      "volume_A3": 46.97893581243331,
+      "energy_eV_cell": -1859.496101192745,
+      "stress_pressure_GPa": -0.24846045941315129,
+      "max_atomic_force_eV_A": 0.0,
+      "space_group": "Pm-3m (221)",
+      "pw_wall_s": 209.88,
+      "absolute_magnetization_muB": 0.0,
+      "spin_minus_dense_meV_atom": 0.004462666947802063
+    }
+  },
+  "comparison": {
+    "eligible": [
+      "LiH",
+      "TiH2"
+    ],
+    "weights": {
+      "LiH": 1.0,
+      "TiH2": 1.0
+    },
+    "balanced_vertices": 1,
+    "reference_eV": -1861.1015238603225,
+    "excess_meV_atom": 321.08007084852943,
+    "restricted_hull_gap_meV_atom": 321.08007084852943,
+    "max_atom_imbalance": 0.0,
+    "duality_gap_eV": 0.0,
+    "enumeration_error_eV": 0.0
+  }
+}
