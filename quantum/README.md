@@ -127,3 +127,32 @@ python -m quantum.collect
 ```
 
 The electronic calculations used [Quantum ESPRESSO](https://www.quantum-espresso.org/), with [method and citation details](https://www.quantum-espresso.org/quote). The nuclear solver, electronic archive and search serve separate purposes. Improving the pressure frontier still requires phase-specific structural, stability and electron–phonon calculations.
+
+## Where the time goes
+
+We reran the ranking comparison on the RTX 5090 with a warmed process and data already available on each device. Margins below refer to this implementation and workload. The timed lookup uses a precomputed scalar key that preserves the lexicographic order of this fixed grid. Each GPU call returns a result to the CPU. The simulated quantum runs include moving inputs and allocating state vectors.
+
+| Task | Median over 15 calls | Quality |
+|---|---:|---|
+| NumPy filter and argmax on 60,346 scores | 0.046 ms | Exact |
+| CUDA filter and argmax on the same scores | 0.110 ms | Exact |
+| State-vector simulation, 32 trajectories per call | 155.48 ms | Exact winner in 479 of 480 trajectories |
+| Exact CPU comparison of all 15,504 five-entry subsets of 20 raw matches | 0.70 ms | Exact |
+| Ballistic simulated bifurcation on the same shortlist problem | 10.31 ms | Exact best subset in 3 of 15 batches |
+
+The shortlist exercise tests interacting choices. Its illustrative objective adds the five estimates divided by 500 K and subtracts 0.25 per pair from the same chemical family. It gives no evidence that those hypotheses merit synthesis. The exact method reuses a matrix of feasible subsets. For the GPU heuristic we used an Ising formulation with a squared count penalty of 2, 256 trajectories per batch, a linear pump ramp and 200 time steps of 0.5 with inelastic boundaries. See [Goto et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC11323291/) for the ballistic method. We kept the five largest final oscillator positions and evaluated the best proposal. Only 33% of the raw signs had the correct count before this projection. In a separate one-choice exercise none of the raw samples selected exactly one, and projection recovered the exact winner in 2 of 15 batches. These results do not characterize other parameter choices or optimized Ising hardware.
+
+**The expensive step is producing credible scores.** The 116 new electronic calculations each took a median 27.01 seconds on four CPU MPI ranks, with multiple jobs running concurrently. Each evaluates one frozen geometry, a small part of validating one crystal. Ranking times exclude electronic calculations and model inference.
+
+### A more useful target for the next search
+
+Measure how many promising low-pressure phases survive independent checks per unit of compute. Use calculated structures, competing phases and dynamical stability as the first filters. Reserve high-cost pairing calculations for the survivors. Keep controls with known outcomes and evaluate candidates inside separate pressure ranges.
+
+As a retrospective diagnostic, we ranked the 942 cross-validated rows by predicted temperature with whole element combinations withheld. Reviewing the first 48 rows recovered 9 of the 24 tabulated high-temperature entries from four chemical families. Random selection would recover 1.22 on average. All nine required at least 220 GPa in the table. In the 50–100 GPa band the only tabulated match ranked 14th of 158. The 240 entries at or below 50 GPa contained no positive examples at the target temperature. This benchmark measures retrieval of tabulated estimates. Its results cannot establish discovery rates or the absence of a viable low-pressure material.
+
+[Timing and accuracy](search_results/speed.json) · [Recovery by budget and pressure](search_results/budget.json)
+
+```sh
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -m quantum.speed
+python -m quantum.budget
+```

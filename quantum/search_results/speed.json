@@ -1,0 +1,72 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "precomputed_pairs": 60346,
+  "raw_matches": 20,
+  "winner": "LiMgH18",
+  "cpu_lookup": {
+    "repeats": 15,
+    "median_ms": 0.04584700218401849,
+    "minimum_ms": 0.04500499926507473,
+    "maximum_ms": 0.0669370056129992
+  },
+  "cuda_lookup": {
+    "repeats": 15,
+    "median_ms": 0.11037800868507475,
+    "minimum_ms": 0.10283499432262033,
+    "maximum_ms": 0.26612299552652985
+  },
+  "quantum_simulation_32_trials": {
+    "repeats": 15,
+    "median_ms": 155.47729800164234,
+    "minimum_ms": 153.48663199984003,
+    "maximum_ms": 162.35746900201775
+  },
+  "quantum_exact_fraction": 0.9979166666666667,
+  "quantum_batches_matching_exact": 15,
+  "one_choice": {
+    "select": 1,
+    "feasible_subsets": 20,
+    "exact_cpu": {
+      "repeats": 15,
+      "median_ms": 0.005961002898402512,
+      "minimum_ms": 0.005730995326302946,
+      "maximum_ms": 0.010279007256031036
+    },
+    "exact_value": 0.19186130005386826,
+    "ballistic_gpu": {
+      "repeats": 15,
+      "median_ms": 10.384969995357096,
+      "minimum_ms": 10.164223000174388,
+      "maximum_ms": 10.699626000132412
+    },
+    "trials_per_batch": 256,
+    "steps": 200,
+    "raw_sign_feasible_fraction": 0.0,
+    "batches_after_projection": 15,
+    "median_objective_after_projection": 0.1197833171235314,
+    "batches_matching_exact": 2
+  },
+  "shortlist": {
+    "select": 5,
+    "feasible_subsets": 15504,
+    "exact_cpu": {
+      "repeats": 15,
+      "median_ms": 0.7014580041868612,
+      "minimum_ms": 0.6920090090716258,
+      "maximum_ms": 0.7362830074271187
+    },
+    "exact_value": 2.8391063269850383,
+    "ballistic_gpu": {
+      "repeats": 15,
+      "median_ms": 10.313195991329849,
+      "minimum_ms": 10.105080000357702,
+      "maximum_ms": 11.257540987571701
+    },
+    "trials_per_batch": 256,
+    "steps": 200,
+    "raw_sign_feasible_fraction": 0.32786458333333335,
+    "batches_after_projection": 15,
+    "median_objective_after_projection": 2.8360332340946317,
+    "batches_matching_exact": 3
+  }
+}

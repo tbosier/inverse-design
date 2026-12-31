@@ -1,0 +1,100 @@
+{
+  "entries": 942,
+  "hot_entries": 24,
+  "hold_out_family": [
+    {
+      "reviewed": 10,
+      "hits": 1,
+      "families": 1,
+      "random_expected_hits": 0.25477707006369427,
+      "minimum_hit_GPa": 300.0
+    },
+    {
+      "reviewed": 20,
+      "hits": 2,
+      "families": 2,
+      "random_expected_hits": 0.5095541401273885,
+      "minimum_hit_GPa": 300.0
+    },
+    {
+      "reviewed": 48,
+      "hits": 9,
+      "families": 4,
+      "random_expected_hits": 1.2229299363057324,
+      "minimum_hit_GPa": 220.0
+    },
+    {
+      "reviewed": 95,
+      "hits": 11,
+      "families": 6,
+      "random_expected_hits": 2.4203821656050954,
+      "minimum_hit_GPa": 150.0
+    }
+  ],
+  "hold_out_formula": [
+    {
+      "reviewed": 10,
+      "hits": 5,
+      "families": 3,
+      "random_expected_hits": 0.25477707006369427,
+      "minimum_hit_GPa": 300.0
+    },
+    {
+      "reviewed": 20,
+      "hits": 6,
+      "families": 4,
+      "random_expected_hits": 0.5095541401273885,
+      "minimum_hit_GPa": 300.0
+    },
+    {
+      "reviewed": 48,
+      "hits": 10,
+      "families": 6,
+      "random_expected_hits": 1.2229299363057324,
+      "minimum_hit_GPa": 220.0
+    },
+    {
+      "reviewed": 95,
+      "hits": 18,
+      "families": 8,
+      "random_expected_hits": 2.4203821656050954,
+      "minimum_hit_GPa": 150.0
+    }
+  ],
+  "hold_out_family_by_pressure": [
+    {
+      "above_GPa": null,
+      "through_GPa": 50,
+      "entries": 240,
+      "hot_entries": 0,
+      "first_hit_rank": null
+    },
+    {
+      "above_GPa": 50,
+      "through_GPa": 100,
+      "entries": 158,
+      "hot_entries": 1,
+      "first_hit_rank": 14
+    },
+    {
+      "above_GPa": 100,
+      "through_GPa": 200,
+      "entries": 320,
+      "hot_entries": 4,
+      "first_hit_rank": 37
+    },
+    {
+      "above_GPa": 200,
+      "through_GPa": null,
+      "entries": 224,
+      "hot_entries": 19,
+      "first_hit_rank": 3
+    }
+  ],
+  "electronic_wall_times": {
+    "jobs": 116,
+    "minimum_seconds": 4.18,
+    "median_seconds": 27.01,
+    "maximum_seconds": 168.79
+  }
+}

@@ -11,10 +11,27 @@ if TORCH:
 
     from quantum.materials import generate, literature, reduced
     from quantum.optimizer import audit, grover_step, optimize
+    from quantum.speed import ising, objective
 
 
 @unittest.skipUnless(TORCH, "Install the optional quantum extra")
 class Search(unittest.TestCase):
+    def test_ising_matches_cardinality_penalty(self):
+        gain = np.array([0.4, 0.7, 0.8, 0.2])
+        cost = np.array(
+            [[0, 0.25, 0, 0], [0.25, 0, 0, 0], [0, 0, 0, 0.25], [0, 0, 0.25, 0]]
+        )
+        bits = ((np.arange(16)[:, None] >> np.arange(4)) & 1).astype(float)
+        spins = 2 * bits - 1
+        for k in [1, 2, 3]:
+            j, h = ising(gain, cost, k)
+            energy = objective(bits, gain, cost) - 2 * (bits.sum(axis=1) - k) ** 2
+            encoded = spins @ h + 0.5 * (spins @ j * spins).sum(axis=1)
+            np.testing.assert_allclose(
+                energy - energy[0], encoded - encoded[0], atol=1e-12
+            )
+            self.assertEqual(bits[encoded.argmax()].sum(), k)
+
     def test_amplification_matches_amplitude_formula(self):
         for count in (0, 1, 2, 7, 8):
             phase = torch.ones(8, dtype=torch.float64)
