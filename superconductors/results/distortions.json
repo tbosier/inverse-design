@@ -1,0 +1,34 @@
+[
+  {
+    "target_GPa": 100,
+    "k": 4,
+    "step_A": 0.02,
+    "curvature_eV_A2": 4.5567404217153795,
+    "mode_signed_cm1": 1108.732952103618,
+    "distorted_GPa": 105.87053655215053
+  },
+  {
+    "target_GPa": 100,
+    "k": 8,
+    "step_A": 0.02,
+    "curvature_eV_A2": 3.9172299324087376,
+    "mode_signed_cm1": 1027.9910715559024,
+    "distorted_GPa": 103.33782860086798
+  },
+  {
+    "target_GPa": 50,
+    "k": 4,
+    "step_A": 0.02,
+    "curvature_eV_A2": 4.245431250946883,
+    "mode_signed_cm1": 1070.189576574099,
+    "distorted_GPa": 51.85536997379466
+  },
+  {
+    "target_GPa": 50,
+    "k": 8,
+    "step_A": 0.02,
+    "curvature_eV_A2": 3.05876429788699,
+    "mode_signed_cm1": 908.3909873775672,
+    "distorted_GPa": 50.36970685966408
+  }
+]

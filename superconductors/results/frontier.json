@@ -1,0 +1,198 @@
+{
+  "target_K_strictly_above": 300.0,
+  "caps": [
+    {
+      "cap_GPa": 0.0001,
+      "formula": "Au2NaH6",
+      "GPa": 0.0,
+      "K": 89.168,
+      "min_K": 89.168,
+      "max_K": 89.168,
+      "workbook_rows": "62"
+    },
+    {
+      "cap_GPa": 1,
+      "formula": "Au2NaH6",
+      "GPa": 0.0,
+      "K": 89.168,
+      "min_K": 89.168,
+      "max_K": 89.168,
+      "workbook_rows": "62"
+    },
+    {
+      "cap_GPa": 10,
+      "formula": "AcBeH8",
+      "GPa": 10.0,
+      "K": 181.0,
+      "min_K": 181.0,
+      "max_K": 181.0,
+      "workbook_rows": "19"
+    },
+    {
+      "cap_GPa": 50,
+      "formula": "CeBeH8",
+      "GPa": 30.0,
+      "K": 198.0,
+      "min_K": 27.0,
+      "max_K": 201.0,
+      "workbook_rows": "198 199 200"
+    },
+    {
+      "cap_GPa": 100,
+      "formula": "LuBeH8",
+      "GPa": 100.0,
+      "K": 355.0,
+      "min_K": 355.0,
+      "max_K": 355.0,
+      "workbook_rows": "580"
+    },
+    {
+      "cap_GPa": 300,
+      "formula": "Li2MgH16",
+      "GPa": 250.0,
+      "K": 473.0,
+      "min_K": 473.0,
+      "max_K": 473.0,
+      "workbook_rows": "498"
+    }
+  ],
+  "reported_frontier": [
+    {
+      "formula": "Au2NaH6",
+      "GPa": 0.0,
+      "K": 89.168,
+      "min_K": 89.168,
+      "max_K": 89.168,
+      "workbook_rows": "62"
+    },
+    {
+      "formula": "RbTlH3",
+      "GPa": 4.0,
+      "K": 170.0,
+      "min_K": 170.0,
+      "max_K": 170.0,
+      "workbook_rows": "742"
+    },
+    {
+      "formula": "AcBeH8",
+      "GPa": 10.0,
+      "K": 181.0,
+      "min_K": 181.0,
+      "max_K": 181.0,
+      "workbook_rows": "19"
+    },
+    {
+      "formula": "CeBeH8",
+      "GPa": 30.0,
+      "K": 198.0,
+      "min_K": 27.0,
+      "max_K": 201.0,
+      "workbook_rows": "198 199 200"
+    },
+    {
+      "formula": "YThH12",
+      "GPa": 60.0,
+      "K": 208.0,
+      "min_K": 208.0,
+      "max_K": 208.0,
+      "workbook_rows": "1013"
+    },
+    {
+      "formula": "LuBeH8",
+      "GPa": 100.0,
+      "K": 355.0,
+      "min_K": 355.0,
+      "max_K": 355.0,
+      "workbook_rows": "580"
+    },
+    {
+      "formula": "Li2NaH17",
+      "GPa": 220.0,
+      "K": 357.0,
+      "min_K": 357.0,
+      "max_K": 357.0,
+      "workbook_rows": "504"
+    },
+    {
+      "formula": "Li2MgH16",
+      "GPa": 250.0,
+      "K": 473.0,
+      "min_K": 473.0,
+      "max_K": 473.0,
+      "workbook_rows": "498"
+    }
+  ],
+  "eligible_frontier": [],
+  "stability_frontier": [
+    {
+      "formula": "LaSc2H24",
+      "GPa": 167,
+      "phase": "P6/mmm",
+      "screen_K": 316,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/",
+      "assessment": "anharmonic Eliashberg, mu* 0.10 to 0.16",
+      "metal": true,
+      "hull_consistent": true,
+      "phonons_clear": true,
+      "nuclear_effects_checked": true,
+      "epc": 3.73,
+      "wlog_K": 794,
+      "sensitivity_low_K": 285,
+      "physics_filters_met": true,
+      "qualifies": false,
+      "limitations": "sensitivity lower value does not clear target"
+    },
+    {
+      "formula": "LaSc2H24",
+      "GPa": 200,
+      "phase": "P6/mmm",
+      "screen_K": 325,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/",
+      "assessment": "anharmonic Eliashberg, mu* 0.10 to 0.16",
+      "metal": true,
+      "hull_consistent": true,
+      "phonons_clear": true,
+      "nuclear_effects_checked": true,
+      "epc": 3.21,
+      "wlog_K": 965,
+      "sensitivity_low_K": 291,
+      "physics_filters_met": true,
+      "qualifies": false,
+      "limitations": "sensitivity lower value does not clear target"
+    },
+    {
+      "formula": "LaSc2H24",
+      "GPa": 250,
+      "phase": "P6/mmm",
+      "screen_K": 331,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/",
+      "assessment": "anharmonic Eliashberg, mu* 0.10 to 0.16",
+      "metal": true,
+      "hull_consistent": true,
+      "phonons_clear": true,
+      "nuclear_effects_checked": true,
+      "epc": 2.89,
+      "wlog_K": 1075,
+      "sensitivity_low_K": 296,
+      "physics_filters_met": true,
+      "qualifies": false,
+      "limitations": "sensitivity lower value does not clear target"
+    }
+  ],
+  "assessed_rows": 27,
+  "table_only": 11,
+  "groups": 953,
+  "over_target_pairs": 23,
+  "min_pressure_reported_GPa": 100.0,
+  "ml_points": 942,
+  "outside_support": 84,
+  "penalty_by_fold_K": {
+    "1": 82.62257626488093,
+    "2": 163.5265787760418,
+    "3": 84.05201971726194,
+    "4": 85.63867394649637,
+    "5": 84.6588955078126
+  },
+  "max_penalized_K": 191.9227752976189,
+  "ml_over_target_after_penalty": 0
+}

@@ -1,0 +1,11 @@
+name: hydride-screen
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - scikit-learn=1.10.0
+  - ase=3.30.0
+  - spglib=2.8.0
+  - qe=7.6=mpi_mpich*

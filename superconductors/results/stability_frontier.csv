@@ -1,0 +1,4 @@
+formula,GPa,phase,screen_K,source,assessment,metal,hull_consistent,phonons_clear,nuclear_effects_checked,epc,wlog_K,sensitivity_low_K,physics_filters_met,qualifies,limitations
+LaSc2H24,167,P6/mmm,316,https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/,"anharmonic Eliashberg, mu* 0.10 to 0.16",True,True,True,True,3.73,794,285,True,False,sensitivity lower value does not clear target
+LaSc2H24,200,P6/mmm,325,https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/,"anharmonic Eliashberg, mu* 0.10 to 0.16",True,True,True,True,3.21,965,291,True,False,sensitivity lower value does not clear target
+LaSc2H24,250,P6/mmm,331,https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/,"anharmonic Eliashberg, mu* 0.10 to 0.16",True,True,True,True,2.89,1075,296,True,False,sensitivity lower value does not clear target

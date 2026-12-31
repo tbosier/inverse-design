@@ -1,0 +1,51 @@
+&CONTROL
+   calculation      = 'nscf'
+   verbosity        = 'high'
+   outdir           = './scratch'
+   prefix           = 'metal'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   nbnd             = 10
+   ecutwfc          = 108
+   ecutrho          = 432
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   ntyp             = 2
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-07
+   diago_thr_init   = 1e-08
+   diago_david_ndim = 8
+   diago_full_acc   = .true.
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+S 32.06 S.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+16 16 16  1 1 1
+
+CELL_PARAMETERS angstrom
+-1.52726179100000 1.52726179100000 1.52726179100000
+1.52726179100000 -1.52726179100000 1.52726179100000
+1.52726179100000 1.52726179100000 -1.52726179100000
+
+ATOMIC_POSITIONS angstrom
+S 0.0000000000 0.0000000000 0.0000000000  
+H 1.5272617914 0.0000000000 0.0000000000  
+H 0.0000000000 1.5272617914 0.0000000000  
+H 0.0000000000 0.0000000000 1.5272617914  
+

@@ -1,0 +1,46 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'ambient'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   nbnd             = 3
+   ecutwfc          = 96
+   ecutrho          = 384
+   occupations      = 'fixed'
+   ntyp             = 1
+   nat              = 2
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 120
+   conv_thr         = 1e-07
+   mixing_beta      = 0.35
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+H 1.008 H.upf
+
+K_POINTS gamma
+
+CELL_PARAMETERS angstrom
+7.00000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 7.00000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 7.00000000000000
+
+ATOMIC_POSITIONS angstrom
+H 3.5000000000 3.5000000000 3.1280000000  
+H 3.5000000000 3.5000000000 3.8720000000  
+

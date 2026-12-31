@@ -1,0 +1,4 @@
+&PROJWFC
+  prefix='metal', outdir='./scratch', filpdos='proj', filproj='weights',
+  ngauss=0, degauss=0.015, Emin=-15.0, Emax=45., DeltaE=0.01
+/

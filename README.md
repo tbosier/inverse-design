@@ -4,7 +4,15 @@
 
 This Python package searches for physical designs, fits equations to the resulting measurements and tests frozen predictions on new cases. The two included benchmarks are fluid distribution and minimum-time tracks. The report opens offline. Its controls let you inspect all 512 held-out pipe networks, compare predicted and measured exponents, and play each track at its physical speed.
 
-## Results from seed 20261231
+## How low can the pressure go?
+
+[Read the hydride study](superconductors/README.md) · [See the pressure frontier](superconductors/results/pressure_frontier.csv) · [Download the interactive report](https://raw.githubusercontent.com/tbosier/inverse-design/main/superconductors/results/report.html)
+
+The study looked for superconductivity **above 300 K at the lowest sustainable pressure**. No candidate in this screen cleared both the stability and uncertainty checks. The lowest-pressure numerical claim in the [source table](https://zenodo.org/records/14800413) is 355 K at 100 GPa for LuBeH₈. In our own calculation, refining the electronic grid reversed the sign of one hydrogen vibration’s stiffness near that pressure. Its stability is unresolved.
+
+The new study combines a discrete design search, Quantum ESPRESSO calculations, a HiGHS comparison against competing phases, and a pressure–temperature frontier. The [study](superconductors/README.md) separates published estimates from new computations and lists exactly what remains untested. Save the HTML report and open it locally to explore the structures, pressure caps and spectra.
+
+## Original benchmark results from seed 20261231
 
 | Test | Measurement |
 |---|---|

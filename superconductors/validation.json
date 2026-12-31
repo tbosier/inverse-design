@@ -1,0 +1,11 @@
+{
+  "samples": 942,
+  "chemistries": 262,
+  "mae_K": 43.20640579978779,
+  "baseline_mae_K": 64.86382430997877,
+  "tail_mae_K": 159.11050165408497,
+  "at_least_300": 24,
+  "detected": 1,
+  "false_alarm": 1,
+  "max_prediction_K": 304.9263736979167
+}

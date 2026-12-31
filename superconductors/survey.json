@@ -1,0 +1,37 @@
+{
+  "source": "https://zenodo.org/records/14800413",
+  "workbook_sha256": "25890c981bf8b1b242702f0df0a22e44bf7464541e1ce22688b15fb292f18658",
+  "rows": 1042,
+  "formulas": 555,
+  "zero_GPa_rows": 95,
+  "zero_GPa_max": {
+    "row": "595",
+    "formula": "Mg2IrH6",
+    "GPa": "0",
+    "K": "160",
+    "source": "doi.org/10.1103/PhysRevLett.132.166001",
+    "hydrogen_fraction": "0.666666666666667",
+    "mass_ratio": "39.8197751322751",
+    "electronegativity": "2.00222222222222"
+  },
+  "zero_GPa_at_least_300_K": 0,
+  "rows_at_least_300_K": 27,
+  "hot_formulas": [
+    "CaBeH8",
+    "CaHfH12",
+    "CaHfH18",
+    "CaZrH12",
+    "CaZrH18",
+    "LaSc2H24",
+    "LaYH20",
+    "Li2CaH16",
+    "Li2CaH17",
+    "Li2MgH16",
+    "Li2NaH17",
+    "LiNa3H23",
+    "LuBeH8",
+    "SrHfH19"
+  ],
+  "hot_formula_pressure_pairs": 24,
+  "minimum_GPa_at_least_300_K": 100.0
+}

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How low can the pressure go? · Hydride screen</title>
+<style>
+:root{--ink:#162f36;--mid:#50666c;--blue:#155db7;--teal:#087568;--orange:#bb4d25;--line:#cbd7d7;--paper:#fcfcfa;--wash:#edf3f4}
+*{box-sizing:border-box}
+body{font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;background:var(--paper);color:var(--ink);margin:0}
+main{max-width:1210px;margin:auto;padding:28px clamp(16px,4.5vw,65px) 52px}
+header,.row,.legend,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:16px}
+.kicker,header,footer{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em}
+.brand{display:flex;align-items:center;gap:12px;font-size:14px}
+.flag{color:var(--orange)}
+h1,h2,h3,p,figure,dl{margin:0}
+h1,h2{font:400 clamp(34px,4.8vw,61px)/1.08 Georgia,serif;letter-spacing:-.038em}
+h1{margin:32px 0 13px}
+h2{font-size:clamp(27px,3vw,35px);margin:5px 0 10px}
+h3{font-size:17px;margin-bottom:7px}
+p,figcaption,small,dt,footer,.kicker{color:var(--mid)}
+p{max-width:78ch}
+.intro{max-width:88ch;font-size:17px}
+a{color:var(--blue);text-underline-offset:3px}
+nav{justify-content:start;gap:clamp(20px,5vw,62px);border-bottom:1px solid var(--line);margin:26px 0}
+button,select{font:inherit;background:var(--paper);color:var(--ink);border:1px solid #b5c9cc;cursor:pointer;border-radius:5px;padding:6px 12px;max-width:100%}
+button:hover,select:hover{background:var(--wash)}
+nav button{border:0;border-radius:0;border-bottom:3px solid transparent;font:600 18px/1.35 system-ui;padding:10px 1px}
+nav button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+.split{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:clamp(24px,4vw,50px);align-items:start}
+.split>*{min-width:0}
+section+section{border-top:1px solid var(--line);margin-top:35px;padding-top:27px}
+canvas{display:block;width:100%;height:clamp(300px,32vw,407px);background:radial-gradient(ellipse at 48% 45%,#f7fbfb 0,#e0eaed 98%);border-radius:5px;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.row,.legend,figcaption,small{font-size:13px}
+.legend{justify-content:flex-start;gap:13px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:11px;height:11px;border-radius:50%;border:1px solid #49646c50}
+.row{margin:11px 0}
+.row button{font-size:13px}
+dl{display:grid;grid-template-columns:1fr 1fr;margin:16px 0 14px;gap:14px}
+dl div{border-top:1px solid var(--line);padding-top:8px}
+dt{font-size:13px}
+dd{font:400 29px/1.45 Georgia,serif;letter-spacing:-.02em;margin:2px 0 0}
+aside{border-left:3px solid var(--orange);background:#f8f1e9;padding:12px 15px;color:#733216;font-size:14px;margin:16px 0}
+strong{color:var(--ink)}
+.grid{overflow-x:auto;margin:15px 0 8px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}
+td,th{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left;padding-left:2px}
+th{color:var(--mid);font-size:13px;font-weight:550}
+tr[data-active=true]{background:#e0f2ee}
+svg.chart{display:block;width:100%;height:auto}
+.chart text{font:13px system-ui,sans-serif;fill:var(--mid)}
+.note{margin-top:14px;font-size:14px}
+.mt{margin-top:22px}
+details{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;color:var(--blue);font-weight:550}
+footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line)}
+footer a{font:inherit}
+@media(max-width:800px){.split{grid-template-columns:minmax(0,1fr)}nav{gap:20px}nav button{font-size:16px}td,th{padding:8px 7px}main{padding-top:19px}h1{margin-top:25px}dd{font-size:25px}.chart text{font-size:15px}.intro{font-size:16px}}
+@media print{button,.action{display:none}section,figure{break-inside:avoid}section+section{margin-top:22px}.split{display:block}canvas{height:300px}nav{border:0}}
+#space{text-transform:none}
+#caps{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0}
+#caps button{font-size:14px}
+#caps [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.big{font:400 36px/1.2 Georgia,serif;color:var(--ink);margin-bottom:10px}
+#pressureStudy{padding-top:20px}
+#pressureStudy .row{margin-top:2px}
+#explain{font-size:15px}
+#ambientEnergy td{vertical-align:top}
+@media(max-width:680px){#caps button{font-size:13px;padding:6px 8px}#caps{gap:5px}#pressureStudy .chart{max-height:270px}}
+</style>
+<main>
+<header><span class="brand"><svg width="31" height="26" viewBox="0 0 31 26" fill="none" aria-hidden="true"><path stroke="#087568" stroke-width="2" d="M3 21 14 4l13 17H3Zm11-17 2 17"/><g fill="#155db7"><circle cx="3" cy="21" r="3"/><circle cx="14" cy="4" r="3"/><circle cx="27" cy="21" r="3"/></g></svg>Inverse design</span><span class="flag">Computational screen &nbsp; / &nbsp; Unconfirmed</span></header>
+<h1>How low can the pressure go?</h1>
+<p class="intro">The lowest reported estimate above 300 K in the table occurs at 100 GPa. No entry passed both the stability checks and the requirement that the lower temperature estimate exceed 300 K. That leaves the minimum credible pressure unresolved.</p>
+<section id="pressureStudy" class="split">
+<figure>
+<div class="row"><span class="kicker">Pressure–temperature frontier</span><span>953 formula–pressure pairs</span></div>
+<svg id="front" class="chart" viewBox="0 0 500 302" role="img" aria-label="Pressure and transition temperature. The lower sensitivity endpoints of the more thoroughly studied examples fall below 300 K."></svg>
+<div class="legend"><span><i style="background:#155db7"></i>Best tabulated value</span><span><i style="background:#087568"></i>After stability and sensitivity checks</span></div>
+<figcaption class="note">Blue shows the best median of distinct values reported for each formula and pressure. Green uses the lower end of a published pairing calculation for phases that meet the stability filters. Lines show the best result available below a pressure cap. They do not predict behaviour between measurements.</figcaption>
+</figure>
+<div>
+<div class="kicker">Set a pressure ceiling</div><div id="caps"></div>
+<div aria-live="polite"><p class="big" id="best"></p><p id="explain"></p></div>
+<aside id="qualify"></aside>
+<p class="note"><a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.109.L140505">Li₂MgH₁₆ follow-up</a> · The pressure axis is logarithmic above 1 GPa. All lower pressures are grouped at the left edge. At 100 GPa the material experiences nearly a million atmospheres.</p>
+</div>
+</section>
+<section>
+<div class="kicker">Pressure dependence &nbsp; / &nbsp; Published calculations</div>
+<h2>Two leads worth checking</h2>
+<div class="split">
+<div>
+<h3>LuBeH₈ · A claim at 100 GPa</h3>
+<p><a href="https://arxiv.org/pdf/2305.08058">Li and colleagues</a> report an increase in electron–phonon coupling λ from 4.2 to 7.0 on reducing pressure from 120 to 100 GPa. The logarithmic phonon frequency falls from 900 to 785 K. Their estimated transition rises from 293 to 355 K, close to the reported loss of vibrational stability.</p>
+<p id="modes" class="note"></p>
+<div id="modeGrid" class="grid"></div>
+<p id="modeNote" class="note"></p>
+</div>
+<div>
+<h3>LaSc₂H₂₄ · A better documented range</h3>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11214075/">Anharmonic calculations</a> place the onset of thermodynamic stability at 167 GPa. At each pressure shown, the range for the transition depends on the electronic repulsion parameter μ* from 0.10 to 0.16.</p>
+<div class="grid"><table><thead><tr><th>GPa</th><th>λ</th><th>ωlog</th><th>Calculated T<sub>c</sub></th></tr></thead><tbody id="lafront"></tbody></table></div>
+<p class="note">The table includes only nondominated lower endpoints. In a <a href="https://www.nature.com/articles/s41586-026-11438-y">separate experiment at 195–268 GPa</a>, the highest zero-resistance temperatures were 262 K on cooling and 287 K on warming.</p>
+</div></div>
+</section>
+<section>
+<div class="kicker">Inverse design &nbsp; / &nbsp; Two ordered mixtures</div>
+<h2>Can the compression be removed?</h2>
+<p>Both high-pressure estimates assume continued compression. A phase could persist after a pressure quench if an energy barrier blocks rearrangement. This requires evidence of retention and a separate superconductivity test at the lower pressure. Our zero-load trials test energetics only.</p>
+</section>
+<nav aria-label="Select a candidate"><button data-id="CaNa34" aria-pressed="true">Li₄CaNaH₃₄</button><button data-id="CaMg32" aria-pressed="false">Li₄CaMgH₃₂</button></nav>
+<section class="split">
+<figure>
+<div class="row"><label for="mode">View structure at</label><select id="mode"><option value="0">Zero applied pressure</option><option value="1">High pressure</option></select></div>
+<canvas id="crystal" tabindex="0" aria-label="Crystal structure. Rotate with the arrow keys or by dragging."></canvas>
+<div class="row"><div id="legend" class="legend"></div><button id="reset">Reset view</button></div>
+<figcaption>Drag or use arrow keys to rotate the primitive cell. Lines between hydrogen sites show separations up to 1.35 Å inside this cell. Neighbours in other cells are omitted.</figcaption>
+</figure>
+<div aria-live="polite">
+<div class="kicker" id="space"></div>
+<h2 id="formula"></h2><p id="lead"></p>
+<dl><div><dt>Target pressure</dt><dd id="pressure"></dd></div><div><dt>Shortest H–H distance</dt><dd id="length"></dd></div><div><dt id="third">H share at Fermi level</dt><dd id="hshare"></dd></div><div><dt id="fourth">Bonding index</dt><dd id="score"></dd></div></dl>
+<aside id="caution"></aside>
+<div class="row"><button id="download">Save crystal · CIF</button><a href="#screen">How the screen works</a></div>
+</div>
+</section>
+<section id="zeroPanel">
+<div class="kicker">01 &nbsp; / &nbsp; Zero applied pressure</div>
+<h2>Would simpler compounds be favoured?</h2>
+<p>We expanded both high-pressure structures, used a 0 GPa target for cell and atomic relaxation, then compared their energies with trial configurations of simple hydrides and molecular hydrogen. HiGHS found the lowest-energy balanced mix from 13 trial phases. Positive values favour decomposition. A lower-energy competitor excludes a trial geometry from the calculated ground state. The complete phase diagram remains unknown.</p>
+<div class="grid"><table><thead><tr><th>Mixture</th><th>72 Ry · 2³</th><th>96 Ry · 4³</th><th>Sampled band gap</th><th>Space group</th></tr></thead><tbody id="ambientEnergy"></tbody></table></div>
+<small>Excess energy in meV per atom. The second grid uses a higher basis cutoff with the same geometry. A zero band gap alone does not demonstrate superconductivity.</small>
+<p class="note" id="residual"></p><p class="note" id="reaction"></p>
+<p class="note">One atmosphere is 0.000101325 GPa. At the scale of these calculations this is close to zero. The 300 and 350 GPa design pressures correspond to roughly 3 and 3.45 million atmospheres.</p>
+</section>
+<section>
+<div class="kicker">02 &nbsp; / &nbsp; High-pressure calculations</div>
+<h2>Does mixing lower the energy?</h2>
+<p>Each number subtracts the mean enthalpy of two separately relaxed, unmixed crystals at the same pressure. Negative favours mixing for that one comparison. The three columns vary the grid of electronic wave vectors and the treatment of atomic cores.</p>
+<div class="grid"><table><thead><tr><th>Mixture</th><th>Pressure</th><th>3³ ultrasoft</th><th>6³ ultrasoft</th><th>5³ norm-conserving</th></tr></thead><tbody id="energy"></tbody></table></div>
+<small>Enthalpy difference in meV per atom. All three methods use geometries relaxed on the 3³ grid.</small>
+<p id="stability" class="note"></p><p class="note" id="cubic"></p>
+</section>
+<section>
+<div class="kicker">03 &nbsp; / &nbsp; High-pressure electronic structure</div><h2>Which atoms contribute near the Fermi level?</h2>
+<div class="split">
+<figure>
+<div class="row"><div class="legend"><span><i style="background:#155db7"></i>All states</span><span><i style="background:#087568"></i>H projections</span></div>
+<select id="mesh" aria-label="Electronic grid"><option value="1">10³ shifted</option><option value="0">5³ original</option></select></div>
+<svg class="chart" id="dos" viewBox="0 0 500 286" role="img" aria-label="Density of states in the energy interval around the Fermi level"></svg>
+<figcaption id="density"></figcaption>
+</figure>
+<div>
+<p>Hydrogen contributes many states near the Fermi energy in both designs. The bonding index combines that fraction with the proportion of hydrogen atoms and the degree of electronic connectivity through the crystal.</p>
+<div class="grid"><table><thead><tr><th>Structure</th><th>Index on<br>first grid</th><th>Denser<br>grid</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="note" id="controls"></p>
+</div>
+</div>
+</section>
+<section id="screen">
+<div class="kicker">04 &nbsp; / &nbsp; Search limits</div><h2>Where the 300 K leads came from</h2>
+<div class="split">
+<figure><svg id="survey" class="chart" viewBox="0 0 500 320" role="img" aria-label="Tabulated critical temperatures by pressure. All entries at or above 300 K have pressure of at least 100 GPa."></svg>
+<figcaption>Each dot is one literature entry. Multiple entries can overlap. The table combines methods and includes theoretical values.</figcaption></figure>
+<div><h3>1,042 entries across 555 formula labels</h3><p>Only 27 entries reach 300 K. All require at least 100 GPa in the table. The largest value among 95 entries at zero pressure is a theoretical 160 K for Mg₂IrH₆.</p>
+<h3 class="mt">Why the search used parent structures</h3><p id="validation"></p><p class="note">Within each family the engine maximized the lower published parent value using rows within 50 GPa of the target. It chose one ordered 1:1 arrangement of two metals for calculation. The parent values are a selection rule only.</p><p class="note">A second model used a separate calibration fold to penalize optimistic predictions. Across the five splits, penalties ranged from 83 to 164 K. The largest remaining score was 192 K. These scores test model reliability. They cannot set a physical upper limit on transition temperatures.</p></div>
+</div>
+<details><summary>Methods and sources</summary>
+<p class="note">Quantum ESPRESSO • PBE • 108 Ry wavefunctions. The calculations preserve initial symmetry. The 0 GPa sodium trial uses an unconverged snapshot. Both expanded structures have residual internal pressure. The finer electronic grid uses the first self-consistent density. The hydrogen fraction of the density of states uses H 1s projections divided by total states. The electronic connectivity is the highest electron localization threshold at which a connected grid component wraps in three independent directions.</p>
+<p class="note">The index equals 750 × connectivity × H atomic fraction × (H share of states)⅓ − 85 in kelvin. This <a href="https://arxiv.org/pdf/2506.17456">empirical relationship for binary hydrides</a> has substantial errors even for three-element systems. The present four-element use is exploratory. The two mixtures have no phonon calculation, full phase diagram or calculated electron–phonon pairing interaction. LuBeH₈ has a separate harmonic test at the zone centre.</p>
+<p class="note">The adapted 1,042-entry <a href="https://zenodo.org/records/14800413">ternary superhydrides table by Wrona, Niegodajew and Durajski</a> is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Starting coordinates come from the <a href="https://doi.org/10.1021/acs.chemmater.4c01472.s001">Redington and Zurek supplement</a>. Published measurements provide the <a href="https://www.nature.com/articles/s41467-021-26706-w">H₃S</a> and <a href="https://arxiv.org/abs/1812.01561">LaH₁₀</a> comparisons.</p>
+</details>
+</section>
+<footer>Hydride study · 31 December 2026 <span>300 K target &nbsp; / &nbsp; 26.85 °C</span></footer>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s), D=JSON.parse($('data').textContent);
+const names={CaNa34:'Li₄CaNaH₃₄',CaMg32:'Li₄CaMgH₃₂',CaCa34:'Li₂CaH₁₇',NaNa34:'Li₂NaH₁₇',CaCa32:'Li₂CaH₁₆',MgMg32:'Li₂MgH₁₆',H3S:'H₃S',LaH10:'LaH₁₀'};
+const ids=Object.keys(D.designs);
+let id=ids[0],yaw=.39,pitch=-.28;
+const plus=n=>(n>0?'+':'')+n.toFixed(1);
+const colors={Ca:'#d98331',Mg:'#8352b1',Na:'#2558ba',Li:'#149980',H:'#ffffff'};
+const radii={Ca:16,Mg:14,Na:15,Li:11,H:6};
+const text=(key,s)=>{$(key).textContent=s};
+const geo=tag=>D.geometry.find(r=>r.case===tag&&r.method==='USPP3');
+const el=(tag,fine)=>D.electronic.find(r=>r.case===tag&&r.shifted===fine);
+const ze=tag=>D.zero.geometry.find(r=>r.case===tag&&r.cutoff_Ry===72);
+const diff=(tag,cut)=>D.zero.decomposition.find(r=>r.case===tag&&r.cutoff_Ry===cut).excess_meV_atom;
+const gap=tag=>D.zero.bands.find(r=>r.case===tag&&r.mesh===4).sampled_gap_eV;
+const ambient=()=>!!D.zero&&$('mode').value==='0';
+const model=()=>ambient()?D.designs[id].ambient:D.designs[id];
+const cv=$('crystal'),ctx=cv.getContext('2d');
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),add=(a,b)=>a.map((v,i)=>v+b[i]),mul=(v,s)=>v.map(x=>s*x);
+const mag=a=>Math.hypot(...a);
+function draw(){
+  const m=model(),cell=m.cell,center=mul(cell.reduce(add),.5);
+  const W=cv.clientWidth,H=cv.clientHeight,dpr=Math.min(3,window.devicePixelRatio||1);
+  cv.width=W*dpr;cv.height=H*dpr;ctx.scale(dpr,dpr);
+  const corners=Array.from({length:8},(_,i)=>cell.reduce((p,v,k)=>i&(1<<k)?add(p,v):p,[0,0,0]));
+  let scale=1;
+  const rot=p=>{
+    const [x,y,z]=sub(p,center),a=Math.cos(yaw),b=Math.sin(yaw),c=Math.cos(pitch),d=Math.sin(pitch);
+    let zz=z*a-x*b;
+    return [W/2+scale*(x*a+z*b),H/2-scale*(c*y-d*zz),scale*(d*y+c*zz)];
+  };
+  const r=corners.map(rot),maxU=Math.max(...r.map(p=>Math.abs(p[0]-W/2))),maxV=Math.max(...r.map(p=>Math.abs(p[1]-H/2)));
+  scale=Math.min(.424*W/maxU,.415*H/maxV,.86*Math.min(W,H)/Math.max(...corners.map(p=>mag(sub(p,center)))));
+  function seg(p,q,stroke,w,dash=[]){
+    ctx.lineWidth=w;ctx.strokeStyle=stroke;ctx.setLineDash(dash);ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(q[0],q[1]);ctx.stroke();ctx.setLineDash([]);
+  }
+  const verts=corners.map(rot);
+  verts.forEach((v,i)=>[1,2,4].forEach(k=>{if(!(i&k))seg(v,verts[i|k],'#527684a0',1.15,[4,3])}));
+  const atoms=m.cartesian.map((p,i)=>({p:rot(p),v:p,s:m.symbols[i]}));
+  const objects=atoms.map(o=>({...o,z:o.p[2]}));
+  atoms.forEach((a,i)=>atoms.slice(0,i).forEach(b=>{
+    if(a.s==='H'&&b.s==='H'&&mag(sub(a.v,b.v))<=1.35)objects.push({line:[a.p,b.p],z:(a.p[2]+b.p[2])/2});
+  }));
+  for(const o of objects.sort((a,b)=>a.z-b.z)){
+    if(o.line){seg(...o.line,'#617f8b99',1.9);continue}
+    const [x,y,z]=o.p,r=radii[o.s]*Math.min(1.1,W/390)*(1+.18*z/H);
+    const g=ctx.createRadialGradient(x-.28*r,y-.36*r,.05*r,x,y,r);
+    g.addColorStop(0,'#ffffff');g.addColorStop(.4,colors[o.s]);g.addColorStop(1,o.s==='H'?'#9faeb7':colors[o.s]);
+    ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#30516488';ctx.lineWidth=.8;ctx.stroke();
+  }
+}
+let drag=null;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]});
+cv.addEventListener('pointermove',e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pitch+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()});
+cv.addEventListener('lostpointercapture',()=>drag=null);
+cv.addEventListener('keydown',e=>{const v={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowDown:[0,.15],ArrowUp:[0,-.15]}[e.key];if(v){e.preventDefault();yaw+=v[0];pitch+=v[1];draw()}});
+$('reset').onclick=()=>{yaw=.39;pitch=-.28;draw()};
+$('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([model().cif],{type:'chemical/x-cif'}));a.download=names[id]+'-'+(ambient()?0:geo(id).target_GPa)+'GPa.cif';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+const chartText=(x,y,label,align='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+label+'</text>';
+function line(x1,y1,x2,y2,color='#d4dedf',dash=''){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" stroke-dasharray="'+dash+'"/>'}
+function plotDOS(){
+  const idx=+$('mesh').value,S=D.designs[id].spectra[idx],a=el(id,!!idx);
+  const max=Math.ceil(Math.max(...S.map(row=>row[1])));
+  const X=x=>52+(x+1.5)*141, Y=y=>231-y*196/max;
+  let out=chartText(9,18,'States per eV per cell','start');
+  for(let i=0;i<=4;i++){let y=max*i/4;out+=line(52,Y(y),475,Y(y))+chartText(43,Y(y)+4,+y.toFixed(2),'end')}
+  for(let x=-1.5;x<=1.51;x+=.5)out+=chartText(X(x),251,x);
+  out+=line(X(0),26,X(0),232,'#bb4d25','4 3')+chartText(X(0)+6,18,'Fermi level','start');
+  out+=chartText(264,279,'Energy relative to Fermi level (eV)');
+  [1,2].forEach(j=>{out+='<polyline fill="none" stroke="'+(j===1?'#155db7':'#087568')+'" stroke-width="2.4" points="'+S.map(r=>X(r[0])+','+Y(r[j])).join(' ')+'"/>'});
+  $('dos').innerHTML=out;
+  text('density',names[id]+' at '+geo(id).target_GPa+' GPa has '+a.DOS_cell_per_eV.toFixed(2)+' states/eV per cell at the Fermi level. Hydrogen accounts for '+(a.H_DOS_fraction*100).toFixed(1)+'%.');
+}
+function survey(){
+  const X=x=>53+419*x/600,Y=y=>264-y*.455;
+  let s=chartText(10,19,'Reported transition temperature (K)','start');
+  for(let y=0;y<=500;y+=100)s+=line(53,Y(y),472,Y(y))+chartText(45,Y(y)+4,y,'end');
+  for(let x=0;x<=600;x+=100)s+=chartText(X(x),285,x);
+  for(const [f,p,k] of [...D.references].sort((a,b)=>a[2]-b[2])){
+    const hot=k>=300;
+    s+='<circle cx="'+X(p)+'" cy="'+Y(k)+'" r="'+(hot?3.6:2.65)+'" fill="'+(hot?'#b4481b':'#155db7')+'" fill-opacity="'+(hot?.83:.32)+'"><title>'+f.replace(/[^A-Za-z0-9(),.-]/g,'')+' · '+p+' GPa · '+k+' K</title></circle>'
+  }
+  $('survey').innerHTML=s+line(53,Y(300),472,Y(300),'#b4481b','5 3')+chartText(468,Y(300)-9,'300 K','end')+chartText(261,311,'External pressure (GPa)');
+}
+function tableRow(tag,cells){return '<tr data-active="'+(id===tag)+'">'+[names[tag],...cells].map(t=>'<td>'+t+'</td>').join('')+'</tr>'}
+function update(){
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===id)));
+  const m=model(),g=geo(id),b=el(id,true),isNa=id==='CaNa34',atZero=ambient();
+  const shown=atZero?ze(id):g;
+  text('formula',names[id]);text('pressure',(atZero?0:g.target_GPa)+' GPa');
+  text('space',shown.spacegroup+'  ·  '+m.symbols.length+' atoms  /  primitive cell');
+  text('length',shown.min_HH_A.toFixed(3)+' Å');
+  text('third',atZero?'Sampled band gap':'H share at Fermi level');
+  text('fourth',atZero?'Excess energy per atom':'High-pressure index');
+  text('hshare',atZero?gap(id).toFixed(2)+' eV':(b.H_DOS_fraction*100).toFixed(1)+'%');
+  text('score',atZero?plus(diff(id,96))+' meV':b.index_K.toFixed(1)+' K');
+  text('lead',atZero?'A trial mixture of simpler phases has lower energy than this ordered structure at zero applied pressure.':isNa?'The denser grid just crosses 300 K on a rough empirical scale. The original grid gives 295 K.':'The small energy advantage over unmixed structures changes sign with the electronic grid. The bonding index falls short of 300 K.');
+  text('caution',atZero?'No reliable ambient transition temperature. Vibrational stability, electron–phonon coupling λ and the logarithmic phonon frequency ωlog remain untested.':'The bonding index can miss by tens of kelvin. Alternative sampling and projection choices span '+b.sensitivity_min_K.toFixed(0)+'–'+b.sensitivity_max_K.toFixed(0)+' K here. This range describes method sensitivity only.');
+  $('legend').innerHTML=[...new Set(m.symbols)].sort().map(s=>'<span><i style="background:'+colors[s]+'"></i>'+s+' × '+m.symbols.filter(t=>s===t).length+'</span>').join('');
+  if(D.zero){
+    $('ambientEnergy').innerHTML=ids.map(t=>tableRow(t,[plus(diff(t,72)),plus(diff(t,96)),gap(t).toFixed(2)+' eV',ze(t).spacegroup])).join('');
+    const details=D.zero.decomposition.find(r=>r.case===id&&r.cutoff_Ry===96);
+    const chk=D.zero.geometry.find(r=>r.case===id&&r.cutoff_Ry===96);
+    text('residual','For '+names[id]+' the residual internal pressure is '+ze(id).pressure_GPa.toFixed(2)+' GPa on the first grid and '+chk.pressure_GPa.toFixed(2)+' GPa on the second. The maximum force component on the second grid is '+chk.max_force_component_eV_A.toFixed(3)+' eV/Å. The internal pressures prevent a claim of zero-pressure equilibrium. The solver agreed with enumeration of all '+details.balanced_vertices+' basic feasible mixtures.');
+    text('reaction',isNa?'Trial reaction for the selected crystal, 2 Li₄CaNaH₃₄ → 8 LiH + 2 CaH₂ + 2 NaH + 27 H₂.':'Trial reaction for the selected crystal, Li₄CaMgH₃₂ → 4 LiH + CaH₂ + MgH₂ + 12 H₂.');
+  }
+  $('energy').innerHTML=ids.map(t=>tableRow(t,[geo(t).target_GPa+' GPa',...D.mixing.filter(r=>r.mixed===t).map(r=>plus(r.delta_H_meV_atom))])).join('');
+  text('stability',isNa?'The sodium mixture has higher enthalpy than Li₂CaH₁₇ and Li₂NaH₁₇ taken together in each comparison.':'The 6³ and 5³ results favour the magnesium mixture by a small margin. The 3³ result favours separate Li₂CaH₁₆ and Li₂MgH₁₆ crystals.');
+  text('cubic',isNa?'A cubic arrangement of the sodium mixture differs from the trigonal arrangement by about 1 meV per atom on the 6³ grid. Choosing the lower one still leaves a positive mixing cost.':'The two mixed designs were tested at different pressures. An advantage over two parents cannot establish stability against every other decomposition.');
+  const group=[id,...(isNa?['CaCa34','NaNa34']:['CaCa32','MgMg32']),'H3S','LaH10'];
+  $('scores').innerHTML=group.map(t=>tableRow(t,[Math.round(el(t,false).index_K)+' K',el(t,true)?Math.round(el(t,true).index_K)+' K':'—'])).join('');
+  text('controls','The denser calculation gives 234 K for H₃S at 155 GPa and 242 K for LaH₁₀ at 170 GPa. Measurements are about 203 and 250 K. The four unmixed comparison cells have only first-grid indices.');
+  plotDOS();draw();
+}
+const val=D.validation;
+text('validation','A formula-and-pressure model missed '+(val.at_least_300-val.detected)+' of '+val.at_least_300+' high-temperature cases after grouping repeated values and holding out entire chemical systems. Its mean absolute error was '+Math.round(val.mae_K)+' K overall and '+Math.round(val.tail_mae_K)+' K for the ≥300 K group.');
+if(!D.zero){$('mode').value='1';$('mode').disabled=true;$('zeroPanel').hidden=true}
+$('mode').onchange=update;
+$('mesh').onchange=plotDOS;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{id=b.dataset.id;update()});
+new ResizeObserver(draw).observe(cv);
+const study=D.frontier;
+const chem=s=>s.replace(/[0-9]/g,d=>'₀₁₂₃₄₅₆₇₈₉'[+d]);
+function pressureChart(cap){
+  const X=p=>53+419*Math.log(Math.max(1,p))/Math.log(350),Y=y=>250-.43*y;
+  let s=chartText(10,18,'Transition temperature (K)','start');
+  s+='<rect x="53" y="31" height="219" fill="#e8f1f2" width="'+Math.max(1,X(cap)-53)+'"/>';
+  for(let y=0;y<=500;y+=100)s+=line(53,Y(y),472,Y(y))+chartText(45,Y(y)+4,y,'end');
+  for(let x of [1,4,10,30,100,300])s+=chartText(X(x),269,x===1?'≤1':x);
+  s+=line(53,Y(300),472,Y(300),'#b4481b','4 3')+chartText(111,Y(300)-8,'300 K target');
+  for(const [series,key,color] of [[study.reported_frontier,'K','#155db7'],[study.stability_frontier,'sensitivity_low_K','#087568']]){
+    series.forEach((r,i)=>{
+      const [x,y]=[X(r.GPa),Y(r[key])],next=series[i+1];
+      s+=line(x,y,next?X(next.GPa):472,y,color);
+      if(next)s+=line(X(next.GPa),y,X(next.GPa),Y(next[key]),color,'2 2');
+      s+='<circle cx="'+x+'" cy="'+y+'" r="4.4" fill="'+color+'"><title>'+r.formula+' · '+r.GPa+' GPa · '+r[key]+' K</title></circle>';
+    });
+  }
+  s+=line(X(cap),30,X(cap),250,'#435a63','2 2');
+  s+=chartText(X(100)-9,Y(355)+4,'LuBeH₈','end')+chartText(X(250)-10,Y(473)+5,'Li₂MgH₁₆','end')+chartText(X(167)+10,Y(285)+25,'LaSc₂H₂₄','end');
+  $('front').innerHTML=s+chartText(265,297,'Pressure cap (GPa)');
+}
+function showCap(value){
+  const row=study.caps.find(r=>r.cap_GPa===value);
+  document.querySelectorAll('#caps button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.cap===value)));
+  text('best',chem(row.formula)+' · '+(+row.K.toFixed(1))+' K');
+  const pressure=row.GPa===0?'zero applied pressure':row.GPa+' GPa';
+  const extras={
+    '0.0001':'The largest single value is 160 K for Mg₂IrH₆. Its three distinct values give a median of 77 K.',
+    '1':'The highest median in the table at this cap comes from a zero-pressure entry.',
+    '10':'The selected compound contains actinium. Screening scores do not assess feasibility.',
+    '50':'The three values for this composition range from 27 to 201 K.',
+    '100':'This calculation sits at the authors’ proposed stability boundary.',
+    '300':'Later work on mobile protons in Li₂MgH₁₆ found a much lower 277 K at a nearby 260 GPa.'
+  };
+  text('explain','Best tabulated median at or below this cap, reported at '+pressure+'. '+extras[value]);
+  const physical=study.stability_frontier.filter(r=>r.GPa<=value).at(-1);
+  text('qualify',physical?'Best documented lower endpoint in the reviewed set is '+physical.sensitivity_low_K+' K at '+physical.GPa+' GPa. It falls below 300 K.':'No phase in this range cleared every evidence requirement. Missing information also excludes a phase.');
+  pressureChart(value);
+}
+for(const r of study.caps){
+  const b=document.createElement('button');b.dataset.cap=r.cap_GPa;
+  b.textContent=r.cap_GPa===.0001?'Ambient':r.cap_GPa+' GPa';b.onclick=()=>showCap(r.cap_GPa);
+  $('caps').append(b)
+}
+$('lafront').innerHTML=study.stability_frontier.map(r=>'<tr><td>'+r.GPa+'</td><td>'+r.epc+'</td><td>'+r.wlog_K+' K</td><td>'+r.sensitivity_low_K+'–'+r.screen_K+' K</td></tr>').join('');
+showCap(100);
+if(D.cage){
+  text('modes','Our independent harmonic check used a 4³ electronic grid. Each row is a zero-wave-vector test at the calculated internal pressure. A negative frequency denotes an imaginary mode after removing translations.');
+  $('modeGrid').innerHTML='<table><thead><tr><th>Target</th><th>Actual</th><th>Unstable</th><th>Lowest optical</th></tr></thead><tbody>'+D.cage.map(r=>'<tr><td>'+r.target_GPa+' GPa</td><td>'+r.calculated_GPa.toFixed(1)+' GPa</td><td>'+r.negative_optical+' of 27</td><td>'+r.softest_optical_cm1.toFixed(0)+' cm⁻¹</td></tr>').join('')+'</tbody></table>';
+  text('modeNote','For one hydrogen movement the stiffness changed from −3.86 to +0.64 eV/Å² on going from a 4³ to an 8³ grid near 100 GPa. Near 50 GPa it changed from −2.805 to −0.122 eV/Å². The sign reversal and small remaining negative stiffness make both results inconclusive. The full phonon dispersion remains untested here.');
+}
+
+survey();update();
+</script>
+</html>

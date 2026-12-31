@@ -1,0 +1,6 @@
+&INPUTPP
+  prefix='metal', outdir='./scratch', filplot='local', plot_num=8
+/
+&PLOT
+  nfile=1, filepp(1)='local', iflag=3, output_format=6, fileout='elf.cube'
+/

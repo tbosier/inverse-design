@@ -1,0 +1,6 @@
+Zone centre harmonic lattice response
+&INPUTPH
+  tr2_ph = 1.0d-12, prefix = 'cage', outdir = './scratch',
+  fildyn = 'gamma.dyn', ldisp = .false., epsil = .false.,
+/
+0.0 0.0 0.0

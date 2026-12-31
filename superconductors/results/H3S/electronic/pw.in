@@ -1,0 +1,59 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   verbosity        = 'high'
+   nstep            = 25
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'metal'
+   etot_conv_thr    = 0.0001
+   forc_conv_thr    = 0.001
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   nbnd             = 10
+   ecutwfc          = 108
+   ecutrho          = 432
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   ntyp             = 2
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 100
+   conv_thr         = 1e-07
+   mixing_beta      = 0.42
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+   cell_dynamics    = 'bfgs'
+   press            = 1550.0
+   press_conv_thr   = 10.0
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+S 32.06 S.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+10 10 10  0 0 0
+
+CELL_PARAMETERS angstrom
+-1.54500000000000 1.54500000000000 1.54500000000000
+1.54500000000000 -1.54500000000000 1.54500000000000
+1.54500000000000 1.54500000000000 -1.54500000000000
+
+ATOMIC_POSITIONS angstrom
+S 0.0000000000 0.0000000000 0.0000000000  
+H 1.5450000000 0.0000000000 0.0000000000  
+H 0.0000000000 1.5450000000 0.0000000000  
+H 0.0000000000 0.0000000000 1.5450000000  
+

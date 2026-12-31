@@ -1,0 +1,53 @@
+&CONTROL
+   calculation      = 'scf'
+   verbosity        = 'high'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './scratch'
+   prefix           = 'ambient'
+   disk_io          = 'low'
+   pseudo_dir       = '../nc'
+/
+&SYSTEM
+   ecutwfc          = 72
+   ecutrho          = 288
+   occupations      = 'smearing'
+   degauss          = 0.012
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 5
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 120
+   conv_thr         = 5e-07
+   mixing_beta      = 0.35
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Li 6.94 Li.upf
+Ca 40.078 Ca.upf
+H 1.008 H.upf
+
+K_POINTS automatic
+8 8 8  0 0 0
+
+CELL_PARAMETERS angstrom
+4.18000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 4.18000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 4.18000000000000
+
+ATOMIC_POSITIONS angstrom
+Li 0.0000000000 0.0000000000 0.0000000000  
+Ca 2.0900000000 2.0900000000 2.0900000000  
+H 2.0900000000 2.0900000000 0.0000000000  
+H 2.0900000000 0.0000000000 2.0900000000  
+H 0.0000000000 2.0900000000 2.0900000000  
+
